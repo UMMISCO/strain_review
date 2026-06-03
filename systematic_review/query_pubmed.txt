@@ -1,0 +1,65 @@
+(
+  (
+    strain[Title/Abstract] 
+    OR SNV[Title/Abstract] 
+    OR SNP[Title/Abstract] 
+    OR polymorph*[Title/Abstract] 
+    OR "within-species"[Title/Abstract] 
+    OR subspecies[Title/Abstract] 
+    OR metagenotyp*[Title/Abstract] 
+    OR intraspecific[Title/Abstract]
+  )
+  AND
+  (
+    estimat*[Title/Abstract] 
+    OR assign*[Title/Abstract] 
+    OR detect*[Title/Abstract] 
+    OR infer*[Title/Abstract] 
+    OR reconstruct*[Title/Abstract] 
+    OR deconvol*[Title/Abstract] 
+    OR profil*[Title/Abstract] 
+    OR identif*[Title/Abstract] 
+    OR quantif*[Title/Abstract] 
+    OR genotyp*[Title/Abstract] 
+    OR haplotyp*[Title/Abstract] 
+    OR classif*[Title/Abstract] 
+    OR predict*[Title/Abstract] 
+    OR assembl*[Title/Abstract] 
+    OR composition[Title/Abstract] 
+    OR abundance[Title/Abstract] 
+    OR analysis[Title/Abstract] 
+    OR approach[Title/Abstract]
+  )
+)
+AND
+(
+  metagenomic*[Title/Abstract] 
+  OR metagenome*[Title/Abstract] 
+  OR "shotgun sequencing"[Title/Abstract] 
+  OR "Metagenomics"[MeSH]
+)
+AND
+(
+  "we describe"[Title/Abstract] 
+  OR "we implement"[Title/Abstract]
+  OR "we implemented"[Title/Abstract] 
+  OR "we introduce"[Title/Abstract] 
+  OR "we introduced"[Title/Abstract] 
+  OR "we present"[Title/Abstract] 
+  OR "we developed"[Title/Abstract] 
+  OR "we propose"[Title/Abstract] 
+  OR "novel method"[Title/Abstract] 
+  OR "new method"[Title/Abstract] 
+  OR "new tool"[Title/Abstract] 
+  OR "new framework"[Title/Abstract] 
+  OR "new pipeline"[Title/Abstract] 
+  OR package[Title/Abstract] 
+  OR toolkit[Title/Abstract] 
+  OR library[Title/Abstract]
+)
+NOT
+(
+  viral[Title/Abstract] 
+  OR virus[Title/Abstract] 
+  OR review[Publication Type]
+)

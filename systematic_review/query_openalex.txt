@@ -1,0 +1,9 @@
+((strain OR SNV OR SNP OR polymorph* OR "within-species" OR subspecies OR metagenotyp* OR intraspecific)
+AND
+(estim* OR assign* OR detect* OR infer* OR reconstruct* OR deconvol* OR profil* OR identif* OR quantif* OR genotyp* OR haplotyp* OR classif* OR predict* OR assembl* OR composition OR abundance OR analysis OR approach))
+AND
+(metagenomic OR "shotgun sequencing" OR metagenome)
+AND
+("we describe" OR "we implement" OR "we implemented" OR "we introduce" OR "we introduced" OR "we present" OR "we developed" OR "we propose" OR "novel method" OR "new method" OR "new tool" OR "new framework" OR "new pipeline" OR package OR toolkit OR library)
+NOT
+(viral OR virus)
