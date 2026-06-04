@@ -1,0 +1,3376 @@
+[
+  {
+    "doi": "10.1101/gr.201863.115",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "MIDAS",
+      "year": 2016,
+      "method_category": "snv_profiling",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "snvs",
+        "gene_content"
+      ],
+      "multi_sample": "beneficial",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Original MIDAS: population-scale SNV profiling and gene content quantification from shotgun metagenomes."
+    }
+  },
+  {
+    "doi": "10.1093/bioinformatics/btac713",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "MIDAS2",
+      "year": 2022,
+      "method_category": "snv_profiling",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "snvs",
+        "gene_content"
+      ],
+      "multi_sample": "beneficial",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "MIDAS2: redesigned MIDAS with improved database and scalability for large cohort SNV and gene-content profiling."
+    }
+  },
+  {
+    "doi": "10.1038/s41587-021-01102-3",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "GT-Pro",
+      "year": 2022,
+      "method_category": "snv_profiling",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "snvs"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Ultra-fast exact k-mer genotyping at precomputed species-specific SNP sites; suited for large cohort analyses."
+    }
+  },
+  {
+    "doi": "10.1371/journal.pone.0182392",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "metaSNV",
+      "year": 2017,
+      "method_category": "snv_profiling",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "snvs"
+      ],
+      "multi_sample": "required",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Multi-sample simultaneous SNV calling with filtering against multi-mapping false positives."
+    }
+  },
+  {
+    "doi": "10.1101/gr.216242.116",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "StrainPhlAn",
+      "year": 2017,
+      "method_category": "snv_profiling",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "snvs"
+      ],
+      "multi_sample": "beneficial",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Marker-gene consensus SNVs; scalable inter-sample phylogenetics integrated with MetaPhlAn database."
+    }
+  },
+  {
+    "doi": "10.1038/s41587-020-00797-0",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "inStrain",
+      "year": 2021,
+      "method_category": "population_genetics",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "snvs",
+        "population_diversity"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Whole-genome SNVs + microdiversity (π, LD); population-level ANI (popANI) aware of both major and minor alleles."
+    }
+  },
+  {
+    "doi": "10.1186/s40168-022-01251-w",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "SameStr",
+      "year": 2022,
+      "method_category": "strain_tracking",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_tracking"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Marker-gene SNV profiles (MVS); detects shared dominant and subdominant strains via 99.9% MVS threshold."
+    }
+  },
+  {
+    "doi": "10.1186/s13059-022-02630-0",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "StrainGE",
+      "year": 2022,
+      "method_category": "strain_tracking",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "snvs",
+        "strain_tracking"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Whole-genome SNVs + k-mers (StrainGST + StrainGR); sensitive tracking from 0.1× coverage targeting rare clinical strains."
+    }
+  },
+  {
+    "doi": "10.1038/s41587-024-02276-2",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "SynTracker",
+      "year": 2024,
+      "method_category": "strain_tracking",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_tracking"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Genome synteny (block order); detects structural variation and recombination events invisible to SNV-based tools."
+    }
+  },
+  {
+    "doi": "10.1099/mgen.0.000691",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "mGEMS",
+      "year": 2021,
+      "method_category": "strain_tracking",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions",
+        "strain_tracking"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Probabilistic lineage proportions (mSWEEP); produces lineage-specific read sets for independent assembly and phylogenetics."
+    }
+  },
+  {
+    "doi": "10.1186/s12859-023-05512-9",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "cgMSI",
+      "year": 2023,
+      "method_category": "strain_tracking",
+      "approach": "reference_based",
+      "input_type": [
+        "long_reads"
+      ],
+      "primary_output": [
+        "strain_tracking"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "cgMLST allele profiles (two-stage MAP); tolerates Nanopore error rates for targeted clinical pathogen strain identification."
+    }
+  },
+  {
+    "doi": "10.1093/bioadv/vbad115",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "mStrain",
+      "year": 2023,
+      "method_category": "strain_tracking",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads",
+        "long_reads"
+      ],
+      "primary_output": [
+        "strain_tracking"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Canonical phylogenetic SNPs (canoSNPs); strain- and lineage-level identification of Yersinia pestis from metagenomes."
+    }
+  },
+  {
+    "doi": "10.1186/s40168-023-01615-w",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "StrainScan",
+      "year": 2023,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Hierarchical k-mer index (CST); multi-strain identification and quantification with 20% F1 improvement over StrainGE."
+    }
+  },
+  {
+    "doi": "10.1093/bioinformatics/btaf440",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "StrainR2",
+      "year": 2025,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Unique k-mers (FUKM normalisation); corrects multi-mapping bias with two orders of magnitude lower Jensen-Shannon divergence."
+    }
+  },
+  {
+    "doi": "10.1016/j.celrep.2025.116134",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "PHLAME",
+      "year": 2025,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Clade-specific SNVs + divergence score (DVb); explicit detection and scoring of strains absent from the reference database."
+    }
+  },
+  {
+    "doi": "10.1038/s41467-022-33869-7",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "CAMMiQ",
+      "year": 2022,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Unique and doubly-unique substrings (ILP); identifies strains with few or no unique fixed-length k-mers in the database."
+    }
+  },
+  {
+    "doi": "10.3390/genes14081647",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "StrainIQ",
+      "year": 2023,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Weighted n-gram scoring (body-site DSEMs); body-site-specific profiling robust to incomplete reference databases."
+    }
+  },
+  {
+    "doi": "10.1093/gigascience/giag030",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "MADRe",
+      "year": 2026,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "long_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Assembly-guided database reduction + probabilistic assignment; minimises false-positive strain detections for long-read profiling."
+    }
+  },
+  {
+    "doi": "10.1093/bioinformatics/btaa728",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "mixtureS",
+      "year": 2020,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "SNV profiles + EM with BIC model selection; single-sample deconvolution with automatic strain count estimation."
+    }
+  },
+  {
+    "doi": "10.1038/s41564-025-01983-z",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "ChronoStrain",
+      "year": 2025,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "required",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Bayesian SNV + temporal structure; uncertainty-aware strain dynamics with improved rare-strain detection over time."
+    }
+  },
+  {
+    "doi": "10.1101/2025.10.10.681738",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "Strainify",
+      "year": 2025,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "required",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Maximum-likelihood SNV abundance; deconvolution of up to 30 strains at below 1× mean coverage."
+    }
+  },
+  {
+    "doi": "10.3389/fbinf.2022.867386",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "StrainFacts",
+      "year": 2022,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "snvs",
+        "strain_proportions"
+      ],
+      "multi_sample": "required",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Fuzzy genotype SNV (differentiable, GPU); GPU-accelerated deconvolution scalable to tens of thousands of samples."
+    }
+  },
+  {
+    "doi": "10.1128/spectrum.01431-24",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "LongStrain",
+      "year": 2024,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "snvs",
+        "strain_proportions"
+      ],
+      "multi_sample": "required",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Joint SNV calling + proportion tracking; simultaneous strain proportion and genome-wide SNV inference across longitudinal time points."
+    }
+  },
+  {
+    "doi": "10.1002/imt2.41",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "StrainPanDA",
+      "year": 2022,
+      "method_category": "pangenome_based",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions",
+        "gene_content"
+      ],
+      "multi_sample": "required",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Pangenome coverage matrix (NMF); jointly infers strain proportions and accessory genome content; HGT-aware."
+    }
+  },
+  {
+    "doi": "10.1101/gr.279543.124",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "StrainPGC",
+      "year": 2025,
+      "method_category": "pangenome_based",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "snvs",
+        "gene_content"
+      ],
+      "multi_sample": "required",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "SNV haplotypes + pangenome gene content; strain-pure pangenome estimation without de novo assembly. Also cited as part of the MIDASv3 / MIDAS ecosystem (smith_accurate_2025)."
+    }
+  },
+  {
+    "doi": "10.1101/gr.280858.125",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "PanTax",
+      "year": 2026,
+      "method_category": "pangenome_based",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads",
+        "long_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Pangenome variation graph alignment; graph-based index reduces reference bias for species with large accessory genomes."
+    }
+  },
+  {
+    "doi": "10.1186/s13059-021-02419-7",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "STRONG / BayesPaths",
+      "year": 2021,
+      "method_category": "de_novo_short",
+      "approach": "de_novo",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "haplotypes",
+        "assembled_genomes"
+      ],
+      "multi_sample": "required",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Assembly graph + SCG haplotypes (Bayesian); strain-resolved MAGs from co-assembly graph without reference genomes."
+    }
+  },
+  {
+    "doi": "10.1093/nar/gkac543",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "StrainXpress",
+      "year": 2022,
+      "method_category": "de_novo_short",
+      "approach": "de_novo",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "assembled_genomes"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Overlap graph assembly; recovers ≥90% of strain-specific sequence content in benchmarks."
+    }
+  },
+  {
+    "doi": "10.1038/s41467-024-49958-8",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "MAGinator",
+      "year": 2024,
+      "method_category": "de_novo_short",
+      "approach": "de_novo",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "snvs",
+        "assembled_genomes"
+      ],
+      "multi_sample": "required",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "MAG clustering + signature genes + SNV phylogenetics; reference-free subspecies phylogenetics from de novo signature genes."
+    }
+  },
+  {
+    "doi": "10.1038/s41467-021-24515-9",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "Strainberry",
+      "year": 2021,
+      "method_category": "de_novo_long",
+      "approach": "de_novo",
+      "input_type": [
+        "long_reads"
+      ],
+      "primary_output": [
+        "haplotypes",
+        "assembled_genomes"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Iterative diploid phasing + re-assembly; strain-aware assembly from a single long-read sample (≥10× per strain)."
+    }
+  },
+  {
+    "doi": "10.1038/s41592-024-02424-1",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "Strainy",
+      "year": 2024,
+      "method_category": "de_novo_long",
+      "approach": "de_novo",
+      "input_type": [
+        "long_reads"
+      ],
+      "primary_output": [
+        "haplotypes",
+        "assembled_genomes"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Graph-based haplotype phasing; accurate haplotype assembly for Nanopore and PacBio reads."
+    }
+  },
+  {
+    "doi": "10.1093/bioinformatics/btae252",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "Floria",
+      "year": 2024,
+      "method_category": "de_novo_long",
+      "approach": "hybrid",
+      "input_type": [
+        "short_reads",
+        "long_reads"
+      ],
+      "primary_output": [
+        "haplotypes"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "MEC read clustering + network flow phasing; throughput-scale phasing (<20 min/sample); compatible with short and long reads."
+    }
+  },
+  {
+    "doi": "10.1038/s41467-021-23289-4",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "iGDA",
+      "year": 2021,
+      "method_category": "de_novo_long",
+      "approach": "de_novo",
+      "input_type": [
+        "long_reads"
+      ],
+      "primary_output": [
+        "snvs",
+        "haplotypes"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Error-model minor SNV detection + phasing; detects SNVs at ≥0.2% allele frequency despite high long-read error rates."
+    }
+  },
+  {
+    "doi": "10.1038/s41467-024-52907-0",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "HyLight",
+      "year": 2024,
+      "method_category": "hybrid_assembly",
+      "approach": "hybrid",
+      "input_type": [
+        "short_reads",
+        "long_reads"
+      ],
+      "primary_output": [
+        "assembled_genomes"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Strain-aware overlap graph (SR + LR); strain assembly from low-coverage long reads combined with Illumina short reads."
+    }
+  },
+  {
+    "doi": "10.1093/nargab/lqae191",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "stana",
+      "year": 2025,
+      "method_category": "downstream_analysis",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "snvs",
+        "population_diversity"
+      ],
+      "multi_sample": "required",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "SNV allele frequencies + gene copy numbers (R package); unified framework for phylogenetics, NMF substructure, and differential SNV analysis."
+    }
+  },
+  {
+    "doi": "10.1093/bioadv/vbae030",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-13",
+    "characteristics": {
+      "tool_name": "MetaQuad",
+      "year": 2024,
+      "method_category": "downstream_analysis",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "snvs"
+      ],
+      "multi_sample": "required",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Allele frequency clustering (OPTICS); identifies population-level shared informative variants across multi-sample cohorts."
+    }
+  },
+  {
+    "doi": "10.1093/nar/gkw837",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-14",
+    "characteristics": {
+      "tool_name": "MetaMLST",
+      "year": 2016,
+      "method_category": "strain_tracking",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_tracking"
+      ],
+      "multi_sample": "beneficial",
+      "language": "Python",
+      "availability": "https://github.com/SegataLab/metamlst",
+      "license": "MIT",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "HMP",
+        "E. coli 2011 German outbreak",
+        "Oh et al. skin cohort"
+      ],
+      "notes": "MLST-based; detects only dominant strain per species; limited to species"
+    }
+  },
+  {
+    "doi": "10.1093/bioinformatics/btw150",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-14",
+    "characteristics": {
+      "tool_name": "DUDes",
+      "year": 2016,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions",
+        "strain_tracking"
+      ],
+      "multi_sample": "no",
+      "language": "Python",
+      "availability": "https://github.com/pirovc/dudes",
+      "license": "MIT",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "HMP mock community",
+        "STEC outbreak 2011 (Loman et al.)",
+        "Tara Oceans"
+      ],
+      "notes": "Strain identification is an optional step (Section 2.4); tool primarily"
+    }
+  },
+  {
+    "doi": "10.1038/s41587-023-01688-w",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-14",
+    "characteristics": {
+      "tool_name": "StrainPhlAn 4",
+      "year": 2023,
+      "method_category": "snv_profiling",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "snvs"
+      ],
+      "multi_sample": "beneficial",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Extends StrainPhlAn to the MetaPhlAn4 database (SGBs); improved marker-gene SNV profiling at clade and species-level resolution."
+    }
+  },
+  {
+    "doi": "10.1093/bioinformatics/btae047",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-14",
+    "characteristics": {
+      "tool_name": "YACHT",
+      "year": 2024,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Exclusive k-mers (hypothesis testing); statistically rigorous presence/absence detection with controlled type I error."
+    }
+  },
+  {
+    "doi": "10.1186/s12859-024-05768-9",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-14",
+    "characteristics": {
+      "tool_name": "Mora",
+      "year": 2024,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Constrained non-linear read re-assignment; post-processing step correcting over-assignment bias for multi-mapping reads."
+    }
+  },
+  {
+    "doi": "10.1038/s41587-026-03053-z",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-14",
+    "characteristics": {
+      "tool_name": "myloasm",
+      "year": 2026,
+      "method_category": "de_novo_long",
+      "approach": "de_novo",
+      "input_type": [
+        "long_reads"
+      ],
+      "primary_output": [
+        "haplotypes",
+        "assembled_genomes"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "SNPmer string graph + annealing-inspired simplification; strain-resolved assembly with 3× more circular contigs than next-best on ONT."
+    }
+  },
+  {
+    "doi": "10.1101/gr.280510.125",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-14",
+    "characteristics": {
+      "tool_name": "devider",
+      "year": 2025,
+      "method_category": "de_novo_long",
+      "approach": "de_novo",
+      "input_type": [
+        "long_reads"
+      ],
+      "primary_output": [
+        "haplotypes"
+      ],
+      "multi_sample": "no",
+      "language": null,
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": null,
+      "benchmark_datasets": [],
+      "notes": "Positional de Bruijn graph (PDBG) on SNP alphabet; gene-level haplotyping with unknown number of haplotypes."
+    }
+  },
+  {
+    "doi": "10.1128/msystems.00020-16",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-14",
+    "characteristics": {
+      "tool_name": "MetaPalette",
+      "year": 2016,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions",
+        "population_diversity"
+      ],
+      "multi_sample": "no",
+      "language": "Python",
+      "availability": "https://github.com/dkoslicki/MetaPalette",
+      "license": "GPL-3.0",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "simulated spike-in communities",
+        "real soil metagenome"
+      ],
+      "notes": "Uses \"hypothetical organism\" columns in the k-mer matrix to model and quantify novel strain variation not in the reference DB. Strain-level output is NJ trees per genus/species, not explicit strain assignments"
+    }
+  },
+  {
+    "doi": "10.7717/peerj.2571",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": {
+      "tool_name": "binstrain",
+      "year": 2016,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": "R",
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "HMP (nasal metagenomes)",
+        "metaSUB NYC subway"
+      ],
+      "notes": "v2 of binstrain (original method: Joseph et al. 2014 PLoS Comput Biol); this paper substantially updates the SNP matrix to 102,057 positions covering 40 S. aureus subtypes using an ancestral reference genome (SA_ASR). Species-specific (S. aureus only)"
+    }
+  },
+  {
+    "doi": "10.1186/s13059-017-1309-9",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": {
+      "tool_name": "DESMAN",
+      "year": 2017,
+      "method_category": "haplotype_reconstruction",
+      "approach": "de_novo",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "haplotypes",
+        "strain_proportions",
+        "gene_content"
+      ],
+      "multi_sample": "required",
+      "language": "Python",
+      "availability": "https://github.com/chrisquince/DESMAN",
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "Tara Oceans (Delmont et al. MAGs)",
+        "STEC 2011 outbreak"
+      ],
+      "notes": "Pioneer de novo Bayesian MCMC strain deconvolution; requires prior assembly + binning (uses CONCOCT); infers both core haplotypes and per-strain accessory genome."
+    }
+  },
+  {
+    "doi": "10.1038/s41467-017-02209-5",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": {
+      "tool_name": "StrainEst",
+      "year": 2017,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": "Python",
+      "availability": "https://github.com/compmetagen/strainest",
+      "license": "GPL-3.0",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "HMP mock community (SRR172902",
+        "SRR172903)"
+      ],
+      "notes": "Lasso on core-genome SNV profiles; shrinkage coefficient optimised by cross-validation; limited to strains present in reference DB; performs per-sample independently"
+    }
+  },
+  {
+    "doi": "10.1093/bioinformatics/btx237",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": {
+      "tool_name": "DiTASiC",
+      "year": 2017,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions",
+        "other"
+      ],
+      "multi_sample": "beneficial",
+      "language": "Python",
+      "availability": "https://gitlab.com/rki_bioinformatics/ditasic",
+      "license": "MIT",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [],
+      "notes": "Extends GASiC (Lindner & Renard 2013) with new GLM + differential abundance framework; integrates abundance variance into testing; uses pseudo-alignment for speed"
+    }
+  },
+  {
+    "doi": "10.1038/s41467-017-02018-w",
+    "decision": "exclude",
+    "exclusion_reason": "application_only",
+    "exclusion_notes": "Applies assembly + binning + ANI comparison to track strains between NICU room surfaces and infant gut microbiome; no new computational method developed",
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1371/journal.pone.0176469",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": {
+      "tool_name": "MGmapper",
+      "year": 2017,
+      "method_category": "strain_tracking",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions",
+        "strain_tracking"
+      ],
+      "multi_sample": "no",
+      "language": "other",
+      "availability": "https://bitbucket.org/genomicepidemiology/mgmapper",
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "in vitro mock community (RAST 4545485.3)",
+        "in silico mock (Peabody et al.)"
+      ],
+      "notes": "Key innovation is post-processing filters (S_Abundance, unique-read fraction, edit-distance) to reduce false positives at strain level; supports custom reference databases"
+    }
+  },
+  {
+    "doi": "10.1186/s40168-017-0234-1",
+    "decision": "exclude",
+    "exclusion_reason": "application_only",
+    "exclusion_notes": "Pilot study applying assembly + BLAST + MLST + entropy landscapes to CF sputum metagenomes; no new computational method introduced",
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1109/bibm.2017.8217673",
+    "decision": "exclude",
+    "exclusion_reason": "not_metagenomic",
+    "exclusion_notes": "16S Ion Torrent amplicon data (wound swabs); comparison datasets (MGP41, PRJEB4688) are also 16S amplicon, not shotgun metagenomics",
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1109/bibm.2017.8217942",
+    "decision": "exclude",
+    "exclusion_reason": "not_metagenomic",
+    "exclusion_notes": "CNN on 2D genomic images; trained/tested on simulated reads from NCBI reference genomes, not real metagenomic data; metagenomic application stated as future work",
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1038/s41598-017-15729-3",
+    "decision": "exclude",
+    "exclusion_reason": "not_metagenomic",
+    "exclusion_notes": "Microsatellite (SSR) amplicon profiling by capillary electrophoresis, not shotgun metagenomics; S. cerevisiae only",
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1186/s40168-018-0399-2",
+    "decision": "exclude",
+    "exclusion_reason": "no_strain_level",
+    "exclusion_notes": "Databases treat species as the lowest taxonomic unit; panDB captures pan-genomic strain diversity to improve species-level classification only, not strain-level resolution",
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1186/s40168-018-0562-9",
+    "decision": "exclude",
+    "exclusion_reason": "application_only",
+    "exclusion_notes": "Pipeline of existing tools (BWA-MEM, Samtools/bcftools, SPAdes) applied to aphid holobiont metagenomes; no new computational method introduced",
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": null
+  },
+  {
+    "doi": "10.7717/peerj.5515",
+    "decision": "exclude",
+    "exclusion_reason": "no_strain_level",
+    "exclusion_notes": "k-mer based detection of B. anthracis vs B. cereus group (species-level differentiation, not strain-level within a species); no strain resolution within B. anthracis",
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1182/blood-2018-99-113089",
+    "decision": "not_retrieved",
+    "exclusion_reason": null,
+    "exclusion_notes": "no full text available + not a full paper",
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1186/s12859-018-2540-4",
+    "decision": "exclude",
+    "exclusion_reason": "not_metagenomic",
+    "exclusion_notes": "Full journal version of SigClust (cf. BIBM 2017 conference paper); evaluated on 16S Ion Torrent amplicons only, not shotgun metagenomics",
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1007/978-1-4939-8561-6_1",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": {
+      "tool_name": "BIB",
+      "year": 2018,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": "Python",
+      "availability": "https://github.com/PROBIC/BIB",
+      "license": "MIT",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "S. aureus 30 strains (ERA118400",
+        "ERP000596",
+        "Méric et al. 2015/Dryad)"
+      ],
+      "notes": "Bowtie2 alignment + Bayesian variational inference (BitSeqVB) for strain cluster abundance estimation. MAE 0.014 vs PathOScope 0.11; detects strains down to 3% abundance; ~10 min/sample"
+    }
+  },
+  {
+    "doi": "10.1038/nbt.4037",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": {
+      "tool_name": "mBin",
+      "year": 2018,
+      "method_category": "de_novo_long",
+      "approach": "de_novo",
+      "input_type": [
+        "long_reads"
+      ],
+      "primary_output": [
+        "assembled_genomes"
+      ],
+      "multi_sample": "no",
+      "language": "Python",
+      "availability": "https://github.com/fanglab/mbin",
+      "license": "CC BY-NC-SA 4.0",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "Synthetic 8-species community (PRJNA404082",
+        "PacBio SMRT)"
+      ],
+      "notes": "Uses N6-methyladenine (6mA) motifs from SMRT sequencing as endogenous epigenetic barcodes; t-SNE clustering of methylation profiles; can resolve strains sharing >99% ANI; works with or without de novo assembly (read-level binning); requires reads ≥10-15 kb; also links plasmids/MGEs to host chromosome"
+    }
+  },
+  {
+    "doi": "10.3389/fmicb.2018.00872",
+    "decision": "exclude",
+    "exclusion_reason": "no_strain_level",
+    "exclusion_notes": "MetaGO identifies group-specific k-mer biomarkers (case vs. control); strain-level connection is post-hoc mapping, not per-sample strain profiling",
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1038/nbt.4266",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": {
+      "tool_name": "Athena",
+      "year": 2018,
+      "method_category": "hybrid_assembly",
+      "approach": "de_novo",
+      "input_type": [
+        "linked_reads"
+      ],
+      "primary_output": [
+        "assembled_genomes"
+      ],
+      "multi_sample": "no",
+      "language": "Python",
+      "availability": "https://github.com/abishara/athena_meta/",
+      "license": "MIT",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "Mock 20-strain ATCC MSA-1003",
+        "2 human stool P1&P2 (HiSeq 4000 + 10x)",
+        "marine sediment"
+      ],
+      "notes": "Uses 10x Genomics Chromium linked-read libraries; scaffold graph + local barcode-informed sub-assembly + Flye final assembly; N50 >200 kb at 20x coverage; 51 intermediate-quality drafts (27 complete) from human stool; superior to short-read and SLR approaches"
+    }
+  },
+  {
+    "doi": "10.1371/journal.pbio.3000102",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": {
+      "tool_name": "QP framework (Garud et al.)",
+      "year": 2019,
+      "method_category": "population_genetics",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "snvs",
+        "population_diversity"
+      ],
+      "multi_sample": "required",
+      "language": "other",
+      "availability": "https://github.com/benjaminhgood/microbiome_evolution",
+      "license": "BSD-2-Clause",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "HMP (PRJNA422434)",
+        "Xie et al. 2016 (PRJEB9576)",
+        "TwinsUK (125 twin pairs)",
+        "Qin et al. 2012 Nature 490 (185 Chinese subjects)"
+      ],
+      "notes": "Introduces quasi-phaseable (QP) sample concept (>80% synonymous sites with MAF ≥80%); SNV-based framework for bacterial evolutionary dynamics (substitution rates, clonal sweeps, recombination) across panels of metagenomes; ~40 prevalent gut species; no standalone tool name"
+    }
+  },
+  {
+    "doi": "10.1186/s13059-019-1791-3",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": {
+      "tool_name": "MetaCarvel",
+      "year": 2019,
+      "method_category": "de_novo_short",
+      "approach": "de_novo",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "snvs",
+        "assembled_genomes"
+      ],
+      "multi_sample": "no",
+      "language": "Python",
+      "availability": "https://github.com/marbl/MetaCarvel",
+      "license": "MIT",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "A. baumannii 5-strain mixture (SRR1008889/SRR1019232/SRR1030403/SRR1030473)",
+        "E. coli K12 (ERR022075) + O83:H1 (SRR6512538)",
+        "MBARC-26",
+        "CAMI",
+        "HMP gut metagenomes"
+      ],
+      "notes": "Variant-aware metagenomic scaffolder; builds scaffold graph (nodes=contigs, edges=paired reads) on top of MEGAHIT/metaSPAdes assembly; detects structural motifs: 4-node bubbles=strain SNVs, 3-node bubbles=indels/HGT, high-centrality nodes=repeats; 90.3% precision on A. baumannii mixtures"
+    }
+  },
+  {
+    "doi": "10.1186/s12859-019-3301-8",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": {
+      "tool_name": "LEMON",
+      "year": 2019,
+      "method_category": "other",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "other"
+      ],
+      "multi_sample": "no",
+      "language": "Python",
+      "availability": "https://github.com/lichen2018/LEMON",
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "simulated microbiomes (160–2560 species",
+        "20–100 HGT events",
+        "WGSIM 20X",
+        "8 reps) + HMP IBD dataset (real gut metagenomics); validated against metatranscriptome gene fusions (STAR-Fusion)"
+      ],
+      "notes": "Detects HGT events and reconstructs local strain sequences at HGT sites (receptor genome segments with inserted donor sequences). DBSCAN clusters junction reads in 2D space to identify breakpoints; ILP (Eulerian circuit) balances coverage and traverses a connected segment graph to reconstruct local strains. Reference set: 109,419 GTDB bacterial genomes"
+    }
+  },
+  {
+    "doi": "10.1016/j.gpb.2018.12.005",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": {
+      "tool_name": "GPA",
+      "year": 2019,
+      "method_category": "snv_profiling",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "snvs"
+      ],
+      "multi_sample": "no",
+      "language": "Perl",
+      "availability": "https://github.com/IID-DTH/GPA-package",
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "Pool-seq of 44 K. pneumoniae strains (SRP075790",
+        "125bp PE) + BGI human gut metagenomics (MH0001",
+        "MH0005",
+        "MH0018)"
+      ],
+      "notes": "Bayesian negative binomial model for joint CNV and SNV calling in pooled bacterial samples; estimates per-position ploidy allele fractions; corrects SNV allele frequencies using CNV results; includes functional annotation (ANNOVAR, RGI) and optional population comparison mode (Fisher's exact test, R). Limitation: runtime scales exponentially with ploidy number, constraining true metagenomics scalability"
+    }
+  },
+  {
+    "doi": "10.1093/bioinformatics/btz577",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": {
+      "tool_name": "MetaBMF",
+      "year": 2019,
+      "method_category": "de_novo_short",
+      "approach": "de_novo",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "assembled_genomes"
+      ],
+      "multi_sample": "required",
+      "language": "other",
+      "availability": "https://github.com/didi10384/MetaBMF",
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "Simulated (50–150 species",
+        "20–80 samples",
+        "80–160× pooled depth) + 2011 German E. coli STEC O104:H4 outbreak (43 STEC-positive + 10 STEC-negative",
+        "Illumina Hiseq 2500",
+        "150bp) + CHD metagenomics (59 CHD + 43 controls",
+        "Illumina Hiseq 2000)"
+      ],
+      "notes": "Reference-free binning via Binary Matrix Factorization: factorizes a contig × sample read count matrix (X = ΛBP) into a binary membership matrix (B) and abundance matrix (P) using the SAR algorithm. Requires multiple samples with distinct per-species abundance profiles (fundamental assumption). Number of species K estimated by silhouette statistic. Linear computational complexity in number of contigs; 35× faster than MetaBAT. Strain-level resolution demonstrated by identifying E. coli STEC O104:H4 in the 2011 German outbreak"
+    }
+  },
+  {
+    "doi": "10.1109/bhi.2019.8834593",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-15",
+    "characteristics": {
+      "tool_name": "WEVOTEstrain",
+      "year": 2019,
+      "method_category": "other",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "other"
+      ],
+      "multi_sample": "no",
+      "language": "Python",
+      "availability": "https://github.com/aametwally/WEVOTE-strain",
+      "license": null,
+      "real_data_benchmark": false,
+      "benchmark_datasets": [],
+      "notes": "Simulated metagenome: 6 E. coli reference strains (200bp reads, 100 reads/strain, 0–5% substitution error rates)"
+    }
+  },
+  {
+    "doi": "10.1038/s41467-019-10934-2",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-16",
+    "characteristics": {
+      "tool_name": "MetaMaps",
+      "year": 2019,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "long_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": "Perl",
+      "availability": "https://github.com/DiltheyLab/MetaMaps",
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "Simulated: i100 (100 species)",
+        "p25 (25 genomes incl. 5 E. coli + 5 S. aureus strains); real: PacBio HMP Mock Community B (Zymo",
+        "2.9 Gb FASTQ) + Nanopore GridION HMP7 (20 strains); CAMI: 2nd CAMI Challenge Mouse Gut (PacBio",
+        "~5 Gb)"
+      ],
+      "notes": "Minimizer-based approximate mapping to RefSeq (>12,000 genomes, <16 GB RAM in default mode), combined with probabilistic mapping quality scoring (MinHash sketch + binomial model) and EM-based simultaneous read assignment and sample composition estimation (F vector = strain/species frequencies). Outputs per-read mapping locations, alignment identities and qualities, enabling functional analyses (COG assignment, gene presence/absence). Memory-efficient mode available for laptop use. Strain-level precision 65%/recall 61% on real HMP7; r²>0.97 for composition estimation on simulated data."
+    }
+  },
+  {
+    "doi": "10.1038/s41587-019-0191-2",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-16",
+    "characteristics": {
+      "tool_name": "OPERA-MS",
+      "year": 2019,
+      "method_category": "hybrid_assembly",
+      "approach": "de_novo",
+      "input_type": [
+        "short_reads",
+        "long_reads"
+      ],
+      "primary_output": [
+        "assembled_genomes"
+      ],
+      "multi_sample": "no",
+      "language": "C++",
+      "availability": "https://github.com/CSB5/OPERA-MS",
+      "license": "MIT",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "GIS20 mock community (20 species",
+        "6 strains spiked",
+        "Illumina + PacBio + ONT + SLR; ENA PRJEB29139) + HMP staggered mock (Illumina + PacBio) + 28 clinical gut metagenomes from antibiotic-treated patients (Illumina + ONT; PRJEB29152)"
+      ],
+      "notes": "Hybrid assembler: short reads → contigs (MEGAHIT) → long-read assembly graph → Bayesian hierarchical clustering (BIC) → Mash-based species assignment → subspecies-level strain clustering (kernel density + negative binomial CIs) → OPERA-LG scaffolding. Achieves NGA50 >100 kbp with 5× long-read coverage; ~120× contiguity improvement over short-read assemblers; assembled >80 circular sequences (plasmids/phages) including a 263 kbp jumbo phage; enables plasmid-host strain association via coverage correlation"
+    }
+  },
+  {
+    "doi": "10.3389/fgene.2019.00276",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-16",
+    "characteristics": {
+      "tool_name": "UltraStrain",
+      "year": 2019,
+      "method_category": "other",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "other"
+      ],
+      "multi_sample": "no",
+      "language": "other",
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "Simulated: 65 synthetic samples (13 S. enterica strains at 5 abundance levels 10%–0.001%",
+        "ART simulator",
+        "250bp); real: PrecisionFDA CFSAN Pathogen Detection Challenge 2018 (24 contaminated cilantro samples)"
+      ],
+      "notes": "Species-specific strain typing tool for S. enterica in metagenomics. Three-step pipeline: (1) QC (fastp); (2) denoising by mapping reads to a synthetic S. enterica-specific reference genome (403 species-specific 1000bp regions, BWA); (3) strain identification by mapping filtered reads to 380 S. enterica reference genomes + maximum likelihood with L1 regularization to estimate probability of strain presence; refinement step with top N candidate strains. Top performer at PrecisionFDA CFSAN 2018 challenge (8/13 positive samples correctly identified). Does NOT estimate relative abundances"
+    }
+  },
+  {
+    "doi": "10.7717/peerj.6554",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-16",
+    "characteristics": {
+      "tool_name": "TAGMA",
+      "year": 2019,
+      "method_category": "other",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "other"
+      ],
+      "multi_sample": "no",
+      "language": "Python",
+      "availability": "https://github.com/LabGenMO/TAGMA",
+      "license": "GPL-3.0",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "5 in-house Russian fecal metagenomes (RM1-RM5",
+        "Illumina MiSeq 2×250bp)",
+        "147 HMP stool metagenomes (healthy subjects aged 18-40",
+        "HMPDACC)"
+      ],
+      "notes": "Marker-based strain-level profiling using toxin-antitoxin system (TAS) genes as discriminating markers. Two-stage pipeline: (1) all-vs-all BLAST across known strain genomes → discriminating SNPs/indels → gene and strain discernibility matrices; (2) BowTie2 alignment of metagenomic reads to TAS database → presence/absence detection per strain. No abundance quantification. Default scope: Lactobacillus and Bifidobacterium; generalizable to other taxa with custom marker input. Benchmarked on real data only (no simulated). Compared to MetaPhlAn2 and PhymmBL at species level"
+    }
+  },
+  {
+    "doi": "10.1038/s41467-020-16366-7",
+    "decision": "exclude",
+    "exclusion_reason": "not_metagenomic",
+    "exclusion_notes": "Input takes assembled genomes/MAGs, not raw metagenomic reads; phylogenomics tool applicable equally to isolate genomes.",
+    "screened_by": "human",
+    "screening_date": "2026-05-16",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1186/s13059-020-02066-4",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-16",
+    "characteristics": {
+      "tool_name": "spacegraphcats",
+      "year": 2020,
+      "method_category": "other",
+      "approach": "de_novo",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "other"
+      ],
+      "multi_sample": "no",
+      "language": "Python",
+      "availability": "https://github.com/spacegraphcats/spacegraphcats",
+      "license": "BSD-3-Clause",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "podarV mock community (SRR606249",
+        "65 bacterial/archaeal genomes combined and sequenced as metagenome)",
+        "HuSB1 real oil reservoir metagenome (SRR1976948",
+        "23 genome bins from Hu et al. 2016)"
+      ],
+      "notes": "Graph neighborhood indexing/retrieval for large metagenome assembly graphs. Builds a compact De Bruijn graph (cDBG) from raw reads, computes an r-dominating set to partition the cDBG into indexed pieces, then performs linear-time neighborhood queries given a query genome/bin. Core algorithms in Standard ML; Python pipeline wrapper. Retrieves reads graph-proximal to the query to recover sequences missing from genome bins due to strain variation or binning failures. Recovered novel Proteiniclasticum strain genome (2264K novel k-mers, 3.1 Mbp, 100% complete) and ~13% increase in gene content annotations from HuSB1 bins. Does not output strain abundances or haplotypes directly; provides sequence neighborhoods for downstream assembly."
+    }
+  },
+  {
+    "doi": "10.1186/s12864-020-6486-3",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-16",
+    "characteristics": {
+      "tool_name": "QuantTB",
+      "year": 2020,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": "Python",
+      "availability": "https://github.com/AbeelLab/quanttb",
+      "license": "GPL-3.0",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "\"Simulated: 800 four-strain mixes × 4 coverage levels (0.1-20×",
+        "ART v2.5.8",
+        "Illumina HiSeq 2500 101bp PE) across d10/d25/d50/d100 SNP-distance databases\"",
+        "\"Real: 105 WGS datasets from 50 paired clinical M. tuberculosis isolates (REMoxTB trial",
+        "Bryant et al.; BioProject PRJEB2777)\""
+      ],
+      "notes": "Iterative SNP-based strain identification and quantification for mixed M. tuberculosis WGS samples. Reference database of 5637 M. tuberculosis assemblies filtered by SNP distance. Per-sample iterative scoring: selects highest-scoring genome, removes its SNPs from sample and database, repeats until threshold. Detects strains at 1× coverage and ≥5% relative abundance. Also predicts antibiotic resistance and heteroresistance from allele frequencies at curated resistance loci. Outperforms Sigma and StrainSeeker on both simulated and real clinical data"
+    }
+  },
+  {
+    "doi": "10.1186/s13073-020-00747-0",
+    "decision": "exclude",
+    "exclusion_reason": "application_only",
+    "exclusion_notes": "Case study applying Athena read cloud assembler (Bishara et al. 2018 Nat Biotechnol) to longitudinal clinical gut metagenomics; no new computational method introduced",
+    "screened_by": "human",
+    "screening_date": "2026-05-16",
+    "characteristics": null
+  },
+  {
+    "doi": "10.3390/microorganisms8050684",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": {
+      "tool_name": "MG-MLST",
+      "year": 2020,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": "other",
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "\"Simulated P. acnes communities (Sets A/B/C",
+        "100 populations each)\"",
+        "\"\"454 amplicon libraries from 6 P. acnes clinical skin samples (Fitz-Gibbon et",
+        "\"Illumina HiSeq shotgun metagenomes from 26 clinical skin samples (Barnard et al. 2016",
+        "Sci Rep)\""
+      ],
+      "notes": "Combines MLST allele frequency profiling with STRUCTURE's Bayesian ancestry prediction to quantify relative abundances of strain ribotype (RT) groups in metagenomes. Treats the metagenome as a polyploid admixed individual: maps reads to MLST marker genes (Bowtie2, ≥80% identity), calculates per-allele frequencies, inputs allelic profile into STRUCTURE with a supervised \"learning sample\" of reference strains. Works with both shotgun and MLST amplicon data. No dedicated software package; relies on STRUCTURE v2.3.4 with specific parameters (Admixture model, USEPOPINFO, K=6-10). Applied to P. acnes only; compared against MetaMLST and 16S ribotyping."
+    }
+  },
+  {
+    "doi": "10.1093/bioinformatics/btaa1056",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": {
+      "tool_name": "PStrain",
+      "year": 2020,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": "Python",
+      "availability": "https://github.com/wshuai294/PStrain",
+      "license": "MIT",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "CRC colorectal cancer cohort (Hong Kong: 75 CRC + 53 controls; France: 53 CRC + 61 healthy + 27 adenoma)",
+        "Synthetic I-IV (ART/GemSIM; E. coli + S. aureus 10 strains each 100x depth)"
+      ],
+      "notes": "Iterative strain profiling using MetaPhlAn2 marker genes + Bowtie2 + GATK. Key innovation: second-order genotype frequencies (reads spanning adjacent SNV pairs). Infers strain genotypes via dynamic programming and abundances via linear programming. Elbow method for k selection. Compared against StrainFinder and ConStrains"
+    }
+  },
+  {
+    "doi": "10.1093/bioinformatics/btaa081",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": {
+      "tool_name": "LUEVARI",
+      "year": 2020,
+      "method_category": "snv_profiling",
+      "approach": "de_novo",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "snvs"
+      ],
+      "multi_sample": "no",
+      "language": "C++",
+      "availability": "https://github.com/baharpan/cosmo/tree/LueVari",
+      "license": "GPL-3.0",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "Simulated datasets (BEAR simulator; E. coli + AMR genes from MEGARes + 4 species: S. enterica",
+        "S. typhimurium",
+        "S. aureus MSSA476",
+        "C. botulinum",
+        "C. stercorarium; 1M-20X to 3M-40X)",
+        "Beef production facility metagenomes (Noyes et al. 2016; 33 samples; Illumina HiSeq 2500)"
+      ],
+      "notes": "Reference-free SNP caller using read-colored de Bruijn graphs — extends colored de Bruijn graphs with per-read coloring to provide read coherence and avoid chimeric sequences. Detects SNPs in both AMR genes and chromosomal DNA. Reconstructs sequences spanning up to 97.8% of genes. Multiple distinct SNP profiles per gene distinguish allelic variants. Compared against DiscoSNP, Bubbleparse, McCortex."
+    }
+  },
+  {
+    "doi": "10.1371/journal.pone.0244637",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": {
+      "tool_name": "metaVaR",
+      "year": 2020,
+      "method_category": "population_genetics",
+      "approach": "de_novo",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "population_diversity"
+      ],
+      "multi_sample": "required",
+      "language": "R",
+      "availability": "https://github.com/madoui/metaVaR",
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "Simulated (metaSim; 6 bacterial species: E. coli NC_000913.3",
+        "P. aeruginosa NC_002516.2",
+        "Y. pestis NC_003143.1",
+        "R. tropici NC_020059.1",
+        "R. phaseoli NZ_CP013532.1",
+        "R. capsulatus NC_014034.1; 7 communities with varying abundances)",
+        "Mediterranean marine metagenomes (5 samples; O. nana zooplankton)"
+      ],
+      "notes": "Introduces metavariant species (MVS) concept — species represented by intra-species SNP polymorphisms without a reference genome. Pipeline: reference-free variant calling (DiscoSNP++) → mDBSCAN-WMIN clustering by locus coverage covariation across samples → population genomic metrics (pairwise-F_ST, LK for natural selection). Requires ≥5 metagenomic samples. No license on GitHub. Real data applied to non-microbial zooplankton (O. nana) but simulated benchmarks use bacteria"
+    }
+  },
+  {
+    "doi": "10.1109/bibm49941.2020.9313313",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": {
+      "tool_name": "MegaPath-Nano",
+      "year": 2020,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "long_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": "other",
+      "availability": "https://github.com/HKU-BAL/MegaPath-Nano",
+      "license": "BSD-3-Clause",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "ZymoBIOMICS Microbial Community Standards (GridION; even and log distributions; 1.2GiB and 10GiB datasets mixed with 95% human NA12878 reads)",
+        "5 clinical patient isolates (K. pneumoniae",
+        "E. coli x2",
+        "P. mirabilis",
+        "Proteus spp.; MinION VolTRAX V2 R9.4.1 flowcells; AMR benchmarking)"
+      ],
+      "notes": "Successor to NGS-based MegaPath, adapted for ONT long reads. Pipeline: QC/filtering → human+decoy filtering → minimap2 alignment to RefSeq → alignment reassignment algorithm (resolves multi-mapped reads by global read distribution) → strain-level taxonomic profiling. Also includes drug-level AMR detection integrating 5 databases (CARD, ResFinder, AMRfinder, MEGARes, CBMAR) via consensus-based approach. Compared against WIMP, Kraken2/Bracken, MetaMaps (taxonomy); ARMA, ARGpore (AMR)"
+    }
+  },
+  {
+    "doi": "10.12688/wellcomeopenres.15639.2",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": {
+      "tool_name": "mSWEEP",
+      "year": 2020,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": "C++",
+      "availability": "https://github.com/PROBIC/mSWEEP",
+      "license": "MIT",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "504 single-colony isolates for validation (C. jejuni",
+        "C. coli",
+        "E. coli",
+        "K. pneumoniae",
+        "S. epidermidis; 3815 reference sequences)",
+        "87 synthetic E. coli mixture samples (10 lineages; depths 50x-0.10x)",
+        "96 Vietnamese E. coli plate sweeps (Illumina HiSeq; 48 diarrheal + 48 healthy children)",
+        "116 C. jejuni/C. coli plate sweeps",
+        "179 K. pneumoniae plate sweeps"
+      ],
+      "notes": "Pipeline for plate sweep metagenomics (enrichment cultures) but applicable to standard shotgun metagenomics. Phase 1: pseudoalignment (kallisto) against reference sequences grouped by biological criteria (clonal complex, MLST sequence type). Phase 2: beta-binomial mixture model inferred by fast collapsed variational inference estimates lineage relative abundances. Detection thresholds from resampling control false positives. Compared against BIB and metakallisto"
+    }
+  },
+  {
+    "doi": "10.3390/toxins12060388",
+    "decision": "exclude",
+    "exclusion_reason": "application_only",
+    "exclusion_notes": "Update/validation study of TAGMA (Klimina et al. 2019 PeerJ, already included). Expands the TAS type II gene catalog from lactobacilli/bifidobacteria to 1346 strains/489 species/49 genera. No new algorithmic contribution — same pipeline (BLASTN + BowTie2 + marker identification) with an expanded reference database. Applied to 20 WGS fecal metagenomes + 9 simulated samples",
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": null
+  },
+  {
+    "doi": "10.3390/ijms21030944",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": {
+      "tool_name": "UniSeq / UniTestExpress",
+      "year": 2020,
+      "method_category": "other",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "other"
+      ],
+      "multi_sample": "no",
+      "language": "other",
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "\"SRX187518\"",
+        "\"SRX187521\"",
+        "\"SRX187522\"",
+        "\"SRX187523\"",
+        "\"SRX187524\"",
+        "\"SRX187525\"",
+        "\"SRX187526\"",
+        "\"SRX187527\""
+      ],
+      "notes": "Introduces UniTestExpress (new) and updates UniSeq (originally 2017) for phylogroup-level profiling of E. coli in shotgun metagenomes using unique k-mer barcodes. Phylogroup-specific cumulative 22-mer sets built from 124 reference genomes; marker k-mers searched in metagenomes to detect intraspecies (phylogroup) presence. Applied to 4 healthy + 4 Crohn's disease gut metagenomes (NCBI BioProject PRJNA175224)"
+    }
+  },
+  {
+    "doi": "10.1038/s41564-021-00966-0",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": {
+      "tool_name": "Strainer (Aggarwala et al.)",
+      "year": 2021,
+      "method_category": "strain_tracking",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_tracking"
+      ],
+      "multi_sample": "required",
+      "language": "Python",
+      "availability": "https://bitbucket.org/faithj02/strainer-metagenomics/src/master/",
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "PRJNA637878"
+      ],
+      "notes": "k-mer based strain tracking requiring cultured and whole-genome-sequenced reference isolates from the same samples. Introduces PEDS (Proportional Engraftment of Donor Strains) metric. Enrichment score in module 3 requires comparison to unrelated/negative-control metagenomes. Applied to 13 FMT donor-recipient pairs (recurrent CDI) with longitudinal sampling up to 5 years. Benchmarked against inStrain, ConStrains, StrainFinder on gnotobiotic mouse data. Bitbucket: faithj02/strainer-metagenomics; Zenodo DOI: 10.5281/zenodo.5191788. Language: Python and R"
+    }
+  },
+  {
+    "doi": "10.1002/cpz1.218",
+    "decision": "exclude",
+    "exclusion_reason": "review_or_commentary",
+    "exclusion_notes": "Protocol/tutorial paper published in Current Protocols describing how to use the existing mOTUs tool (v3.0.0). The original mOTUs2 method — including SNV-based strain population profiling — was published in Milanese et al. 2019 (Nature Communications, DOI: 10.1038/s41467-019-08844-4). No new algorithmic contribution; GitHub: github.com/motu-tool/mOTUs; language: Python 3.",
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1099/mgen.0.000552",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": {
+      "tool_name": "RefSNPer",
+      "year": 2021,
+      "method_category": "snv_profiling",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "snvs"
+      ],
+      "multi_sample": "no",
+      "language": "Python",
+      "availability": "https://gitlab.com/bfr_bioinformatics/refsnper",
+      "license": "BSD 3-Clause",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "ERP121102"
+      ],
+      "notes": "New pipeline for species/strain prediction from WMS data by mapping reads to reference genomes and identifying the minimum SNP density match. Applied to Brucella detection in raw milk (artificially spiked cow's milk + 5 naturally contaminated milk samples from cattle/buffalo/goat in Egypt). Outperforms Mash Screen for species/strain prediction at low read depths (needs ≥1000 genus-specific reads for species, ≥4000 for strain). Application context is food safety / pathogen detection. GitLab: gitlab.com/bfr_bioinformatics/refsnper"
+    }
+  },
+  {
+    "doi": "10.7554/elife.65088",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": {
+      "tool_name": "StrainPhlAn 3 / PanPhlAn",
+      "year": 2021,
+      "method_category": "strain_tracking",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "population_diversity"
+      ],
+      "multi_sample": "beneficial",
+      "language": "Python",
+      "availability": null,
+      "license": "MIT",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "\"CAMI benchmark (synthetic)\"",
+        "\"CRC metagenomes (9 cohorts",
+        "1262 samples)\"",
+        "\"IBDMDB (1635 MGX + 817 MTX)\""
+      ],
+      "notes": "Major updated version of the bioBakery platform. StrainPhlAn 3 profiles strain-level SNVs from MetaPhlAn 3 marker genes to reconstruct sample-specific consensus sequences and build strain phylogenies. PanPhlAn 3 complements with pangenome-based gene presence-absence analysis. Applied to 4077 human gut metagenomes revealing two biogeographically distinct sub-clades of R. bromii"
+    }
+  },
+  {
+    "doi": "10.7717/peerj.11884",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": {
+      "tool_name": "StrainFLAIR",
+      "year": 2021,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": "Python",
+      "availability": "https://github.com/kevsilva/StrainFLAIR",
+      "license": "AGPL-3.0",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "PRJEB42498"
+      ],
+      "notes": "Variation-graph based strain profiling. Indexes protein-coding genes of reference genomes as gene families in a variation graph (vg toolkit); maps reads to the graph (vg mpmap); assigns reads to colored-paths (strain-specific gene variants) via two-step attribution; computes strain abundances from strain-specific gene abundances. Can detect strains absent from the reference by intermediate proportions of detected specific genes. Benchmarked on simulated E. coli strain mixtures and a real mock dataset (91 strains, PRJEB42498, Illumina HiSeq 3000). Compared against Kraken2"
+    }
+  },
+  {
+    "doi": "10.3390/life11111246",
+    "decision": "exclude",
+    "exclusion_reason": "application_only",
+    "exclusion_notes": "Applies UniSeq/UniTestExpress k-mer barcoding (Panyukov et al. 2020, IJMS, already screened as paper 85) to profile Lacticaseibacillus paracasei strain-level presence in 117 public human gut metagenomes. No new method introduced; purely an ecological application study",
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1128/msystems.00591-21",
+    "decision": "exclude",
+    "exclusion_reason": "application_only",
+    "exclusion_notes": "Diagnostic pipeline for Xylella fastidiosa (plant pathogen) subspecies and strain detection in plant leaf metagenomes. Combines existing tools (Kraken2 + custom Xf database + 5 others) with no new algorithm. Applied/surveillance work only",
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": null
+  },
+  {
+    "doi": "10.3389/fmicb.2021.738284",
+    "decision": "exclude",
+    "exclusion_reason": "application_only",
+    "exclusion_notes": "Proof-of-concept applying existing tools (Kraken2, Metamaps, BLAST-based in silico DNA walking from prior publication, bcftools SNP calling) to MinION/Flongle ONT long-read metagenomics for STEC foodborne outbreak investigation. No new computational method; adapts an existing Illumina workflow to long reads",
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1128/mbio.02863-20",
+    "decision": "exclude",
+    "exclusion_reason": "application_only",
+    "exclusion_notes": "Longitudinal shotgun metagenomics of CF lung sputum (4 patients, 25 samples, Illumina HiSeq 4000). Introduces a temporal SNV clustering proof-of-concept for lineage delineation (t-SNE on allele frequency time series), but implemented entirely using existing tools (metaSNV, t-SNE, PCA, DESMAN, mOTUs, PanPhlAn). No new software released; primary contribution is biological/clinical insight. Labelled Research Article, not methods paper",
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1016/j.cell.2021.03.024",
+    "decision": "exclude",
+    "exclusion_reason": "review_or_commentary",
+    "exclusion_notes": "Large-scale epidemiological study (338 individuals, 4-year follow-up, Lifelines-DEEP cohort) applying existing SNP haplotype profiling and structural variant (dSV/vSV) methods to characterize longitudinal gut microbiome stability. The microbial fingerprinting approach (stepwise feature selection classifier) uses existing strain-level data types with standard ML. No new computational method introduced.",
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1093/bib/bbac004",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": {
+      "tool_name": "MIST",
+      "year": 2022,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": "Python",
+      "availability": "https://github.com/pandafengye/MIST",
+      "license": "GPL-2.0",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "PRJNA728968"
+      ],
+      "notes": "Metagenomic Intra-Species Typing (MIST) for strain-level typing of clinical mNGS body fluid samples. Four modules: Species (pan-genome + Bowtie2), Cluster (ANI-based hierarchical reference clustering via FastANI), Index, and Strain (MLE-based abundance estimation from read mismatch probability matrix). Designed for ultra-low pathogen loads (0.001x-1x depth). Hierarchical ANI database (98%, 99%, 99.9%, 99.99%) enables resolution-adaptive typing. Benchmarked on synthetic E. coli mixtures and 359 culture-positive + 359 culture-negative body fluid specimens (A. baumannii, K. pneumoniae, E. coli, S. aureus). Compared against StrainEst"
+    }
+  },
+  {
+    "doi": "10.1002/cpz1.604",
+    "decision": "exclude",
+    "exclusion_reason": "review_or_commentary",
+    "exclusion_notes": "Current Protocols tutorial paper describing usage of MIDAS2 (four basic protocols + four support protocols). The MIDAS2 method was introduced in a separate primary publication (Zhao et al. 2022a). No new algorithm introduced here",
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1109/itme56794.2022.00145",
+    "decision": "not_retrieved",
+    "exclusion_reason": null,
+    "exclusion_notes": "no full text available",
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": null
+  },
+  {
+    "doi": "10.3389/fgene.2022.868280",
+    "decision": "exclude",
+    "exclusion_reason": "application_only",
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1093/bib/bbad351",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": {
+      "tool_name": "Qmatey",
+      "year": 2023,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": "R",
+      "availability": "https://github.com/bodeolukolu/Qmatey",
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "MBARC-26 mock community (Illumina HiSeq",
+        "SRX1836716/SRR3656745)",
+        "Maize rhizosphere (Rp1-D21 mutant/wild-type",
+        "16S/OmeSeq-qRRS/shotgun)",
+        "Sweetpotato leaf metagenome (454 F1 progenies",
+        "GBSpoly)"
+      ],
+      "notes": "New automated pipeline for strain-level taxonomic binning and profiling using exact matching of diagnostic reads (≥32 bp strain-specific sequences) with optimized multi-processed MegaBLAST and cross-rank validation. Supports shotgun WGS, 16S amplicon, and reduced representation sequencing"
+    }
+  },
+  {
+    "doi": "10.1136/gutjnl-2023-iddf.106",
+    "decision": "not_retrieved",
+    "exclusion_reason": null,
+    "exclusion_notes": "no full-text available",
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": null
+  },
+  {
+    "doi": "10.26502/jbsb.5107065",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": {
+      "tool_name": "SMS",
+      "year": 2023,
+      "method_category": "haplotype_reconstruction",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "haplotypes"
+      ],
+      "multi_sample": "required",
+      "language": "Python",
+      "availability": "https://github.com/saidiWang/SMS",
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "\"702 simulated datasets (dwgsim",
+        "3 bacterial genomes",
+        "2-4 strains",
+        "5-35 samples",
+        "100-300X)\"",
+        "\"195 experimental M. tuberculosis datasets (Sobkowiak et al. 2018",
+        "mixed infections",
+        "ERR323056 et al.)\""
+      ],
+      "notes": "Novel method for de novo strain genome reconstruction from multiple shotgun metagenomic samples. Uses Zero-Inflated Poisson (ZIP) distributions to model per-strain SNP coverage variation across samples, with iterative strain splitting/merging via likelihood ratio tests. Requires species reference genome. Extends same group's prior tool mixtureS to multi-sample framework"
+    }
+  },
+  {
+    "doi": "10.1016/j.xpro.2022.101964",
+    "decision": "exclude",
+    "exclusion_reason": "review_or_commentary",
+    "exclusion_notes": "STAR Protocols article describing step-by-step protocol for using Maast and GT-Pro (previously published tools). No full-text PDF available. Protocol journal equivalent to Current Protocols — no new method introduced",
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1038/s41467-024-52713-8",
+    "decision": "exclude",
+    "exclusion_reason": "application_only",
+    "exclusion_notes": "Clinical longitudinal study of LRT microbiome in 157 ICU patients (453 samples, 3 hospitals). Introduces CMEM, a wet-lab microbial DNA enrichment protocol (Chelex100-based), not a computational method",
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1038/s42003-024-06720-6",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": {
+      "tool_name": "PathoTracker",
+      "year": 2024,
+      "method_category": "strain_tracking",
+      "approach": "reference_based",
+      "input_type": [
+        "long_reads"
+      ],
+      "primary_output": [
+        "strain_tracking"
+      ],
+      "multi_sample": "beneficial",
+      "language": "other",
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "\"29 clinical CMg Nanopore samples (K. pneumoniae",
+        "from Guo et al.)\"",
+        "\"100 bootstrap sampling tests from 1187 K. pneumoniae isolates database\""
+      ],
+      "notes": "online platform for K. pneumoniae strain typing from clinical metagenomic (CMg) Nanopore data. Core novelty: multilevel pan-genome database with gene-isolate-cluster index (52x RAM reduction vs FastANI) and new BLAST-based scoring (S_cluster, S_isolate) enabling strain identification from as few as 8 reads after 1h Nanopore sequencing. Outputs ST/KL type, AMR genes, virulence genes, phylogenetic placement, outbreak alerts. K. pneumoniae-specific."
+    }
+  },
+  {
+    "doi": "10.1093/bioadv/vbaf297",
+    "decision": "exclude",
+    "exclusion_reason": "no_strain_level",
+    "exclusion_notes": "Downstream SNP prioritization toolkit — takes pre-annotated SNP lists (e.g. from Snippy) and ranks them by composite functional impact score (read depth, amino acid physicochemical properties, UniProt domain overlap). Does not process raw metagenomic data, does not achieve strain-level resolution",
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1016/j.chom.2024.03.005",
+    "decision": "exclude",
+    "exclusion_reason": "no_strain_level",
+    "exclusion_notes": "Introduces ISOSDB (22,713 IS elements from genomes/MAGs) and pseudoR (split-read R pipeline for detecting IS element insertions in metagenomics). Detects IS insertion allele frequencies at population level from fecal metagenomes (ITA, JPN, MDG cohorts). Does not resolve or identify strains — characterizes mobile genetic element dynamics, not strain-level composition",
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1128/jcm.01178-24",
+    "decision": "exclude",
+    "exclusion_reason": "application_only",
+    "exclusion_notes": "Develops a 9-target mPCR amplicon sequencing assay (wet lab primer design) for culture-independent B. pertussis epidemic lineage typing from clinical swabs. Shotgun metagenomics used for validation only, using existing tools (MetaWRAP, Kraken2, Snippy, MGTdb). Custom debug-mpcr Snakemake pipeline is a straightforward SNP-calling wrapper. Applied to 178 Australian clinical samples (2010-2012, 2019). No new computational strain-level metagenomics method",
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1101/2024.08.08.607172",
+    "decision": "exclude",
+    "exclusion_reason": "other",
+    "exclusion_notes": "preprint",
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1101/2023.01.25.525531",
+    "decision": "exclude",
+    "exclusion_reason": "other",
+    "exclusion_notes": "preprint",
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1186/s40168-025-02249-w",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": {
+      "tool_name": "Meteor2",
+      "year": 2025,
+      "method_category": "snv_profiling",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "snvs"
+      ],
+      "multi_sample": "required",
+      "language": "Python",
+      "availability": "https://github.com/metagenopolis/meteor",
+      "license": "GPL-3.0",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "\"Simulated: human gut (100 samples",
+        "914 species",
+        "wgsim 10M PE 100bp) and mouse gut (62 samples",
+        "534 species)\"",
+        "\"Real: FMT cohort (71 samples",
+        "4 donors + 18 recipients at 4 timepoints",
+        "BioProject PRJNA928744)\""
+      ],
+      "notes": "Unified TFSP (Taxonomic, Functional, Strain-level Profiling) pipeline using environment-specific Metagenomic Species Pan-genomes (MSPs; 10 ecosystems, 63.5M genes, 11,653 MSPs). Strain-level: SNV calling via Freebayes on MSP signature genes to build sample-specific consensus genotypes, then pairwise mutation rates and phylogenetic trees via GTR model. Multi-sample required for mutation rate computation (MSPs must appear in >=2 samples). Outperforms StrainPhlAn4 and inStrain in number of pairwise strain comparisons. Fast mode uses 100 signature genes per MSP"
+    }
+  },
+  {
+    "doi": "10.1080/19490976.2025.2487840",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": {
+      "tool_name": "MAGEnTa",
+      "year": 2025,
+      "method_category": "strain_tracking",
+      "approach": "de_novo",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_tracking"
+      ],
+      "multi_sample": "required",
+      "language": "other",
+      "availability": "https://github.com/suzieh/magenta_og",
+      "license": "GPL-3.0",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "\"Simulated: 15 donor/pre-MTT pairs from C. difficile FMT dataset",
+        "11 mixtures per pair at 10% intervals (0-100% donor",
+        "8.75M reads each)\"",
+        "\"Real: Ulcerative colitis RCT (NCT03948919",
+        "27 participants",
+        "NovaSeq 6000",
+        "avg 24M reads/sample)\""
+      ],
+      "notes": "Pipeline for strain-level donor microbiome engraftment tracking in FMT/MTT studies. De novo assembles MAGs from donor and pre-treatment patient samples using metaSPAdes, builds Bowtie2 databases, aligns post-treatment reads to both databases, then applies Bayesian estimation to redistribute ambiguous reads to donor vs. patient origin. Outputs engrafted/persistent/novel read proportions plus list of engrafted MAGs for downstream taxonomic/functional analysis. Requires deep WGS for baseline/donor samples, robust to shallow depth for post-MTT samples. Validated against 16S SourceTracker in UC trial"
+    }
+  },
+  {
+    "doi": "10.1186/s40168-025-02052-7",
+    "decision": "exclude",
+    "exclusion_reason": "no_strain_level",
+    "exclusion_notes": "PhaseFinderDC detects and tracks genomic inversion element (inverton) orientations in metagenomic data from defined communities. Characterizes phase variation (forward/reverse orientation of invertible promoter elements) within known strains — not strain-level composition, abundance, or identity. Requires fully known reference genomes for all community members (hCom2 defined community)",
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": null
+  },
+  {
+    "doi": "10.64898/2025.12.01.691549",
+    "decision": "exclude",
+    "exclusion_reason": "other",
+    "exclusion_notes": "preprint",
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1158/1538-7445.am2025-6299",
+    "decision": "exclude",
+    "exclusion_reason": "other",
+    "exclusion_notes": "abstract",
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1038/s41564-025-02164-8",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": {
+      "tool_name": "LongTrack",
+      "year": 2025,
+      "method_category": "strain_tracking",
+      "approach": "de_novo",
+      "input_type": [
+        "long_reads"
+      ],
+      "primary_output": [
+        "strain_tracking"
+      ],
+      "multi_sample": "required",
+      "language": "Python",
+      "availability": "https://github.com/fanglab/LongTrack",
+      "license": "CC BY-NC-SA 4.0",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "Simulated: in silico spike-in (C. tyrobutyricum + T. sanguinis into D1/R1; nanosim + bbmap)",
+        "Real: rCDI FMT (4 cases",
+        "3 donors + 4 recipients",
+        "Nanopore + Illumina",
+        "up to 5-year follow-up",
+        "BioProject PRJNA1101882)",
+        "Real: IBD FMT (2 patients",
+        "6 donors",
+        "Nanopore + Illumina)",
+        "Ground truth: 184 cultured isolate genomes from prior study"
+      ],
+      "notes": "FMT strain tracking via long-read de novo MAG assembly. Three steps: (1) extract strain-unique k-mers (k=31) from long-read MAGs using KMC, filtered against 100k bacterial genomes; (2) retain only k-mers from shared genomic regions (Mummer) among co-existing strains to prevent false positives from MAG incompleteness; (3) map short reads from post-FMT samples to strain-unique k-mers (Bowtie2, ≥95% confidence). Long-read MAG pipeline: Flye → MaxBin2 → Strainberry (haplotype phasing) → metaWRAP. Also detects structural variations (Sniffles) and DNA methylation (Nanodisco) within engrafted strains. Achieves precision 1.00 and specificity 1.00 vs. culture-based ground truth. Data: BioProject PRJNA1101882"
+    }
+  },
+  {
+    "doi": "10.1101/2025.01.06.631550",
+    "decision": "exclude",
+    "exclusion_reason": "other",
+    "exclusion_notes": "preprint",
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1101/2025.09.04.674052",
+    "decision": "exclude",
+    "exclusion_reason": "other",
+    "exclusion_notes": "preprint",
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1093/bioinformatics/btx106",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-05-17",
+    "characteristics": {
+      "tool_name": "metakallisto",
+      "year": 2017,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": "Python",
+      "availability": "https://github.com/pachterlab/metakallisto",
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "Simulated: Illumina100 (100 bacterial genomes",
+        "53.33M 75bp reads",
+        "iMESSi simulator; Mende et al. 2012)",
+        "Real: Human saliva microbiome (HMP",
+        "3 samples pooled: SRS014468",
+        "SRS015055",
+        "SRS019120; 9.3M 60-100bp PE reads)"
+      ],
+      "notes": "Adapts kallisto pseudoalignment + EM to metagenomics for strain/individual genome abundance estimation. Uses Mash pre-filtering to scale to 29,698 Ensembl bacterial genomes. Outperforms Bracken and CLARK at strain level; Bracken and CLARK do not produce strain-level output"
+    }
+  },
+  {
+    "doi": "10.1101/gr.5431206",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-06-02",
+    "characteristics": {
+      "tool_name": "PIIM",
+      "year": 2006,
+      "method_category": "population_genetics",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "population_diversity"
+      ],
+      "multi_sample": "no",
+      "language": "other",
+      "availability": "http://ib.berkeley.edu/labs/slatkin/software.html",
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "\"activated sludge bioreactor (Martin et al. 2006)\""
+      ],
+      "notes": "First method for population genetic parameter inference (theta, R) from metagenomic assemblies; integrates Phred quality scores into composite likelihood to avoid bias from arbitrary quality cutoffs; empirical Bayes quality scores for SNP filtering in metagenomes"
+    }
+  },
+  {
+    "doi": "10.1186/1471-2105-8-398",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-06-02",
+    "characteristics": {
+      "tool_name": "Strainer (Eppley et al.)",
+      "year": 2007,
+      "method_category": "haplotype_reconstruction",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "haplotypes"
+      ],
+      "multi_sample": "no",
+      "language": "Java",
+      "availability": "http://bioinformatics.org/strainer",
+      "license": "LGPL",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "\"AMD community (Tyson et al. 2004) — Ferroplasma type I/II",
+        "Leptospirillum group II\""
+      ],
+      "notes": "GUI tool for visualization of read alignments and SNP-based strain haplotype reconstruction; variant enumeration algorithm links reads by overlapping identical sequences to explore all coexisting strain paths; input: ACE (Phrap) or BLAST alignments; avg 6 variant sequences per gene (1.9% nt divergence) in Ferroplasma type I"
+    }
+  },
+  {
+    "doi": "10.1101/gr.074187.107",
+    "decision": "exclude",
+    "exclusion_reason": "not_metagenomic",
+    "exclusion_notes": "Human population genetics paper estimating nucleotide diversity from Celera Genomics shotgun assembly of multiple human individuals. No microbial community or metagenomic data involved",
+    "screened_by": "human",
+    "screening_date": "2026-06-02",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1093/bioinformatics/btr216",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-06-02",
+    "characteristics": {
+      "tool_name": "Meta-IDBA",
+      "year": 2011,
+      "method_category": "de_novo_short",
+      "approach": "de_novo",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "assembled_genomes"
+      ],
+      "multi_sample": "no",
+      "language": "other",
+      "availability": "http://www.cs.hku.hk/∼alse/metaidba",
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "HMP dorsum of tongue (SRX024329)"
+      ],
+      "notes": "De Bruijn graph assembler distinguishing sp-branches (intra-species/strain-level polymorphisms) from cr-branches (inter-species common regions); multiple alignment consensus captures strain variants; N50 1.5-7x better than Velvet/ABySS/SOAPdenovo on simulated metagenomes"
+    }
+  },
+  {
+    "doi": "10.1371/journal.pone.0024975",
+    "decision": "exclude",
+    "exclusion_reason": "application_only",
+    "exclusion_notes": "Uses existing tools (Nucmer/Promer recruitment plots) to identify pathogen-specific genomic islands absent from healthy metagenomes. No new algorithm, tool, or pipeline developed",
+    "screened_by": "human",
+    "screening_date": "2026-06-02",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1128/aem.00063-11",
+    "decision": "exclude",
+    "exclusion_reason": "not_metagenomic",
+    "exclusion_notes": "Microarray hybridization approach (4x44K Agilent), not shotgun sequencing. Probe set designed from pangenome clustering of known Dehalococcoides genomes; applied to environmental DNA via hybridization, not metagenomics",
+    "screened_by": "human",
+    "screening_date": "2026-06-02",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1089/cmb.2012.0058",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-06-02",
+    "characteristics": {
+      "tool_name": "dBG deconv. (Wang et al.)",
+      "year": 2012,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": "other",
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "HMP oral and gut metagenomes (HMIWGS Build 1.0)"
+      ],
+      "notes": "A-Bruijn graph collapses shared genomic regions across closely-related reference genomes; two estimators: unique-region RPKM and Poisson redundant model (hill-climbing MLE); resolves T. denticola strain proportions in HMP oral metagenomes (R2 > 0.94); reduces reference size 57-68%; no formal software release"
+    }
+  },
+  {
+    "doi": "10.1093/bioinformatics/btt502",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-06-02",
+    "characteristics": {
+      "tool_name": "MaryGold",
+      "year": 2013,
+      "method_category": "de_novo_short",
+      "approach": "de_novo",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "other"
+      ],
+      "multi_sample": "beneficial",
+      "language": "other",
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "\"infant gut microbiome (premature",
+        "days 10-21)\"",
+        "\"kimchi fermentation (10 time points)\"",
+        "\"AMD biofilms (Richmond Mine",
+        "Illumina HiSeq2000 + 454)\""
+      ],
+      "notes": "Reference-free bubble detection via bi/triconnected SPQR decomposition in contig graphs; output is variation-aware multiallelic supercontigs (collapsed bubbles), not phased haplotypes; detects complex bubbles (>2 hops) unlike Bambus 2; 28.7% sensitivity vs 6.7% on 7 E. coli strains; supports comparative metagenomics via co-assembly"
+    }
+  },
+  {
+    "doi": "10.1186/1471-2105-14-s5-s2",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-06-02",
+    "characteristics": {
+      "tool_name": "metaBEETL",
+      "year": 2013,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": "C++",
+      "availability": "https://github.com/BEETL/BEETL",
+      "license": "BSD-2-Clause",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "HMP throat sample SRS013948"
+      ],
+      "notes": "BWT-based taxonomic classifier; classifies to lowest unambiguous taxonomic node (strain-level when match is unambiguous); no upper bound on reference database size (unlike Bowtie/BWA ~3 GB limit); 1 GB RAM vs 13 GB for CARMA3/MEGAN; strain-level resolution claimed but not quantitatively benchmarked"
+    }
+  },
+  {
+    "doi": "10.1186/1471-2164-14-s8-s4",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-06-02",
+    "characteristics": {
+      "tool_name": "MetaID",
+      "year": 2013,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": "other",
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": false,
+      "benchmark_datasets": [],
+      "notes": "Alignment-free n-gram (n=12) method; weighted combination of unique + common n-grams via damping factor (log-ratio); 99.31% strain-level accuracy (10-fold CV on 2031 genomes); surpasses MetaCV, MEGAN, Phymm, MetaPhlAn on simulated data; validated on simulated data only (no real metagenome benchmark)"
+    }
+  },
+  {
+    "doi": "10.1186/2049-2618-2-33",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-06-02",
+    "characteristics": {
+      "tool_name": "PathoScope 2.0",
+      "year": 2014,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": "Python",
+      "availability": "https://sourceforge.net/projects/pathoscope",
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "\"E. coli O104:H4 STEC outbreak clinical samples (ERP001956)\""
+      ],
+      "notes": "6-module pipeline (PathoLib, PathoQC, PathoMap/Bowtie2, PathoID, PathoDB, PathoReport); PathoID uses penalized weighted EM (bit-score weighting + genome-length correction + user priors + multi-mapping penalty); 25/25 simulated strains, 40/40 clinical STEC samples correctly identified; avg 17 min/sample vs >8h for ReadScan"
+    }
+  },
+  {
+    "doi": "10.1093/nar/gku138",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-06-02",
+    "characteristics": {
+      "tool_name": "GSMer",
+      "year": 2014,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": "other",
+      "availability": "https://github.com/qichao1984/GSMer",
+      "license": "GPL-2.0",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "Strain-specific 50-mer markers (GSMs) pre-computed from 5390 reference genomes via meryl + MEGABLAST filtering; 8.77M strain-specific + 11.7M species-specific GSMs; identifies strains directly from raw reads without assembly; 50 GSMs/strain sufficient for ~90% detection at >=0.25x coverage; applied to T2D and obesity cohorts"
+      ],
+      "notes": "Strain-specific 50-mer markers (GSMs) pre-computed from 5390 reference genomes via meryl + MEGABLAST filtering; 8.77M strain-specific + 11.7M species-specific GSMs; identifies strains directly from raw reads without assembly; 50 GSMs/strain sufficient for ~90% detection at >=0.25x coverage; applied to T2D and obesity cohorts"
+    }
+  },
+  {
+    "doi": "10.1186/1471-2105-15-242",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-06-02",
+    "characteristics": {
+      "tool_name": "TAEC",
+      "year": 2014,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": "R",
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "oral metagenomes (MG-RAST, 454 pyrosequencing)",
+        "Crohn's disease metagenomes"
+      ],
+      "notes": "Two-step: (1) iterative elimination of false genomes whose signal is explained by cross-mapping from closely related genomes; (2) abundance correction via linear system with simulated genomic similarity matrix; outperforms GASiC and TAMER; strain-level resolution demonstrated for P. gingivalis (3 strains) in oral metagenomes; implemented in R+C"
+    }
+  },
+  {
+    "doi": "10.1038/nbt.3319",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-06-02",
+    "characteristics": {
+      "tool_name": "ConStrains",
+      "year": 2015,
+      "method_category": "snv_profiling",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "snvs",
+        "strain_proportions"
+      ],
+      "multi_sample": "beneficial",
+      "language": "Python",
+      "availability": "https://bitbucket.org/luo-chengwei/constrains/src/master/",
+      "license": "GPL-3.0",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "cystic fibrosis lung microbiome (B. dolosa, 6 patients)",
+        "infant gut development cohort (54 samples, 9 subjects, 3 years)"
+      ],
+      "notes": "MetaPhlAn + PhyloPhlAn core genes as dual reference; SNP-flow directed graph (SCCs, allele capacities) infers strain compositions per sample; MCMC Metropolis-Hastings + AICc selects optimal strain count k; outputs uniGcodes (SNP-type strain IDs) and per-strain proportions; scales to 322 samples / 1361 strains / 320 species (3.2 Tb)"
+    }
+  },
+  {
+    "doi": "10.1186/s13073-015-0176-9",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-06-02",
+    "characteristics": {
+      "tool_name": "WG-FAST",
+      "year": 2015,
+      "method_category": "snv_profiling",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "other"
+      ],
+      "multi_sample": "no",
+      "language": "Python",
+      "availability": "https://github.com/jasonsahl/wgfast",
+      "license": "GPL-3.0",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "E. coli O104:H4 outbreak metagenomes (53 stool datasets, 2011 Germany outbreak, SRA)"
+      ],
+      "notes": "Requires pre-built NASP SNP matrix + RAxML reference phylogeny + reference genome assembly; calls SNPs at known positions only (GATK) from low-coverage reads (<1x acceptable, min ~200-500 read pairs); places partial SNP genotype into existing phylogeny via EPA (RAxML); output is phylogenetic placement + patristic distances + p-value confidence (100-iteration subsampling); designed for clinical/epidemiological pathogen genotyping from complex specimens without culture; correctly genotyped 12 confirmed O104:H4 samples plus 4 additional mixed samples"
+    }
+  },
+  {
+    "doi": "10.1093/femsle/fnu047",
+    "decision": "exclude",
+    "exclusion_reason": "not_metagenomic",
+    "exclusion_notes": "PCR amplicon approach: cel48A marker fragment amplified from bulk rumen DNA, cloned into pGEM-T, Sanger sequenced (200 sequences, 4 animals). No shotgun sequencing, no computational strain-level method. 'Metagenomic DNA' used only as PCR template in the classical molecular ecology sense",
+    "screened_by": "human",
+    "screening_date": "2026-06-02",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1371/journal.pone.0117711",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-06-02",
+    "characteristics": {
+      "tool_name": "MicrobeGPS",
+      "year": 2015,
+      "method_category": "abundance_estimation",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions"
+      ],
+      "multi_sample": "no",
+      "language": "Python",
+      "availability": "https://sourceforge.net/projects/microbegps",
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "\"HMP mock community (21 bacteria",
+        "in vitro",
+        "SRA: SRX055381)\"",
+        "\"E. coli O104:H4 outbreak gut metagenomes (3 samples",
+        "SRA: ERX237457",
+        "ERX234998",
+        "ERX237461)\"",
+        "\"Lake Lanier freshwater metagenome time series (4 datasets",
+        "SRA: SRX039150",
+        "SRX039152",
+        "SRX039381",
+        "SRX039382)\""
+      ],
+      "notes": "Introduces Genome-Dataset Validity (GDV) score: fraction of reference genome covered by sample reads, measuring genomic distance between reference and organism in sample (0=absent, 1=perfect match); GDV flags missing reference genomes rather than forcing incorrect identifications; greedy clustering of reference genomes by shared core reads defines candidate organisms"
+    }
+  },
+  {
+    "doi": "10.3389/fmicb.2015.00654",
+    "decision": "exclude",
+    "exclusion_reason": "application_only",
+    "exclusion_notes": "Case study coupling strain-resolved metagenomics (Strainer, manual curation) with standard metaproteomics (nano-2D-LC-MS/MS, MyriMatch) on 1 preterm infant. No new computational method; biological findings on Citrobacter strain physiology are the primary contribution. Strain curation relies on Strainer (Eppley 2007), which is separately included in the review",
+    "screened_by": "human",
+    "screening_date": "2026-06-02",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1002/pmic.201400630",
+    "decision": "exclude",
+    "exclusion_reason": "not_metagenomic",
+    "exclusion_notes": "METATRYP operates entirely in protein/peptide space. While it can inform sub-species biomarker selection for metaproteomics experiments, it is not a computational method for analyzing shotgun metagenomic sequencing data at strain level",
+    "screened_by": "human",
+    "screening_date": "2026-06-02",
+    "characteristics": null
+  },
+  {
+    "doi": "10.1016/j.cell.2014.12.038",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-06-02",
+    "characteristics": {
+      "tool_name": "CNV pipeline (Greenblum et al.)",
+      "year": 2015,
+      "method_category": "pangenome_based",
+      "approach": "reference_based",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "strain_proportions",
+        "gene_content"
+      ],
+      "multi_sample": "required",
+      "language": "other",
+      "availability": null,
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "Qin et al. 2010 (n=109 Danish/Spanish gut metagenomes)"
+      ],
+      "notes": "Reads aligned with BWA to species-level genome clusters; per-KO coverage normalized by 13 universal marker genes. Variable KOs identified by MAD statistics. Deconvolution via non-negative least-squares infers intra-species strain compositions"
+    }
+  },
+  {
+    "doi": "10.7717/peerj.1319",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-06-02",
+    "characteristics": {
+      "tool_name": "anvi'o",
+      "year": 2015,
+      "method_category": "snv_profiling",
+      "approach": "de_novo",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "snvs",
+        "assembled_genomes"
+      ],
+      "multi_sample": "beneficial",
+      "language": "Python",
+      "availability": "https://github.com/merenlab/anvio",
+      "license": "GPL-3.0",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "Sharon et al. 2013 infant gut (SRA052203)",
+        "Rodriguez-R et al. 2015 DWH beach sand (PRJNA260285)"
+      ],
+      "notes": "Integrative platform; strain-level contribution is de novo SNV profiling via coverage-dependent heuristic (n2/n1 ratio) within assembled genome bins. AGVP generates multi-sample variability profiles with scattering power and Ti/Tv metrics. Genome binning via CONCOCT (automated) and interactive human-guided interface. Assembly performed by external tools (CLC used in paper)"
+    }
+  },
+  {
+    "doi": "10.1038/nbt.3329",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-06-02",
+    "characteristics": {
+      "tool_name": "LSA",
+      "year": 2015,
+      "method_category": "de_novo_short",
+      "approach": "de_novo",
+      "input_type": [
+        "short_reads"
+      ],
+      "primary_output": [
+        "assembled_genomes"
+      ],
+      "multi_sample": "required",
+      "language": "Python",
+      "availability": "https://github.com/brian-cleary/LatentStrainAnalysis",
+      "license": "MIT",
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "\"FijiCoMP (n=176, 4 Tb, PRJNA217052)",
+        "HUGE (n=32, 300 Gb)",
+        "Sharon et al. 2013 infant gut (n=18, 20 Gb, SRA052203)"
+      ],
+      "notes": "Pre-assembly partitioning via hyperplane-hashed 33-mer abundance matrix and streaming SVD (Gensim). Each partition assembled independently. Strain-level separation demonstrated at ~99.5% ANI (Salmonella). Peak memory fixed at ~50 Gb regardless of input scale"
+    }
+  },
+  {
+    "doi": "10.1038/nbt.3416",
+    "decision": "include",
+    "exclusion_reason": null,
+    "exclusion_notes": null,
+    "screened_by": "human",
+    "screening_date": "2026-06-02",
+    "characteristics": {
+      "tool_name": "Nanoscope + Lens",
+      "year": 2015,
+      "method_category": "hybrid_assembly",
+      "approach": "hybrid",
+      "input_type": [
+        "short_reads",
+        "long_reads"
+      ],
+      "primary_output": [
+        "haplotypes",
+        "assembled_genomes"
+      ],
+      "multi_sample": "no",
+      "language": "other",
+      "availability": "https://github.com/kuleshov/nanoscope,https://github.com/kuleshov/lens",
+      "license": null,
+      "real_data_benchmark": true,
+      "benchmark_datasets": [
+        "\"HMP staggered mock (20 organisms)\"",
+        "\"Single human gut metagenome (SRA: SRP065223)\""
+      ],
+      "notes": "Nanoscope: hybrid pipeline (SoapDenovo2 short + Celera long → Minimus2 merge → FCP taxonomy → Lens haplotyping). Lens: BWA alignment to contigs → SNV/indel detection → greedy haplotype phasing via long-read overlaps, no ploidy assumption. 5,024 haplotypes from 202,574 variants, N50 19 kbp. Requires TruSeq synthetic long reads (N50 ~8-9 kbp) for phasing; technology now largely obsolete"
+    }
+  }
+]
