@@ -1,0 +1,4433 @@
+PMID- 36823356
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20231113
+LR  - 20251114
+IS  - 1546-1696 (Electronic)
+IS  - 1087-0156 (Print)
+IS  - 1087-0156 (Linking)
+VI  - 41
+IP  - 11
+DP  - 2023 Nov
+TI  - Extending and improving metagenomic taxonomic profiling with uncharacterized 
+      species using MetaPhlAn 4.
+PG  - 1633-1644
+LID - 10.1038/s41587-023-01688-w [doi]
+AB  - Metagenomic assembly enables new organism discovery from microbial communities, 
+      but it can only capture few abundant organisms from most metagenomes. Here we 
+      present MetaPhlAn 4, which integrates information from metagenome assemblies and 
+      microbial isolate genomes for more comprehensive metagenomic taxonomic profiling. 
+      From a curated collection of 1.01 M prokaryotic reference and 
+      metagenome-assembled genomes, we define unique marker genes for 26,970 
+      species-level genome bins, 4,992 of them taxonomically unidentified at the 
+      species level. MetaPhlAn 4 explains ~20% more reads in most international human 
+      gut microbiomes and >40% in less-characterized environments such as the rumen 
+      microbiome and proves more accurate than available alternatives on synthetic 
+      evaluations while also reliably quantifying organisms with no cultured isolates. 
+      Application of the method to >24,500 metagenomes highlights previously undetected 
+      species to be strong biomarkers for host conditions and lifestyles in human and 
+      mouse microbiomes and shows that even previously uncharacterized species can be 
+      genetically profiled at the resolution of single microbial strains.
+CI  - © 2023. The Author(s).
+FAU - Blanco-Míguez, Aitor
+AU  - Blanco-Míguez A
+AUID- ORCID: 0000-0001-7386-5572
+AD  - Department CIBIO, University of Trento, Trento, Italy.
+FAU - Beghini, Francesco
+AU  - Beghini F
+AUID- ORCID: 0000-0002-8105-9607
+AD  - Department CIBIO, University of Trento, Trento, Italy.
+FAU - Cumbo, Fabio
+AU  - Cumbo F
+AUID- ORCID: 0000-0003-2920-5838
+AD  - Department CIBIO, University of Trento, Trento, Italy.
+FAU - McIver, Lauren J
+AU  - McIver LJ
+AD  - Harvard T.H. Chan School of Public Health, Boston, MA, USA.
+AD  - The Broad Institute of MIT and Harvard, Cambridge, MA, USA.
+FAU - Thompson, Kelsey N
+AU  - Thompson KN
+AUID- ORCID: 0000-0002-9074-9116
+AD  - Harvard T.H. Chan School of Public Health, Boston, MA, USA.
+AD  - The Broad Institute of MIT and Harvard, Cambridge, MA, USA.
+FAU - Zolfo, Moreno
+AU  - Zolfo M
+AUID- ORCID: 0000-0001-6661-4046
+AD  - Department CIBIO, University of Trento, Trento, Italy.
+FAU - Manghi, Paolo
+AU  - Manghi P
+AUID- ORCID: 0000-0003-0846-6529
+AD  - Department CIBIO, University of Trento, Trento, Italy.
+FAU - Dubois, Leonard
+AU  - Dubois L
+AD  - Department CIBIO, University of Trento, Trento, Italy.
+FAU - Huang, Kun D
+AU  - Huang KD
+AD  - Department CIBIO, University of Trento, Trento, Italy.
+FAU - Thomas, Andrew Maltez
+AU  - Thomas AM
+AD  - Department CIBIO, University of Trento, Trento, Italy.
+FAU - Nickols, William A
+AU  - Nickols WA
+AUID- ORCID: 0000-0001-8214-9746
+AD  - Harvard T.H. Chan School of Public Health, Boston, MA, USA.
+AD  - The Broad Institute of MIT and Harvard, Cambridge, MA, USA.
+FAU - Piccinno, Gianmarco
+AU  - Piccinno G
+AUID- ORCID: 0000-0003-1947-1817
+AD  - Department CIBIO, University of Trento, Trento, Italy.
+FAU - Piperni, Elisa
+AU  - Piperni E
+AUID- ORCID: 0000-0001-9361-7875
+AD  - Department CIBIO, University of Trento, Trento, Italy.
+AD  - IEO, European Institute of Oncology IRCCS, Milan, Italy.
+FAU - Punčochář, Michal
+AU  - Punčochář M
+AD  - Department CIBIO, University of Trento, Trento, Italy.
+FAU - Valles-Colomer, Mireia
+AU  - Valles-Colomer M
+AD  - Department CIBIO, University of Trento, Trento, Italy.
+FAU - Tett, Adrian
+AU  - Tett A
+AD  - Department CIBIO, University of Trento, Trento, Italy.
+AD  - Centre for Microbiology and Environmental Systems Science, University of Vienna, 
+      Vienna, Austria.
+FAU - Giordano, Francesca
+AU  - Giordano F
+AD  - Zoe Global, London, UK.
+FAU - Davies, Richard
+AU  - Davies R
+AUID- ORCID: 0000-0003-2050-3994
+AD  - Zoe Global, London, UK.
+FAU - Wolf, Jonathan
+AU  - Wolf J
+AD  - Zoe Global, London, UK.
+FAU - Berry, Sarah E
+AU  - Berry SE
+AD  - Department of Nutritional Sciences, King's College London, London, UK.
+FAU - Spector, Tim D
+AU  - Spector TD
+AUID- ORCID: 0000-0002-9795-0365
+AD  - Department of Twin Research, King's College London, London, UK.
+FAU - Franzosa, Eric A
+AU  - Franzosa EA
+AUID- ORCID: 0000-0002-8798-7068
+AD  - Harvard T.H. Chan School of Public Health, Boston, MA, USA.
+AD  - The Broad Institute of MIT and Harvard, Cambridge, MA, USA.
+FAU - Pasolli, Edoardo
+AU  - Pasolli E
+AD  - Department of Agricultural Sciences, University of Naples, Naples, Italy.
+FAU - Asnicar, Francesco
+AU  - Asnicar F
+AUID- ORCID: 0000-0003-3732-1468
+AD  - Department CIBIO, University of Trento, Trento, Italy.
+FAU - Huttenhower, Curtis
+AU  - Huttenhower C
+AUID- ORCID: 0000-0002-1110-0096
+AD  - Harvard T.H. Chan School of Public Health, Boston, MA, USA.
+AD  - The Broad Institute of MIT and Harvard, Cambridge, MA, USA.
+FAU - Segata, Nicola
+AU  - Segata N
+AUID- ORCID: 0000-0002-1583-5794
+AD  - Department CIBIO, University of Trento, Trento, Italy. nicola.segata@unitn.it.
+AD  - IEO, European Institute of Oncology IRCCS, Milan, Italy. nicola.segata@unitn.it.
+LA  - eng
+GR  - P30 DK043351/DK/NIDDK NIH HHS/United States
+GR  - R24 DK110499/DK/NIDDK NIH HHS/United States
+GR  - U01 CA230551/CA/NCI NIH HHS/United States
+GR  - U19 AI110820/AI/NIAID NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20230223
+PL  - United States
+TA  - Nat Biotechnol
+JT  - Nature biotechnology
+JID - 9604648
+SB  - IM
+MH  - Humans
+MH  - Animals
+MH  - Mice
+MH  - Metagenome/genetics
+MH  - *Microbiota/genetics
+MH  - *Gastrointestinal Microbiome
+MH  - Metagenomics/methods
+MH  - Phylogeny
+PMC - PMC10635831
+COIS- S.E.B., T.D.S., F.A. and N.S. are consultants to Zoe Global. F.G, R.D. and J.W. 
+      are employees of Zoe Global. The other authors declare no competing interests.
+EDAT- 2023/02/25 06:00
+MHDA- 2023/11/13 06:42
+PMCR- 2023/02/23
+CRDT- 2023/02/24 00:14
+PHST- 2022/06/07 00:00 [received]
+PHST- 2023/01/20 00:00 [accepted]
+PHST- 2023/11/13 06:42 [medline]
+PHST- 2023/02/25 06:00 [pubmed]
+PHST- 2023/02/24 00:14 [entrez]
+PHST- 2023/02/23 00:00 [pmc-release]
+AID - 10.1038/s41587-023-01688-w [pii]
+AID - 1688 [pii]
+AID - 10.1038/s41587-023-01688-w [doi]
+PST - ppublish
+SO  - Nat Biotechnol. 2023 Nov;41(11):1633-1644. doi: 10.1038/s41587-023-01688-w. Epub 
+      2023 Feb 23.
+
+PMID- 36070752
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220920
+LR  - 20240923
+IS  - 1097-4172 (Electronic)
+IS  - 0092-8674 (Print)
+IS  - 0092-8674 (Linking)
+VI  - 185
+IP  - 19
+DP  - 2022 Sep 15
+TI  - Design, construction, and in vivo augmentation of a complex gut microbiome.
+PG  - 3617-3636.e19
+LID - S0092-8674(22)00990-4 [pii]
+LID - 10.1016/j.cell.2022.08.003 [doi]
+AB  - Efforts to model the human gut microbiome in mice have led to important insights 
+      into the mechanisms of host-microbe interactions. However, the model communities 
+      studied to date have been defined or complex, but not both, limiting their 
+      utility. Here, we construct and characterize in vitro a defined community of 104 
+      bacterial species composed of the most common taxa from the human gut microbiota 
+      (hCom1). We then used an iterative experimental process to fill open niches: 
+      germ-free mice were colonized with hCom1 and then challenged with a human fecal 
+      sample. We identified new species that engrafted following fecal challenge and 
+      added them to hCom1, yielding hCom2. In gnotobiotic mice, hCom2 exhibited 
+      increased stability to fecal challenge and robust colonization resistance against 
+      pathogenic Escherichia coli. Mice colonized by either hCom2 or a human fecal 
+      community are phenotypically similar, suggesting that this consortium will enable 
+      a mechanistic interrogation of species and genes on microbiome-associated 
+      phenotypes.
+CI  - Copyright © 2022 Elsevier Inc. All rights reserved.
+FAU - Cheng, Alice G
+AU  - Cheng AG
+AD  - Department of Gastroenterology & Hepatology, Stanford School of Medicine, 
+      Stanford, CA 94305, USA. Electronic address: alicec2@stanford.edu.
+FAU - Ho, Po-Yi
+AU  - Ho PY
+AD  - Department of Bioengineering, Stanford University, Stanford, CA 94305, USA.
+FAU - Aranda-Díaz, Andrés
+AU  - Aranda-Díaz A
+AD  - Department of Bioengineering, Stanford University, Stanford, CA 94305, USA.
+FAU - Jain, Sunit
+AU  - Jain S
+AD  - Chan Zuckerberg Biohub, San Francisco, CA 94158, USA.
+FAU - Yu, Feiqiao B
+AU  - Yu FB
+AD  - Chan Zuckerberg Biohub, San Francisco, CA 94158, USA; ChEM-H Institute, Stanford 
+      University, Stanford, CA 94305, USA.
+FAU - Meng, Xiandong
+AU  - Meng X
+AD  - Chan Zuckerberg Biohub, San Francisco, CA 94158, USA; ChEM-H Institute, Stanford 
+      University, Stanford, CA 94305, USA.
+FAU - Wang, Min
+AU  - Wang M
+AD  - Department of Bioengineering, Stanford University, Stanford, CA 94305, USA; 
+      Department of Microbiology and Immunology, Stanford University School of 
+      Medicine, Stanford University, Stanford, CA 94305, USA.
+FAU - Iakiviak, Mikhail
+AU  - Iakiviak M
+AD  - Department of Bioengineering, Stanford University, Stanford, CA 94305, USA; 
+      ChEM-H Institute, Stanford University, Stanford, CA 94305, USA; Department of 
+      Microbiology and Immunology, Stanford University School of Medicine, Stanford 
+      University, Stanford, CA 94305, USA.
+FAU - Nagashima, Kazuki
+AU  - Nagashima K
+AD  - Department of Bioengineering, Stanford University, Stanford, CA 94305, USA; 
+      ChEM-H Institute, Stanford University, Stanford, CA 94305, USA; Department of 
+      Microbiology and Immunology, Stanford University School of Medicine, Stanford 
+      University, Stanford, CA 94305, USA.
+FAU - Zhao, Aishan
+AU  - Zhao A
+AD  - Department of Bioengineering, Stanford University, Stanford, CA 94305, USA; 
+      ChEM-H Institute, Stanford University, Stanford, CA 94305, USA; Department of 
+      Microbiology and Immunology, Stanford University School of Medicine, Stanford 
+      University, Stanford, CA 94305, USA.
+FAU - Murugkar, Pallavi
+AU  - Murugkar P
+AD  - ChEM-H Institute, Stanford University, Stanford, CA 94305, USA.
+FAU - Patil, Advait
+AU  - Patil A
+AD  - Department of Bioengineering, Stanford University, Stanford, CA 94305, USA; 
+      ChEM-H Institute, Stanford University, Stanford, CA 94305, USA; Department of 
+      Microbiology and Immunology, Stanford University School of Medicine, Stanford 
+      University, Stanford, CA 94305, USA.
+FAU - Atabakhsh, Katayoon
+AU  - Atabakhsh K
+AD  - Department of Bioengineering, Stanford University, Stanford, CA 94305, USA; 
+      ChEM-H Institute, Stanford University, Stanford, CA 94305, USA; Department of 
+      Microbiology and Immunology, Stanford University School of Medicine, Stanford 
+      University, Stanford, CA 94305, USA.
+FAU - Weakley, Allison
+AU  - Weakley A
+AD  - Chan Zuckerberg Biohub, San Francisco, CA 94158, USA; ChEM-H Institute, Stanford 
+      University, Stanford, CA 94305, USA.
+FAU - Yan, Jia
+AU  - Yan J
+AD  - Chan Zuckerberg Biohub, San Francisco, CA 94158, USA.
+FAU - Brumbaugh, Ariel R
+AU  - Brumbaugh AR
+AD  - Department of Bioengineering, Stanford University, Stanford, CA 94305, USA; 
+      ChEM-H Institute, Stanford University, Stanford, CA 94305, USA; Department of 
+      Microbiology and Immunology, Stanford University School of Medicine, Stanford 
+      University, Stanford, CA 94305, USA.
+FAU - Higginbottom, Steven
+AU  - Higginbottom S
+AD  - Department of Bioengineering, Stanford University, Stanford, CA 94305, USA; 
+      ChEM-H Institute, Stanford University, Stanford, CA 94305, USA; Department of 
+      Microbiology and Immunology, Stanford University School of Medicine, Stanford 
+      University, Stanford, CA 94305, USA.
+FAU - Dimas, Alejandra
+AU  - Dimas A
+AD  - Department of Bioengineering, Stanford University, Stanford, CA 94305, USA; 
+      ChEM-H Institute, Stanford University, Stanford, CA 94305, USA; Department of 
+      Microbiology and Immunology, Stanford University School of Medicine, Stanford 
+      University, Stanford, CA 94305, USA.
+FAU - Shiver, Anthony L
+AU  - Shiver AL
+AD  - Department of Bioengineering, Stanford University, Stanford, CA 94305, USA.
+FAU - Deutschbauer, Adam
+AU  - Deutschbauer A
+AD  - Environmental Genomics and Systems Biology Division, Lawrence Berkeley National 
+      Laboratory, Berkeley, CA 94720, USA; Department of Plant and Microbial Biology, 
+      University of California, Berkeley, Berkeley, CA 94720, USA.
+FAU - Neff, Norma
+AU  - Neff N
+AD  - Chan Zuckerberg Biohub, San Francisco, CA 94158, USA.
+FAU - Sonnenburg, Justin L
+AU  - Sonnenburg JL
+AD  - Chan Zuckerberg Biohub, San Francisco, CA 94158, USA; Department of Microbiology 
+      and Immunology, Stanford University School of Medicine, Stanford University, 
+      Stanford, CA 94305, USA.
+FAU - Huang, Kerwyn Casey
+AU  - Huang KC
+AD  - Department of Bioengineering, Stanford University, Stanford, CA 94305, USA; Chan 
+      Zuckerberg Biohub, San Francisco, CA 94158, USA; ChEM-H Institute, Stanford 
+      University, Stanford, CA 94305, USA; Department of Microbiology and Immunology, 
+      Stanford University School of Medicine, Stanford University, Stanford, CA 94305, 
+      USA. Electronic address: kchuang@stanford.edu.
+FAU - Fischbach, Michael A
+AU  - Fischbach MA
+AD  - Department of Bioengineering, Stanford University, Stanford, CA 94305, USA; Chan 
+      Zuckerberg Biohub, San Francisco, CA 94158, USA; ChEM-H Institute, Stanford 
+      University, Stanford, CA 94305, USA; Department of Microbiology and Immunology, 
+      Stanford University School of Medicine, Stanford University, Stanford, CA 94305, 
+      USA. Electronic address: fischbach@fischbachgroup.org.
+LA  - eng
+GR  - F32 GM143859/GM/NIGMS NIH HHS/United States
+GR  - R01 DK101674/DK/NIDDK NIH HHS/United States
+GR  - P01 HL147823/HL/NHLBI NIH HHS/United States
+GR  - HHMI/Howard Hughes Medical Institute/United States
+GR  - DP1 DK113598/DK/NIDDK NIH HHS/United States
+GR  - RM1 GM135102/GM/NIGMS NIH HHS/United States
+GR  - R01 AI147023/AI/NIAID NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20220906
+PL  - United States
+TA  - Cell
+JT  - Cell
+JID - 0413066
+SB  - IM
+MH  - Animals
+MH  - Bacteria/genetics
+MH  - Escherichia coli
+MH  - Feces
+MH  - *Gastrointestinal Microbiome/genetics
+MH  - Germ-Free Life
+MH  - Humans
+MH  - Mice
+MH  - *Microbiota
+PMC - PMC9691261
+MID - NIHMS1834120
+COIS- Declaration of interests Stanford University and the Chan Zuckerberg Biohub have 
+      patents pending for microbiome technologies on which the authors are 
+      co-inventors. M.A.F. is a co-founder and director of Federation Bio and Kelonia, 
+      a co-founder of Revolution Medicines, and a member of the scientific advisory 
+      boards of NGM Bio and Zymergen. A.G.C. and K.N. have been paid consultants to 
+      Federation Bio. A.R.B. has been an employee of Federation Bio.
+EDAT- 2022/09/08 06:00
+MHDA- 2022/09/21 06:00
+PMCR- 2023/09/15
+CRDT- 2022/09/07 18:52
+PHST- 2021/06/09 00:00 [received]
+PHST- 2022/03/02 00:00 [revised]
+PHST- 2022/08/03 00:00 [accepted]
+PHST- 2022/09/08 06:00 [pubmed]
+PHST- 2022/09/21 06:00 [medline]
+PHST- 2022/09/07 18:52 [entrez]
+PHST- 2023/09/15 00:00 [pmc-release]
+AID - S0092-8674(22)00990-4 [pii]
+AID - 10.1016/j.cell.2022.08.003 [doi]
+PST - ppublish
+SO  - Cell. 2022 Sep 15;185(19):3617-3636.e19. doi: 10.1016/j.cell.2022.08.003. Epub 
+      2022 Sep 6.
+
+PMID- 28753663
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20171002
+LR  - 20250530
+IS  - 1932-6203 (Electronic)
+IS  - 1932-6203 (Linking)
+VI  - 12
+IP  - 7
+DP  - 2017
+TI  - metaSNV: A tool for metagenomic strain level analysis.
+PG  - e0182392
+LID - 10.1371/journal.pone.0182392 [doi]
+LID - e0182392
+AB  - We present metaSNV, a tool for single nucleotide variant (SNV) analysis in 
+      metagenomic samples, capable of comparing populations of thousands of bacterial 
+      and archaeal species. The tool uses as input nucleotide sequence alignments to 
+      reference genomes in standard SAM/BAM format, performs SNV calling for individual 
+      samples and across the whole data set, and generates various statistics for 
+      individual species including allele frequencies and nucleotide diversity per 
+      sample as well as distances and fixation indices across samples. Using published 
+      data from 676 metagenomic samples of different sites in the oral cavity, we show 
+      that the results of metaSNV are comparable to those of MIDAS, an alternative 
+      implementation for metagenomic SNV analysis, while data processing is faster and 
+      has a smaller storage footprint. Moreover, we implement a set of distance 
+      measures that allow the comparison of genomic variation across metagenomic 
+      samples and delineate sample-specific variants to enable the tracking of specific 
+      strain populations over time. The implementation of metaSNV is available at: 
+      http://metasnv.embl.de/.
+FAU - Costea, Paul Igor
+AU  - Costea PI
+AUID- ORCID: 0000-0003-1645-3947
+AD  - Structural and Computational Biology Unit, European Molecular Biology Laboratory, 
+      Heidelberg, Germany.
+FAU - Munch, Robin
+AU  - Munch R
+AD  - Structural and Computational Biology Unit, European Molecular Biology Laboratory, 
+      Heidelberg, Germany.
+FAU - Coelho, Luis Pedro
+AU  - Coelho LP
+AD  - Structural and Computational Biology Unit, European Molecular Biology Laboratory, 
+      Heidelberg, Germany.
+FAU - Paoli, Lucas
+AU  - Paoli L
+AD  - Department of Biology, Institute of Microbiology, ETH Zurich, Zurich, 
+      Switzerland.
+AD  - Department of Biology, Ecole normale supérieure, Paris, France.
+FAU - Sunagawa, Shinichi
+AU  - Sunagawa S
+AD  - Department of Biology, Institute of Microbiology, ETH Zurich, Zurich, 
+      Switzerland.
+FAU - Bork, Peer
+AU  - Bork P
+AD  - Structural and Computational Biology Unit, European Molecular Biology Laboratory, 
+      Heidelberg, Germany.
+AD  - Max-Delbrück-Centre for Molecular Medicine, Berlin, Germany.
+AD  - Department of Bioinformatics, Biocenter, University of Würzburg, Würzburg, 
+      Germany.
+AD  - Molecular Medicine Partnership Unit, Heidelberg, Germany.
+LA  - eng
+GR  - 669830/ERC_/European Research Council/International
+PT  - Journal Article
+DEP - 20170728
+PL  - United States
+TA  - PLoS One
+JT  - PloS one
+JID - 101285081
+SB  - IM
+MH  - Algorithms
+MH  - High-Throughput Nucleotide Sequencing
+MH  - Humans
+MH  - Metagenomics/*methods
+MH  - Sequence Analysis, DNA
+MH  - Software
+PMC - PMC5533426
+COIS- Competing Interests: The authors have declared that no competing interests exist.
+EDAT- 2017/07/29 06:00
+MHDA- 2017/10/03 06:00
+PMCR- 2017/07/28
+CRDT- 2017/07/29 06:00
+PHST- 2017/04/29 00:00 [received]
+PHST- 2017/07/17 00:00 [accepted]
+PHST- 2017/07/29 06:00 [entrez]
+PHST- 2017/07/29 06:00 [pubmed]
+PHST- 2017/10/03 06:00 [medline]
+PHST- 2017/07/28 00:00 [pmc-release]
+AID - PONE-D-17-16567 [pii]
+AID - 10.1371/journal.pone.0182392 [doi]
+PST - epublish
+SO  - PLoS One. 2017 Jul 28;12(7):e0182392. doi: 10.1371/journal.pone.0182392. 
+      eCollection 2017.
+
+PMID- 38898177
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250516
+LR  - 20250519
+IS  - 1546-1696 (Electronic)
+IS  - 1087-0156 (Print)
+IS  - 1087-0156 (Linking)
+VI  - 43
+IP  - 5
+DP  - 2025 May
+TI  - Strain tracking in complex microbiomes using synteny analysis reveals per-species 
+      modes of evolution.
+PG  - 773-783
+LID - 10.1038/s41587-024-02276-2 [doi]
+AB  - Microbial species diversify into strains through single-nucleotide mutations and 
+      structural changes, such as recombination, insertions and deletions. Most 
+      strain-comparison methods quantify differences in single-nucleotide polymorphisms 
+      (SNPs) and are insensitive to structural changes. However, recombination is an 
+      important driver of phenotypic diversification in many species, including human 
+      pathogens. We introduce SynTracker, a tool that compares microbial strains using 
+      genome synteny-the order of sequence blocks in homologous genomic regions-in 
+      pairs of metagenomic assemblies or genomes. Genome synteny is a rich source of 
+      genomic information untapped by current strain-comparison tools. SynTracker has 
+      low sensitivity to SNPs, has no database requirement and is robust to sequencing 
+      errors. It outperforms existing tools when tracking strains in metagenomic data 
+      and is particularly suited for phages, plasmids and other low-data contexts. 
+      Applied to single-species datasets and human gut metagenomes, SynTracker, 
+      combined with an SNP-based tool, detects strains enriched in either point 
+      mutations or structural changes, providing insights into microbial evolution in 
+      situ.
+CI  - © 2024. The Author(s).
+FAU - Enav, Hagay
+AU  - Enav H
+AUID- ORCID: 0000-0001-5470-1230
+AD  - Department of Microbiome Science, Max Planck Institute for Biology, Tübingen, 
+      Germany.
+FAU - Paz, Inbal
+AU  - Paz I
+AD  - Department of Microbiome Science, Max Planck Institute for Biology, Tübingen, 
+      Germany.
+FAU - Ley, Ruth E
+AU  - Ley RE
+AUID- ORCID: 0000-0002-9087-1672
+AD  - Department of Microbiome Science, Max Planck Institute for Biology, Tübingen, 
+      Germany. rley@tuebingen.mpg.de.
+AD  - Cluster of Excellence EXC 2124: Controlling Microbes to Fight Infections (CMFI), 
+      University of Tübingen, Tübingen, Germany. rley@tuebingen.mpg.de.
+LA  - eng
+GR  - Core/Max-Planck-Gesellschaft (Max Planck Society)/
+GR  - NA/Max-Planck-Gesellschaft (Max Planck Society)/
+PT  - Journal Article
+DEP - 20240619
+PL  - United States
+TA  - Nat Biotechnol
+JT  - Nature biotechnology
+JID - 9604648
+SB  - IM
+MH  - Polymorphism, Single Nucleotide/genetics
+MH  - Humans
+MH  - *Synteny/genetics
+MH  - *Microbiota/genetics
+MH  - *Evolution, Molecular
+MH  - Genome, Bacterial/genetics
+MH  - Metagenome/genetics
+MH  - Metagenomics/methods
+MH  - Software
+PMC - PMC12084154
+COIS- Competing interests: The authors declare no competing interests.
+EDAT- 2024/06/20 00:42
+MHDA- 2025/05/18 07:06
+PMCR- 2024/06/19
+CRDT- 2024/06/19 23:24
+PHST- 2023/03/31 00:00 [received]
+PHST- 2024/05/10 00:00 [accepted]
+PHST- 2025/05/18 07:06 [medline]
+PHST- 2024/06/20 00:42 [pubmed]
+PHST- 2024/06/19 23:24 [entrez]
+PHST- 2024/06/19 00:00 [pmc-release]
+AID - 10.1038/s41587-024-02276-2 [pii]
+AID - 2276 [pii]
+AID - 10.1038/s41587-024-02276-2 [doi]
+PST - ppublish
+SO  - Nat Biotechnol. 2025 May;43(5):773-783. doi: 10.1038/s41587-024-02276-2. Epub 
+      2024 Jun 19.
+
+PMID- 34031367
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210614
+LR  - 20230202
+IS  - 2041-1723 (Electronic)
+IS  - 2041-1723 (Linking)
+VI  - 12
+IP  - 1
+DP  - 2021 May 24
+TI  - Detecting and phasing minor single-nucleotide variants from long-read sequencing 
+      data.
+PG  - 3032
+LID - 10.1038/s41467-021-23289-4 [doi]
+LID - 3032
+AB  - Cellular genetic heterogeneity is common in many biological conditions including 
+      cancer, microbiome, and co-infection of multiple pathogens. Detecting and phasing 
+      minor variants play an instrumental role in deciphering cellular genetic 
+      heterogeneity, but they are still difficult tasks because of technological 
+      limitations. Recently, long-read sequencing technologies, including those by 
+      Pacific Biosciences and Oxford Nanopore, provide an opportunity to tackle these 
+      challenges. However, high error rates make it difficult to take full advantage of 
+      these technologies. To fill this gap, we introduce iGDA, an open-source tool that 
+      can accurately detect and phase minor single-nucleotide variants (SNVs), whose 
+      frequencies are as low as 0.2%, from raw long-read sequencing data. We also 
+      demonstrate that iGDA can accurately reconstruct haplotypes in closely related 
+      strains of the same species (divergence ≥0.011%) from long-read metagenomic data.
+FAU - Feng, Zhixing
+AU  - Feng Z
+AUID- ORCID: 0000-0003-0308-8549
+AD  - Icahn Institute for Data Science and Genomic Technology, Icahn School of Medicine 
+      at Mount Sinai, New York, NY, USA. zhixing.feng@mssm.edu.
+AD  - Department of Genetics and Genomic Sciences, Icahn School of Medicine at Mount 
+      Sinai, New York, NY, USA. zhixing.feng@mssm.edu.
+FAU - Clemente, Jose C
+AU  - Clemente JC
+AUID- ORCID: 0000-0002-3970-9856
+AD  - Icahn Institute for Data Science and Genomic Technology, Icahn School of Medicine 
+      at Mount Sinai, New York, NY, USA.
+AD  - Department of Genetics and Genomic Sciences, Icahn School of Medicine at Mount 
+      Sinai, New York, NY, USA.
+FAU - Wong, Brandon
+AU  - Wong B
+AUID- ORCID: 0000-0002-7644-1916
+AD  - Department of Biomedical Engineering, Johns Hopkins University, Baltimore, MD, 
+      USA.
+FAU - Schadt, Eric E
+AU  - Schadt EE
+AUID- ORCID: 0000-0002-7892-8808
+AD  - Icahn Institute for Data Science and Genomic Technology, Icahn School of Medicine 
+      at Mount Sinai, New York, NY, USA.
+AD  - Department of Genetics and Genomic Sciences, Icahn School of Medicine at Mount 
+      Sinai, New York, NY, USA.
+AD  - Sema4, Stamford, CT, USA.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20210524
+PL  - England
+TA  - Nat Commun
+JT  - Nature communications
+JID - 101528555
+RN  - 0 (Nucleotides)
+SB  - IM
+MH  - Algorithms
+MH  - Bacteria
+MH  - Borrelia
+MH  - Borrelia burgdorferi
+MH  - Coinfection/diagnosis
+MH  - Computational Biology/*methods
+MH  - Genome, Human
+MH  - Haplotypes
+MH  - High-Throughput Nucleotide Sequencing
+MH  - Humans
+MH  - Metagenome
+MH  - Methylation
+MH  - Models, Statistical
+MH  - Nanopores
+MH  - *Nucleotides/isolation & purification
+PMC - PMC8144375
+COIS- E.E.S. is on the scientific advisory board of Pacific Biosciences. The other 
+      authors declare no competing interests.
+EDAT- 2021/05/26 06:00
+MHDA- 2021/06/16 06:00
+PMCR- 2021/05/24
+CRDT- 2021/05/25 06:09
+PHST- 2020/08/24 00:00 [received]
+PHST- 2021/04/15 00:00 [accepted]
+PHST- 2021/05/25 06:09 [entrez]
+PHST- 2021/05/26 06:00 [pubmed]
+PHST- 2021/06/16 06:00 [medline]
+PHST- 2021/05/24 00:00 [pmc-release]
+AID - 10.1038/s41467-021-23289-4 [pii]
+AID - 23289 [pii]
+AID - 10.1038/s41467-021-23289-4 [doi]
+PST - epublish
+SO  - Nat Commun. 2021 May 24;12(1):3032. doi: 10.1038/s41467-021-23289-4.
+
+PMID- 40794845
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250826
+LR  - 20250828
+IS  - 1367-4811 (Electronic)
+IS  - 1367-4803 (Print)
+IS  - 1367-4803 (Linking)
+VI  - 41
+IP  - 8
+DP  - 2025 Aug 2
+TI  - StrainR2 accurately deconvolutes strain-level abundances in synthetic microbial 
+      communities.
+LID - 10.1093/bioinformatics/btaf440 [doi]
+LID - btaf440
+AB  - MOTIVATION: Synthetic microbial communities offer an opportunity to conduct 
+      reductionist research in tractable model systems. However, deriving abundances of 
+      highly related strains within these communities is currently unreliable. 16S rRNA 
+      gene sequencing does not resolve abundance at the strain level and other methods 
+      such as quantitative polymerase chain reaction (qPCR) scale poorly and are 
+      resource prohibitive for complex communities. We present StrainR2, which utilizes 
+      shotgun metagenomic sequencing to provide high accuracy strain-level abundances 
+      for all members of a synthetic community, provided their genomes. RESULTS: Both 
+      in silico, and using sequencing data derived from gnotobiotic mice colonized with 
+      a synthetic fecal microbiota, StrainR2 resolves strain abundances with greater 
+      accuracy and efficiency than other tools utilizing shotgun metagenomic sequencing 
+      reads. We demonstrate that StrainR2's accuracy is comparable to that of qPCR on a 
+      subset of strains resolved using absolute quantification. AVAILABILITY AND 
+      IMPLEMENTATION: Software is available at GitHub and implemented in C, R, and 
+      Bash. Software is supported on Linux and MacOS, with packages available on 
+      Bioconda or as a Docker container. The source code at the time of publication is 
+      also available on figshare at the doi: 10.6084/m9.figshare.29420780.
+CI  - © The Author(s) 2025. Published by Oxford University Press.
+FAU - Heber, Kerim
+AU  - Heber K
+AD  - Department of Biochemistry and Molecular Biology, Pennsylvania State University, 
+      University Park, PA 16802, United States.
+FAU - Tian, Shuchang
+AU  - Tian S
+AD  - Department of Biochemistry and Molecular Biology, Pennsylvania State University, 
+      University Park, PA 16802, United States.
+FAU - Betancurt-Anzola, Daniela
+AU  - Betancurt-Anzola D
+AD  - Department of Biochemistry and Molecular Biology, Pennsylvania State University, 
+      University Park, PA 16802, United States.
+FAU - Koo, Heejung
+AU  - Koo H
+AD  - Department of Biochemistry and Molecular Biology, Pennsylvania State University, 
+      University Park, PA 16802, United States.
+FAU - Bisanz, Jordan E
+AU  - Bisanz JE
+AUID- ORCID: 0000-0002-8649-1706
+AD  - Department of Biochemistry and Molecular Biology, Pennsylvania State University, 
+      University Park, PA 16802, United States.
+AD  - One Health Microbiome Center, Huck Life Sciences Institute, University Park, PA 
+      16802, United States.
+LA  - eng
+GR  - R00 AI147165/AI/NIAID NIH HHS/United States
+GR  - R35 GM151045/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PL  - England
+TA  - Bioinformatics
+JT  - Bioinformatics (Oxford, England)
+JID - 9808944
+RN  - 0 (RNA, Ribosomal, 16S)
+SB  - IM
+UOF - bioRxiv. 2024 Aug 09:2024.08.08.607172. doi: 10.1101/2024.08.08.607172. PMID: 
+      39149354
+MH  - Mice
+MH  - Animals
+MH  - *Software
+MH  - *Metagenomics/methods
+MH  - *Microbiota/genetics
+MH  - Feces/microbiology
+MH  - RNA, Ribosomal, 16S/genetics
+MH  - High-Throughput Nucleotide Sequencing
+MH  - Metagenome
+MH  - Sequence Analysis, DNA/methods
+PMC - PMC12377904
+EDAT- 2025/08/12 18:34
+MHDA- 2025/08/31 20:07
+PMCR- 2025/08/06
+CRDT- 2025/08/12 14:03
+PHST- 2025/03/28 00:00 [received]
+PHST- 2025/07/09 00:00 [revised]
+PHST- 2025/08/04 00:00 [accepted]
+PHST- 2025/08/31 20:07 [medline]
+PHST- 2025/08/12 18:34 [pubmed]
+PHST- 2025/08/12 14:03 [entrez]
+PHST- 2025/08/06 00:00 [pmc-release]
+AID - 8223223 [pii]
+AID - btaf440 [pii]
+AID - 10.1093/bioinformatics/btaf440 [doi]
+PST - ppublish
+SO  - Bioinformatics. 2025 Aug 2;41(8):btaf440. doi: 10.1093/bioinformatics/btaf440.
+
+PMID- 38868710
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20241116
+IS  - 2770-596X (Electronic)
+IS  - 2770-5986 (Print)
+IS  - 2770-5986 (Linking)
+VI  - 1
+IP  - 3
+DP  - 2022 Sep
+TI  - StrainPanDA: Linked reconstruction of strain composition and gene content 
+      profiles via pangenome-based decomposition of metagenomic data.
+PG  - e41
+LID - 10.1002/imt2.41 [doi]
+LID - e41
+AB  - Microbial strains of variable functional capacities coexist in microbiomes. 
+      Current bioinformatics methods of strain analysis cannot provide the direct 
+      linkage between strain composition and their gene contents from metagenomic data. 
+      Here we present Strain-level Pangenome Decomposition Analysis (StrainPanDA), a 
+      novel method that uses the pangenome coverage profile of multiple metagenomic 
+      samples to simultaneously reconstruct the composition and gene content variation 
+      of coexisting strains in microbial communities. We systematically validate the 
+      accuracy and robustness of StrainPanDA using synthetic data sets. To demonstrate 
+      the power of gene-centric strain profiling, we then apply StrainPanDA to analyze 
+      the gut microbiome samples of infants, as well as patients treated with fecal 
+      microbiota transplantation. We show that the linked reconstruction of strain 
+      composition and gene content profiles is critical for understanding the 
+      relationship between microbial adaptation and strain-specific functions (e.g., 
+      nutrient utilization and pathogenicity). Finally, StrainPanDA has minimal 
+      requirements for computing resources and can be scaled to process multiple 
+      species in a community in parallel. In short, StrainPanDA can be applied to 
+      metagenomic data sets to detect the association between molecular functions and 
+      microbial/host phenotypes to formulate testable hypotheses and gain novel 
+      biological insights at the strain or subspecies level.
+CI  - © 2022 The Authors. iMeta published by John Wiley & Sons Australia, Ltd on behalf 
+      of iMeta Science.
+FAU - Hu, Han
+AU  - Hu H
+AD  - CAS Key Laboratory of Quantitative Engineering Biology, Shenzhen Institute of 
+      Synthetic Biology Shenzhen Institutes of Advanced Technology, Chinese Academy of 
+      Sciences Shenzhen China.
+AD  - Bioinformatics Department Xbiome, Scientific Research Building, Tsinghua 
+      High-Tech Park Shenzhen China.
+FAU - Tan, Yuxiang
+AU  - Tan Y
+AD  - CAS Key Laboratory of Quantitative Engineering Biology, Shenzhen Institute of 
+      Synthetic Biology Shenzhen Institutes of Advanced Technology, Chinese Academy of 
+      Sciences Shenzhen China.
+FAU - Li, Chenhao
+AU  - Li C
+AD  - Center for Computational and Integrative Biology Massachusetts General Hospital 
+      and Harvard Medical School, Richard B. Simches Research Center Boston 
+      Massachusetts USA.
+FAU - Chen, Junyu
+AU  - Chen J
+AD  - CAS Key Laboratory of Quantitative Engineering Biology, Shenzhen Institute of 
+      Synthetic Biology Shenzhen Institutes of Advanced Technology, Chinese Academy of 
+      Sciences Shenzhen China.
+FAU - Kou, Yan
+AU  - Kou Y
+AD  - Bioinformatics Department Xbiome, Scientific Research Building, Tsinghua 
+      High-Tech Park Shenzhen China.
+FAU - Xu, Zhenjiang Zech
+AU  - Xu ZZ
+AD  - Department of Food Science and Technology, State Key Laboratory of Food Science 
+      and Technology Nanchang University Nanchang China.
+FAU - Liu, Yang-Yu
+AU  - Liu YY
+AD  - Channing Division of Network Medicine, Department of Medicine Brigham and Women's 
+      Hospital and Harvard Medical School Boston Massachusetts USA.
+FAU - Tan, Yan
+AU  - Tan Y
+AD  - Bioinformatics Department Xbiome, Scientific Research Building, Tsinghua 
+      High-Tech Park Shenzhen China.
+FAU - Dai, Lei
+AU  - Dai L
+AUID- ORCID: 0000-0002-5598-5308
+AD  - CAS Key Laboratory of Quantitative Engineering Biology, Shenzhen Institute of 
+      Synthetic Biology Shenzhen Institutes of Advanced Technology, Chinese Academy of 
+      Sciences Shenzhen China.
+LA  - eng
+PT  - Journal Article
+DEP - 20220801
+PL  - Australia
+TA  - Imeta
+JT  - iMeta
+JID - 9918350383706676
+PMC - PMC10989911
+OTO - NOTNLM
+OT  - gene content profile
+OT  - metagenomics
+OT  - microbiome
+OT  - pangenome
+OT  - strain analysis
+COIS- The results described in this manuscript support pending patent application 
+      CN202011146154.3A. Yan Tan is cofounder and shareholder with a personal financial 
+      interest in Xbiome. Han Hu and Yan Kou are employees of Xbiome. Lei Dai received 
+      research grant support from Xbiome and serves as an unpaid consultant to the 
+      company. The remaining  author/authors declares/declare no conflicts of interest.
+EDAT- 2022/08/01 00:00
+MHDA- 2022/08/01 00:01
+PMCR- 2022/08/01
+CRDT- 2024/06/13 04:36
+PHST- 2022/02/15 00:00 [received]
+PHST- 2022/05/20 00:00 [revised]
+PHST- 2022/06/28 00:00 [accepted]
+PHST- 2022/08/01 00:01 [medline]
+PHST- 2022/08/01 00:00 [pubmed]
+PHST- 2024/06/13 04:36 [entrez]
+PHST- 2022/08/01 00:00 [pmc-release]
+AID - IMT241 [pii]
+AID - 10.1002/imt2.41 [doi]
+PST - epublish
+SO  - Imeta. 2022 Aug 1;1(3):e41. doi: 10.1002/imt2.41. eCollection 2022 Sep.
+
+PMID- 39375348
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20241007
+LR  - 20250604
+IS  - 2041-1723 (Electronic)
+IS  - 2041-1723 (Linking)
+VI  - 15
+IP  - 1
+DP  - 2024 Oct 7
+TI  - HyLight: Strain aware assembly of low coverage metagenomes.
+PG  - 8665
+LID - 10.1038/s41467-024-52907-0 [doi]
+LID - 8665
+AB  - Different strains of identical species can vary substantially in terms of their 
+      spectrum of biomedically relevant phenotypes. Reconstructing the genomes of 
+      microbial communities at the level of their strains poses significant challenges, 
+      because sequencing errors can obscure strain-specific variants. Next-generation 
+      sequencing (NGS) reads are too short to resolve complex genomic regions. 
+      Third-generation sequencing (TGS) reads, although longer, are prone to higher 
+      error rates or substantially more expensive. Limiting TGS coverage to reduce 
+      costs compromises the accuracy of the assemblies. This explains why prior 
+      approaches agree on losses in strain awareness, accuracy, tendentially excessive 
+      costs, or combinations thereof. We introduce HyLight, a metagenome assembly 
+      approach that addresses these challenges by implementing the complementary 
+      strengths of TGS and NGS data. HyLight employs strain-resolved overlap graphs 
+      (OG) to accurately reconstruct individual strains within microbial communities. 
+      Our experiments demonstrate that HyLight produces strain-aware and contiguous 
+      assemblies at minimal error content, while significantly reducing costs because 
+      utilizing low-coverage TGS data. HyLight achieves an average improvement of 
+      19.05% in preserving strain identity and demonstrates near-complete strain 
+      awareness across diverse datasets. In summary, HyLight offers considerable 
+      advances in metagenome assembly, insofar as it delivers significantly enhanced 
+      strain awareness, contiguity, and accuracy without the typical compromises 
+      observed in existing approaches.
+CI  - © 2024. The Author(s).
+FAU - Kang, Xiongbin
+AU  - Kang X
+AUID- ORCID: 0000-0001-6946-4290
+AD  - College of Biology, Hunan University, Changsha, China.
+AD  - Genome Data Science, Faculty of Technology, Bielefeld University, Bielefeld, 
+      Germany.
+FAU - Zhang, Wenhai
+AU  - Zhang W
+AUID- ORCID: 0009-0001-7381-3462
+AD  - College of Biology, Hunan University, Changsha, China.
+FAU - Li, Yichen
+AU  - Li Y
+AD  - College of Computer Science and Electronic Engineering, Hunan University, 
+      Changsha, China.
+FAU - Luo, Xiao
+AU  - Luo X
+AUID- ORCID: 0000-0002-3914-359X
+AD  - College of Biology, Hunan University, Changsha, China. xluo@hnu.edu.cn.
+FAU - Schönhuth, Alexander
+AU  - Schönhuth A
+AUID- ORCID: 0000-0003-3529-0856
+AD  - Genome Data Science, Faculty of Technology, Bielefeld University, Bielefeld, 
+      Germany. aschoen@cebitec.uni-bielefeld.de.
+LA  - eng
+SI  - SRA/SRR8073716
+SI  - SRA/SRR8351023
+SI  - SRA/SRR8073714
+SI  - SRA/SRR7585899
+SI  - SRA/SRR7589561
+SI  - SRA/SRR7585900
+SI  - SRA/SRR7589560
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20241007
+PL  - England
+TA  - Nat Commun
+JT  - Nature communications
+JID - 101528555
+SB  - IM
+MH  - *Metagenome/genetics
+MH  - *High-Throughput Nucleotide Sequencing/methods
+MH  - Metagenomics/methods
+MH  - Microbiota/genetics
+MH  - Sequence Analysis, DNA/methods
+MH  - Bacteria/genetics/classification
+MH  - Genome, Bacterial
+MH  - Software
+PMC - PMC11458758
+COIS- The authors declare that they have no competing interests.
+EDAT- 2024/10/08 00:23
+MHDA- 2024/10/08 00:24
+PMCR- 2024/10/07
+CRDT- 2024/10/07 23:25
+PHST- 2023/12/21 00:00 [received]
+PHST- 2024/09/23 00:00 [accepted]
+PHST- 2024/10/08 00:24 [medline]
+PHST- 2024/10/08 00:23 [pubmed]
+PHST- 2024/10/07 23:25 [entrez]
+PHST- 2024/10/07 00:00 [pmc-release]
+AID - 10.1038/s41467-024-52907-0 [pii]
+AID - 52907 [pii]
+AID - 10.1038/s41467-024-52907-0 [doi]
+PST - epublish
+SO  - Nat Commun. 2024 Oct 7;15(1):8665. doi: 10.1038/s41467-024-52907-0.
+
+PMID- 35776122
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220928
+LR  - 20221024
+IS  - 1362-4962 (Electronic)
+IS  - 0305-1048 (Print)
+IS  - 0305-1048 (Linking)
+VI  - 50
+IP  - 17
+DP  - 2022 Sep 23
+TI  - StrainXpress: strain aware metagenome assembly from short reads.
+PG  - e101
+LID - 10.1093/nar/gkac543 [doi]
+AB  - Next-generation sequencing-based metagenomics has enabled to identify 
+      microorganisms in characteristic habitats without the need for lengthy 
+      cultivation. Importantly, clinically relevant phenomena such as resistance to 
+      medication, virulence or interactions with the environment can vary already 
+      within species. Therefore, a major current challenge is to reconstruct individual 
+      genomes from the sequencing reads at the level of strains, and not just the level 
+      of species. However, strains of one species can differ only by minor amounts of 
+      variants, which makes it difficult to distinguish them. Despite considerable 
+      recent progress, related approaches have remained fragmentary so far. Here, we 
+      present StrainXpress, as a comprehensive solution to the problem of strain aware 
+      metagenome assembly from next-generation sequencing reads. In experiments, 
+      StrainXpress reconstructs strain-specific genomes from metagenomes that involve 
+      up to >1000 strains and proves to successfully deal with poorly covered strains. 
+      The amount of reconstructed strain-specific sequence exceeds that of the current 
+      state-of-the-art approaches by on average 26.75% across all data sets (first 
+      quartile: 18.51%, median: 26.60%, third quartile: 35.05%).
+CI  - © The Author(s) 2022. Published by Oxford University Press on behalf of Nucleic 
+      Acids Research.
+FAU - Kang, Xiongbin
+AU  - Kang X
+AD  - Genome Data Science, Faculty of Technology, Bielefeld University, Bielefeld, 
+      33615, Germany.
+FAU - Luo, Xiao
+AU  - Luo X
+AD  - Genome Data Science, Faculty of Technology, Bielefeld University, Bielefeld, 
+      33615, Germany.
+FAU - Schönhuth, Alexander
+AU  - Schönhuth A
+AUID- ORCID: 0000-0003-3529-0856
+AD  - Genome Data Science, Faculty of Technology, Bielefeld University, Bielefeld, 
+      33615, Germany.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PL  - England
+TA  - Nucleic Acids Res
+JT  - Nucleic acids research
+JID - 0411011
+SB  - IM
+MH  - High-Throughput Nucleotide Sequencing
+MH  - *Metagenome
+MH  - *Metagenomics
+MH  - Sequence Analysis, DNA
+PMC - PMC9508831
+EDAT- 2022/07/02 06:00
+MHDA- 2022/09/28 06:00
+PMCR- 2022/07/01
+CRDT- 2022/07/01 11:03
+PHST- 2022/06/30 00:00 [accepted]
+PHST- 2022/05/27 00:00 [revised]
+PHST- 2021/09/20 00:00 [received]
+PHST- 2022/07/02 06:00 [pubmed]
+PHST- 2022/09/28 06:00 [medline]
+PHST- 2022/07/01 11:03 [entrez]
+PHST- 2022/07/01 00:00 [pmc-release]
+AID - 6625806 [pii]
+AID - gkac543 [pii]
+AID - 10.1093/nar/gkac543 [doi]
+PST - ppublish
+SO  - Nucleic Acids Res. 2022 Sep 23;50(17):e101. doi: 10.1093/nar/gkac543.
+
+PMID- 39327484
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20241107
+LR  - 20260322
+IS  - 1548-7105 (Electronic)
+IS  - 1548-7091 (Print)
+IS  - 1548-7091 (Linking)
+VI  - 21
+IP  - 11
+DP  - 2024 Nov
+TI  - Strainy: phasing and assembly of strain haplotypes from long-read metagenome 
+      sequencing.
+PG  - 2034-2043
+LID - 10.1038/s41592-024-02424-1 [doi]
+AB  - Bacterial species in microbial communities are often represented by mixtures of 
+      strains, distinguished by small variations in their genomes. Short-read 
+      approaches can be used to detect small-scale variation between strains but fail 
+      to phase these variants into contiguous haplotypes. Long-read metagenome 
+      assemblers can generate contiguous bacterial chromosomes but often suppress 
+      strain-level variation in favor of species-level consensus. Here we present 
+      Strainy, an algorithm for strain-level metagenome assembly and phasing from 
+      Nanopore and PacBio reads. Strainy takes a de novo metagenomic assembly as input 
+      and identifies strain variants, which are then phased and assembled into 
+      contiguous haplotypes. Using simulated and mock Nanopore and PacBio metagenome 
+      data, we show that Strainy assembles accurate and complete strain haplotypes, 
+      outperforming current Nanopore-based methods and comparable with PacBio-based 
+      algorithms in completeness and accuracy. We then use Strainy to assemble strain 
+      haplotypes of a complex environmental metagenome, revealing distinct strain 
+      distribution and mutational patterns in bacterial species.
+CI  - © 2024. This is a U.S. Government work and not under copyright protection in the 
+      US; foreign copyright protection may apply.
+FAU - Kazantseva, Ekaterina
+AU  - Kazantseva E
+AUID- ORCID: 0009-0000-0904-1560
+AD  - Bioinformatics and Systems Biology Program, ITMO University, St. Petersburg, 
+      Russia.
+FAU - Donmez, Ataberk
+AU  - Donmez A
+AUID- ORCID: 0000-0002-4817-0637
+AD  - Cancer Data Science Laboratory, Center for Cancer Research, National Cancer 
+      Institute, National Institutes of Health, Bethesda, MD, USA.
+AD  - Department of Computer Science, University of Maryland, College Park, MD, USA.
+FAU - Frolova, Maria
+AU  - Frolova M
+AUID- ORCID: 0000-0003-0236-8573
+AD  - Functional Genomics of Prokaryotes Laboratory, Institute of Cell Biophysics, RAS, 
+      Pushchino, Russia.
+FAU - Pop, Mihai
+AU  - Pop M
+AUID- ORCID: 0000-0001-9617-5304
+AD  - Department of Computer Science, University of Maryland, College Park, MD, USA. 
+      mpop@umd.edu.
+FAU - Kolmogorov, Mikhail
+AU  - Kolmogorov M
+AUID- ORCID: 0000-0002-5489-9045
+AD  - Cancer Data Science Laboratory, Center for Cancer Research, National Cancer 
+      Institute, National Institutes of Health, Bethesda, MD, USA. 
+      mikhail.kolmogorov@nih.gov.
+LA  - eng
+GR  - R01 AI100947/AI/NIAID NIH HHS/United States
+GR  - Z99 CA999999/ImNIH/Intramural NIH HHS/United States
+GR  - ZIA BC012109/ImNIH/Intramural NIH HHS/United States
+GR  - Intramural Research Program of the Center for Cancer Research/U.S. Department of 
+      Health & Human Services | NIH | National Cancer Institute (NCI)/
+PT  - Journal Article
+DEP - 20240926
+PL  - United States
+TA  - Nat Methods
+JT  - Nature methods
+JID - 101215604
+SB  - IM
+MH  - *Haplotypes
+MH  - *Algorithms
+MH  - *Metagenome/genetics
+MH  - *Metagenomics/methods
+MH  - Genome, Bacterial
+MH  - Bacteria/genetics/classification
+MH  - Sequence Analysis, DNA/methods
+MH  - High-Throughput Nucleotide Sequencing/methods
+PMC - PMC13005716
+MID - NIHMS2143622
+EDAT- 2024/09/27 00:42
+MHDA- 2024/11/12 04:29
+PMCR- 2026/03/21
+CRDT- 2024/09/26 23:28
+PHST- 2023/11/22 00:00 [received]
+PHST- 2024/08/22 00:00 [accepted]
+PHST- 2024/11/12 04:29 [medline]
+PHST- 2024/09/27 00:42 [pubmed]
+PHST- 2024/09/26 23:28 [entrez]
+PHST- 2026/03/21 00:00 [pmc-release]
+AID - 10.1038/s41592-024-02424-1 [pii]
+AID - 10.1038/s41592-024-02424-1 [doi]
+PST - ppublish
+SO  - Nat Methods. 2024 Nov;21(11):2034-2043. doi: 10.1038/s41592-024-02424-1. Epub 
+      2024 Sep 26.
+
+PMID- 40328944
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250507
+LR  - 20250715
+IS  - 2058-5276 (Electronic)
+IS  - 2058-5276 (Linking)
+VI  - 10
+IP  - 5
+DP  - 2025 May
+TI  - Longitudinal profiling of low-abundance strains in microbiomes with ChronoStrain.
+PG  - 1184-1197
+LID - 10.1038/s41564-025-01983-z [doi]
+AB  - The ability to detect and quantify microbiota over time from shotgun metagenomic 
+      data has a plethora of clinical, basic science and public health applications. 
+      Given these applications, and the observation that pathogens and other taxa of 
+      interest can reside at low relative abundance, there is a critical need for 
+      algorithms that accurately profile low-abundance microbial taxa with strain-level 
+      resolution. Here we present ChronoStrain: a sequence quality- and time-aware 
+      Bayesian model for profiling strains in longitudinal samples. ChronoStrain 
+      explicitly models the presence or absence of each strain and produces a 
+      probability distribution over abundance trajectories for each strain. Using 
+      synthetic and semi-synthetic data, we demonstrate how ChronoStrain outperforms 
+      existing methods in abundance estimation and presence/absence prediction. 
+      Applying ChronoStrain to two human microbiome datasets demonstrated its improved 
+      interpretability for profiling Escherichia coli strain blooms in longitudinal 
+      faecal samples from adult women with recurring urinary tract infections, and its 
+      improved accuracy for detecting Enterococcus faecalis strains in infant faecal 
+      samples. Compared with state-of-the-art methods, ChronoStrain's ability to detect 
+      low-abundance taxa is particularly stark.
+CI  - © 2025. The Author(s), under exclusive licence to Springer Nature Limited.
+FAU - Kim, Younhun
+AU  - Kim Y
+AD  - Department of Mathematics, Massachusetts Institute of Technology, Cambridge, MA, 
+      USA.
+AD  - Department of Pathology, Brigham and Women's Hospital, Boston, MA, USA.
+AD  - Broad Institute of MIT and Harvard, Cambridge, MA, USA.
+AD  - Harvard Medical School, Boston, MA, USA.
+FAU - Worby, Colin J
+AU  - Worby CJ
+AUID- ORCID: 0000-0002-9132-7249
+AD  - Broad Institute of MIT and Harvard, Cambridge, MA, USA.
+FAU - Acharya, Sawal
+AU  - Acharya S
+AD  - Department of Pathology, Brigham and Women's Hospital, Boston, MA, USA.
+FAU - van Dijk, Lucas R
+AU  - van Dijk LR
+AD  - Broad Institute of MIT and Harvard, Cambridge, MA, USA.
+AD  - Delft Bioinformatics Lab, Delft University of Technology, Delft, the Netherlands.
+FAU - Alfonsetti, Daniel
+AU  - Alfonsetti D
+AD  - Computer Science and AI Lab, Massachusetts Institute of Technology, Cambridge, 
+      MA, USA.
+FAU - Gromko, Zackary
+AU  - Gromko Z
+AUID- ORCID: 0000-0003-1692-370X
+AD  - Computer Science and AI Lab, Massachusetts Institute of Technology, Cambridge, 
+      MA, USA.
+FAU - Azimzadeh, Philippe N
+AU  - Azimzadeh PN
+AD  - Department of Molecular Microbiology and Center for Women's Infectious Disease 
+      Research, Washington University School of Medicine, St Louis, MO, USA.
+FAU - Dodson, Karen W
+AU  - Dodson KW
+AD  - Department of Molecular Microbiology and Center for Women's Infectious Disease 
+      Research, Washington University School of Medicine, St Louis, MO, USA.
+FAU - Gerber, Georg K
+AU  - Gerber GK
+AUID- ORCID: 0000-0002-9149-5509
+AD  - Department of Pathology, Brigham and Women's Hospital, Boston, MA, USA.
+AD  - Harvard Medical School, Boston, MA, USA.
+AD  - Harvard-MIT Health Sciences and Technology, Cambridge, MA, USA.
+FAU - Hultgren, Scott J
+AU  - Hultgren SJ
+AUID- ORCID: 0000-0001-8785-564X
+AD  - Department of Molecular Microbiology and Center for Women's Infectious Disease 
+      Research, Washington University School of Medicine, St Louis, MO, USA.
+FAU - Earl, Ashlee M
+AU  - Earl AM
+AUID- ORCID: 0000-0001-7857-9145
+AD  - Broad Institute of MIT and Harvard, Cambridge, MA, USA.
+FAU - Berger, Bonnie
+AU  - Berger B
+AUID- ORCID: 0000-0002-2724-7228
+AD  - Department of Mathematics, Massachusetts Institute of Technology, Cambridge, MA, 
+      USA. bab@mit.edu.
+AD  - Broad Institute of MIT and Harvard, Cambridge, MA, USA. bab@mit.edu.
+AD  - Computer Science and AI Lab, Massachusetts Institute of Technology, Cambridge, 
+      MA, USA. bab@mit.edu.
+AD  - Harvard-MIT Health Sciences and Technology, Cambridge, MA, USA. bab@mit.edu.
+FAU - Gibson, Travis E
+AU  - Gibson TE
+AUID- ORCID: 0000-0003-0320-8010
+AD  - Department of Pathology, Brigham and Women's Hospital, Boston, MA, USA. 
+      tegibson@bwh.harvard.edu.
+AD  - Broad Institute of MIT and Harvard, Cambridge, MA, USA. tegibson@bwh.harvard.edu.
+AD  - Harvard Medical School, Boston, MA, USA. tegibson@bwh.harvard.edu.
+AD  - Computer Science and AI Lab, Massachusetts Institute of Technology, Cambridge, 
+      MA, USA. tegibson@bwh.harvard.edu.
+LA  - eng
+GR  - R35 GM149270/GM/NIGMS NIH HHS/United States
+GR  - R35GM141861/U.S. Department of Health & Human Services | National Institutes of 
+      Health (NIH)/
+GR  - R01 GM130777/GM/NIGMS NIH HHS/United States
+GR  - R01DK121822/U.S. Department of Health & Human Services | National Institutes of 
+      Health (NIH)/
+GR  - R21 AI154075/AI/NIAID NIH HHS/United States
+GR  - R35 GM141861/GM/NIGMS NIH HHS/United States
+GR  - U19 AI110818/AI/NIAID NIH HHS/United States
+GR  - R21AI154075/U.S. Department of Health & Human Services | National Institutes of 
+      Health (NIH)/
+GR  - U19AI110818/U.S. Department of Health & Human Services | National Institutes of 
+      Health (NIH)/
+GR  - R35 GM143056/GM/NIGMS NIH HHS/United States
+GR  - R35GM149270/U.S. Department of Health & Human Services | National Institutes of 
+      Health (NIH)/
+GR  - R01 DK121822/DK/NIDDK NIH HHS/United States
+GR  - R35GM143056/U.S. Department of Health & Human Services | National Institutes of 
+      Health (NIH)/
+PT  - Journal Article
+DEP - 20250506
+PL  - England
+TA  - Nat Microbiol
+JT  - Nature microbiology
+JID - 101674869
+SB  - IM
+UOF - bioRxiv. 2024 Jul 23:2023.01.25.525531. doi: 10.1101/2023.01.25.525531. PMID: 
+      36747646
+EIN - Nat Microbiol. 2025 Jun;10(6):1551. doi: 10.1038/s41564-025-02042-3. PMID: 
+      40442503
+MH  - Humans
+MH  - *Microbiota/genetics
+MH  - Feces/microbiology
+MH  - Female
+MH  - *Metagenomics/methods
+MH  - Bayes Theorem
+MH  - Longitudinal Studies
+MH  - Escherichia coli/genetics/isolation & purification/classification
+MH  - Infant
+MH  - Algorithms
+MH  - Enterococcus faecalis/genetics/isolation & purification/classification
+MH  - Adult
+MH  - *Bacteria/genetics/classification/isolation & purification
+PMC - PMC12122369
+COIS- Competing interests: The authors declare no competing interests.
+EDAT- 2025/05/07 00:27
+MHDA- 2025/05/07 06:27
+PMCR- 2025/05/06
+CRDT- 2025/05/06 23:25
+PHST- 2023/01/18 00:00 [received]
+PHST- 2025/03/13 00:00 [accepted]
+PHST- 2025/05/07 06:27 [medline]
+PHST- 2025/05/07 00:27 [pubmed]
+PHST- 2025/05/06 23:25 [entrez]
+PHST- 2025/05/06 00:00 [pmc-release]
+AID - 10.1038/s41564-025-01983-z [pii]
+AID - 1983 [pii]
+AID - 10.1038/s41564-025-01983-z [doi]
+PST - ppublish
+SO  - Nat Microbiol. 2025 May;10(5):1184-1197. doi: 10.1038/s41564-025-01983-z. Epub 
+      2025 May 6.
+
+PMID- 38268451
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240214
+LR  - 20240228
+IS  - 1367-4811 (Electronic)
+IS  - 1367-4803 (Print)
+IS  - 1367-4803 (Linking)
+VI  - 40
+IP  - 2
+DP  - 2024 Feb 1
+TI  - YACHT: an ANI-based statistical test to detect microbial presence/absence in a 
+      metagenomic sample.
+LID - 10.1093/bioinformatics/btae047 [doi]
+LID - btae047
+AB  - MOTIVATION: In metagenomics, the study of environmentally associated microbial 
+      communities from their sampled DNA, one of the most fundamental computational 
+      tasks is that of determining which genomes from a reference database are present 
+      or absent in a given sample metagenome. Existing tools generally return point 
+      estimates, with no associated confidence or uncertainty associated with it. This 
+      has led to practitioners experiencing difficulty when interpreting the results 
+      from these tools, particularly for low-abundance organisms as these often reside 
+      in the "noisy tail" of incorrect predictions. Furthermore, few tools account for 
+      the fact that reference databases are often incomplete and rarely, if ever, 
+      contain exact replicas of genomes present in an environmentally derived 
+      metagenome. RESULTS: We present solutions for these issues by introducing the 
+      algorithm YACHT: Yes/No Answers to Community membership via Hypothesis Testing. 
+      This approach introduces a statistical framework that accounts for sequence 
+      divergence between the reference and sample genomes, in terms of ANI, as well as 
+      incomplete sequencing depth, thus providing a hypothesis test for determining the 
+      presence or absence of a reference genome in a sample. After introducing our 
+      approach, we quantify its statistical power and how this changes with varying 
+      parameters. Subsequently, we perform extensive experiments using both simulated 
+      and real data to confirm the accuracy and scalability of this approach. 
+      AVAILABILITY AND IMPLEMENTATION: The source code implementing this approach is 
+      available via Conda and at https://github.com/KoslickiLab/YACHT. We also provide 
+      the code for reproducing experiments at 
+      https://github.com/KoslickiLab/YACHT-reproducibles.
+CI  - © The Author(s) 2024. Published by Oxford University Press.
+FAU - Koslicki, David
+AU  - Koslicki D
+AUID- ORCID: 0000-0002-0640-954X
+AD  - Department of Computer Science and Engineering, Pennsylvania State University, 
+      State College, PA 16802, United States.
+AD  - Department of Biology, Pennsylvania State University, State College, PA 16802, 
+      United States.
+AD  - Huck Institutes of the Life Sciences, Pennsylvania State University, State 
+      College, PA 16802, USA.
+AD  - One Health Microbiome Center, Pennsylvania State University, State College, PA 
+      16802, United States.
+FAU - White, Stephen
+AU  - White S
+AD  - Department of Mathematics, Pennsylvania State University, State College, PA 
+      16802, United States.
+FAU - Ma, Chunyu
+AU  - Ma C
+AUID- ORCID: 0000-0001-9731-5153
+AD  - Huck Institutes of the Life Sciences, Pennsylvania State University, State 
+      College, PA 16802, USA.
+FAU - Novikov, Alexei
+AU  - Novikov A
+AD  - Department of Mathematics, Pennsylvania State University, State College, PA 
+      16802, United States.
+LA  - eng
+GR  - R01 GM146462/GM/NIGMS NIH HHS/United States
+GR  - 5R01GM146462-02/GF/NIH HHS/United States
+PT  - Journal Article
+PL  - England
+TA  - Bioinformatics
+JT  - Bioinformatics (Oxford, England)
+JID - 9808944
+SB  - IM
+UOF - bioRxiv. 2023 Apr 20:2023.04.18.537298. doi: 10.1101/2023.04.18.537298. PMID: 
+      37131762
+MH  - *Metagenome
+MH  - *Microbiota/genetics
+MH  - Algorithms
+MH  - Software
+MH  - Sequence Analysis, DNA/methods
+MH  - Metagenomics/methods
+PMC - PMC10868342
+COIS- None declared.
+EDAT- 2024/01/25 06:44
+MHDA- 2024/02/12 18:43
+PMCR- 2024/01/24
+CRDT- 2024/01/25 03:53
+PHST- 2023/04/17 00:00 [received]
+PHST- 2024/01/05 00:00 [revised]
+PHST- 2024/01/22 00:00 [accepted]
+PHST- 2024/02/12 18:43 [medline]
+PHST- 2024/01/25 06:44 [pubmed]
+PHST- 2024/01/25 03:53 [entrez]
+PHST- 2024/01/24 00:00 [pmc-release]
+AID - 7588873 [pii]
+AID - btae047 [pii]
+AID - 10.1093/bioinformatics/btae047 [doi]
+PST - ppublish
+SO  - Bioinformatics. 2024 Feb 1;40(2):btae047. doi: 10.1093/bioinformatics/btae047.
+
+PMID- 32805048
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210603
+LR  - 20230519
+IS  - 1367-4811 (Electronic)
+IS  - 1367-4803 (Print)
+IS  - 1367-4803 (Linking)
+VI  - 37
+IP  - 4
+DP  - 2021 May 1
+TI  - mixtureS: a novel tool for bacterial strain genome reconstruction from reads.
+PG  - 575-577
+LID - 10.1093/bioinformatics/btaa728 [doi]
+AB  - MOTIVATION: It is essential to study bacterial strains in environmental samples. 
+      Existing methods and tools often depend on known strains or known variations, 
+      cannot work on individual samples, not reliable, or not easy to use, etc. It is 
+      thus important to develop more user-friendly tools that can identify bacterial 
+      strains more accurately. RESULTS: We developed a new tool called mixtureS that 
+      can de novo identify bacterial strains from shotgun reads of a clonal or 
+      metagenomic sample, without prior knowledge about the strains and their 
+      variations. Tested on 243 simulated datasets and 195 experimental datasets, 
+      mixtureS reliably identified the strains, their numbers and their abundance. 
+      Compared with three tools, mixtureS showed better performance in almost all 
+      simulated datasets and the vast majority of experimental datasets. AVAILABILITY 
+      AND IMPLEMENTATION: The source code and tool mixtureS is available at 
+      http://www.cs.ucf.edu/˜xiaoman/mixtureS/. SUPPLEMENTARY INFORMATION: 
+      Supplementary data are available at Bioinformatics online.
+CI  - © The Author(s) 2020. Published by Oxford University Press. All rights reserved. 
+      For permissions, please e-mail: journals.permissions@oup.com.
+FAU - Li, Xin
+AU  - Li X
+AD  - Department of Computer Science.
+FAU - Hu, Haiyan
+AU  - Hu H
+AD  - Department of Computer Science.
+FAU - Li, Xiaoman
+AU  - Li X
+AD  - Burnett School of Biomedical Science, College of Medicine, University of Central 
+      Florida, Orlando, FL 32816, USA.
+LA  - eng
+GR  - R15 GM123407/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+PL  - England
+TA  - Bioinformatics
+JT  - Bioinformatics (Oxford, England)
+JID - 9808944
+SB  - IM
+MH  - Algorithms
+MH  - Genome, Bacterial/genetics
+MH  - Metagenome
+MH  - *Metagenomics
+MH  - Sequence Analysis, DNA
+MH  - *Software
+PMC - PMC8599889
+EDAT- 2020/08/18 06:00
+MHDA- 2021/06/04 06:00
+PMCR- 2020/08/17
+CRDT- 2020/08/18 06:00
+PHST- 2020/05/18 00:00 [received]
+PHST- 2020/07/14 00:00 [revised]
+PHST- 2020/08/10 00:00 [accepted]
+PHST- 2020/08/18 06:00 [pubmed]
+PHST- 2021/06/04 06:00 [medline]
+PHST- 2020/08/18 06:00 [entrez]
+PHST- 2020/08/17 00:00 [pmc-release]
+AID - 5893551 [pii]
+AID - btaa728 [pii]
+AID - 10.1093/bioinformatics/btaa728 [doi]
+PST - ppublish
+SO  - Bioinformatics. 2021 May 1;37(4):575-577. doi: 10.1093/bioinformatics/btaa728.
+
+PMID- 37587527
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20230818
+LR  - 20231121
+IS  - 2049-2618 (Electronic)
+IS  - 2049-2618 (Linking)
+VI  - 11
+IP  - 1
+DP  - 2023 Aug 17
+TI  - High-resolution strain-level microbiome composition analysis from short reads.
+PG  - 183
+LID - 10.1186/s40168-023-01615-w [doi]
+LID - 183
+AB  - BACKGROUND: Bacterial strains under the same species can exhibit different 
+      biological properties, making strain-level composition analysis an important step 
+      in understanding the dynamics of microbial communities. Metagenomic sequencing 
+      has become the major means for probing the microbial composition in 
+      host-associated or environmental samples. Although there are a plethora of 
+      composition analysis tools, they are not optimized to address the challenges in 
+      strain-level analysis: highly similar strain genomes and the presence of multiple 
+      strains under one species in a sample. Thus, this work aims to provide a 
+      high-resolution and more accurate strain-level analysis tool for short reads. 
+      RESULTS: In this work, we present a new strain-level composition analysis tool 
+      named StrainScan that employs a novel tree-based k-mers indexing structure to 
+      strike a balance between the strain identification accuracy and the computational 
+      complexity. We tested StrainScan extensively on a large number of simulated and 
+      real sequencing data and benchmarked StrainScan with popular strain-level 
+      analysis tools including Krakenuniq, StrainSeeker, Pathoscope2, Sigma, StrainGE, 
+      and StrainEst. The results show that StrainScan has higher accuracy and 
+      resolution than the state-of-the-art tools on strain-level composition analysis. 
+      It improves the F1 score by 20% in identifying multiple strains at the strain 
+      level. CONCLUSIONS: By using a novel k-mer indexing structure, StrainScan is able 
+      to provide strain-level analysis with higher resolution than existing tools, 
+      enabling it to return more informative strain composition analysis in one sample 
+      or across multiple samples. StrainScan takes short reads and a set of reference 
+      strains as input and its source codes are freely available at 
+      https://github.com/liaoherui/StrainScan . Video Abstract.
+CI  - © 2023. BioMed Central Ltd., part of Springer Nature.
+FAU - Liao, Herui
+AU  - Liao H
+AD  - Department of Electrical Engineering, City University of Hong Kong, Kowloon, 
+      China.
+FAU - Ji, Yongxin
+AU  - Ji Y
+AD  - Department of Electrical Engineering, City University of Hong Kong, Kowloon, 
+      China.
+FAU - Sun, Yanni
+AU  - Sun Y
+AD  - Department of Electrical Engineering, City University of Hong Kong, Kowloon, 
+      China. yannisun@cityu.edu.hk.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Video-Audio Media
+DEP - 20230817
+PL  - England
+TA  - Microbiome
+JT  - Microbiome
+JID - 101615147
+SB  - IM
+MH  - *Microbiota/genetics
+MH  - Metagenome/genetics
+MH  - Metagenomics
+MH  - Software
+PMC - PMC10433603
+OTO - NOTNLM
+OT  - Metagenomic data
+OT  - Strain composition analysis
+OT  - k-mers indexing structure
+COIS- The authors declare no competing interests.
+EDAT- 2023/08/17 00:42
+MHDA- 2023/08/18 06:42
+PMCR- 2023/08/17
+CRDT- 2023/08/16 23:44
+PHST- 2022/08/24 00:00 [received]
+PHST- 2023/07/07 00:00 [accepted]
+PHST- 2023/08/18 06:42 [medline]
+PHST- 2023/08/17 00:42 [pubmed]
+PHST- 2023/08/16 23:44 [entrez]
+PHST- 2023/08/17 00:00 [pmc-release]
+AID - 10.1186/s40168-023-01615-w [pii]
+AID - 1615 [pii]
+AID - 10.1186/s40168-023-01615-w [doi]
+PST - epublish
+SO  - Microbiome. 2023 Aug 17;11(1):183. doi: 10.1186/s40168-023-01615-w.
+
+PMID- 41871361
+OWN - NLM
+STAT- Publisher
+LR  - 20260323
+IS  - 2047-217X (Electronic)
+IS  - 2047-217X (Linking)
+DP  - 2026 Mar 23
+TI  - MADRe: Strain-level Metagenomic Classification Through Assembly-Driven Database 
+      Reduction.
+LID - giag030 [pii]
+LID - 10.1093/gigascience/giag030 [doi]
+AB  - Strain-level metagenomic classification is essential for understanding microbial 
+      diversity and functional potential, yet remains challenging, particularly when 
+      sample composition is unknown and reference databases are large and redundant. 
+      Here we present MADRe, a modular and scalable pipeline for long-read strain-level 
+      metagenomic classification based on Metagenome Assembly-Driven Database 
+      Reduction. Beyond system-level integration, MADRe introduces statistical 
+      strategies that leverage assembly-derived genomic context to guide database 
+      reduction and probabilistic read reassignment. Specifically, it combines 
+      long-read metagenome assembly, contig-to-reference reassignment using an 
+      expectation-maximization framework for reference reduction, and probabilistic 
+      read mapping reassignment on a reduced database to achieve sensitive and precise 
+      strain-level classification. We extensively evaluated MADRe on simulated 
+      datasets, mock communities, and a real anaerobic digester sludge metagenome. 
+      Across diverse similarity and coverage conditions, MADRe consistently improves 
+      precision by reducing false-positive strain detections. MADRe's design allows 
+      users to apply either the database reduction or read classification step 
+      individually. Using only the read classification step shows results on par with 
+      other tested tools. MADRe is open source and publicly available at 
+      https://github.com/lbcb-sci/MADRe.
+CI  - © The Author(s) 2026. Published by Oxford University Press.
+FAU - Lipovac, Josipa
+AU  - Lipovac J
+AUID- ORCID: 0009-0003-4943-5179
+AD  - Laboratory for Bioinformatics and Computational Biology, Faculty of Electrical 
+      Engineering and Computing, University of Zagreb, Zagreb, Croatia.
+FAU - Šikić, Mile
+AU  - Šikić M
+AD  - Laboratory for Bioinformatics and Computational Biology, Faculty of Electrical 
+      Engineering and Computing, University of Zagreb, Zagreb, Croatia.
+AD  - Laboratory of AI in Genomics, Genome Institute of Singapore, A*STAR, Singapore, 
+      Singapore.
+FAU - Vicedomini, Riccardo
+AU  - Vicedomini R
+AUID- ORCID: 0000-0002-7706-0998
+AD  - Univ Rennes, CNRS, Inria, IRISA - UMR 6074, F-35000 Rennes, France.
+FAU - Križanović, Krešimir
+AU  - Križanović K
+AD  - Laboratory of AI in Genomics, Genome Institute of Singapore, A*STAR, Singapore, 
+      Singapore.
+LA  - eng
+PT  - Journal Article
+DEP - 20260323
+PL  - United States
+TA  - Gigascience
+JT  - GigaScience
+JID - 101596872
+SB  - IM
+OTO - NOTNLM
+OT  - database reduction
+OT  - metagenomic classification
+OT  - metagenomics
+OT  - strain-level
+EDAT- 2026/03/23 19:54
+MHDA- 2026/03/23 19:54
+CRDT- 2026/03/23 17:04
+PHST- 2026/03/23 19:54 [medline]
+PHST- 2026/03/23 19:54 [pubmed]
+PHST- 2026/03/23 17:04 [entrez]
+AID - 8537762 [pii]
+AID - 10.1093/gigascience/giag030 [doi]
+PST - aheadofprint
+SO  - Gigascience. 2026 Mar 23:giag030. doi: 10.1093/gigascience/giag030.
+
+PMID- 41278757
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+DCOM- 20251126
+LR  - 20251127
+IS  - 2692-8205 (Electronic)
+IS  - 2692-8205 (Linking)
+DP  - 2025 Nov 1
+TI  - Strainify: Strain-Level Microbiome Profiling for Low-Coverage Short-Read 
+      Metagenomic Datasets.
+LID - 2025.10.10.681738 [pii]
+LID - 10.1101/2025.10.10.681738 [doi]
+AB  - MOTIVATION: Strain-level microbiome profiling has revealed key insights into 
+      microbial community composition and strain dynamics. However, accurate 
+      strain-level analysis remains challenging due to limited linkage information, 
+      ambiguous read mapping, and complicating factors such as genome similarity, 
+      sequencing depth, and community complexity. These challenges are especially 
+      pronounced for short-read metagenomic data when estimating the relative 
+      abundances of multiple strains, a task critical for genotype-phenotype 
+      association studies. RESULTS: To address this gap, we present Strainify, which 
+      enables accurate strain-level abundance estimation from short-read metagenomes 
+      with as little as 1% genome coverage. Specifically, Strainify combines (1) 
+      identification of informative variants via core genome alignment, (2) filtering 
+      of confounding variants via a window-based test, and (3) maximum likelihood 
+      estimation of strain abundances. A Shannon entropy-weighted version of the model 
+      further improves robustness in noisy, low-coverage settings by downweighting 
+      sites with low information content. Across simulated communities of varying 
+      complexity, Strainify consistently outperformed existing approaches. On mock 
+      community sequencing data, Strainify's estimates aligned more closely with 
+      reference abundances. When applied to a longitudinal gut microbiome dataset, 
+      Strainify successfully recapitulated the reported temporal dynamics of 
+      Bacteroides ovatus strain groups, demonstrating its ability to recover 
+      biologically meaningful patterns from real-world metagenomes. Together, these 
+      results establish Strainify as a robust and versatile solution for accurate 
+      strain-level abundance estimation in short-read, low-coverage microbiome studies. 
+      AVAILABILITY: The Strainify code and results are available at: 
+      https://github.com/treangenlab/Strainify.
+FAU - Luo, Rossie S
+AU  - Luo RS
+AUID- ORCID: 0000-0002-0134-4492
+AD  - Systems, Synthetic, and Physical Biology PhD Program, Rice University, Houston, 
+      TX, USA.
+FAU - Kille, Bryce
+AU  - Kille B
+AUID- ORCID: 0000-0003-2946-6915
+AD  - Department of Computer Science, Rice University, Houston, TX, USA.
+FAU - Vaughan, Ellen E
+AU  - Vaughan EE
+AUID- ORCID: 0000-0002-3391-7873
+AD  - Department of Molecular Virology and Microbiology, Baylor College of Medicine, 
+      Houston, TX, USA.
+FAU - Clark, Justin R
+AU  - Clark JR
+AUID- ORCID: 0000-0003-1590-6828
+AD  - Department of Molecular Virology and Microbiology, Baylor College of Medicine, 
+      Houston, TX, USA.
+FAU - Maresso, Anthony W
+AU  - Maresso AW
+AUID- ORCID: 0000-0002-4452-3490
+AD  - Department of Molecular Virology and Microbiology, Baylor College of Medicine, 
+      Houston, TX, USA.
+FAU - Nute, Michael G
+AU  - Nute MG
+AUID- ORCID: 0000-0003-4129-6525
+AD  - Department of Bioengineering, Rice University, Houston, TX, USA.
+FAU - Treangen, Todd J
+AU  - Treangen TJ
+AUID- ORCID: 0000-0002-3760-564X
+AD  - Department of Computer Science, Rice University, Houston, TX, USA.
+AD  - Department of Bioengineering, Rice University, Houston, TX, USA.
+AD  - Ken Kennedy Institute, Rice University, Houston, TX, USA.
+LA  - eng
+GR  - P01 AI152999/AI/NIAID NIH HHS/United States
+GR  - U19 AI144297/AI/NIAID NIH HHS/United States
+PT  - Journal Article
+PT  - Preprint
+DEP - 20251101
+PL  - United States
+TA  - bioRxiv
+JT  - bioRxiv : the preprint server for biology
+JID - 101680187
+PMC - PMC12632758
+EDAT- 2025/11/24 18:21
+MHDA- 2025/11/24 18:22
+PMCR- 2025/11/20
+CRDT- 2025/11/24 08:25
+PHST- 2025/11/24 18:21 [pubmed]
+PHST- 2025/11/24 18:22 [medline]
+PHST- 2025/11/24 08:25 [entrez]
+PHST- 2025/11/20 00:00 [pmc-release]
+AID - 2025.10.10.681738 [pii]
+AID - 10.1101/2025.10.10.681738 [doi]
+PST - epublish
+SO  - bioRxiv [Preprint]. 2025 Nov 1:2025.10.10.681738. doi: 10.1101/2025.10.10.681738.
+
+PMID- 34779765
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220404
+LR  - 20240405
+IS  - 2057-5858 (Electronic)
+IS  - 2057-5858 (Linking)
+VI  - 7
+IP  - 11
+DP  - 2021 Nov
+TI  - Bacterial genomic epidemiology with mixed samples.
+LID - 10.1099/mgen.0.000691 [doi]
+LID - 000691
+AB  - Genomic epidemiology is a tool for tracing transmission of pathogens based on 
+      whole-genome sequencing. We introduce the mGEMS pipeline for genomic epidemiology 
+      with plate sweeps representing mixed samples of a target pathogen, opening the 
+      possibility to sequence all colonies on selective plates with a single DNA 
+      extraction and sequencing step. The pipeline includes the novel mGEMS read binner 
+      for probabilistic assignments of sequencing reads, and the scalable pseudoaligner 
+      Themisto. We demonstrate the effectiveness of our approach using closely related 
+      samples in a nosocomial setting, obtaining results that are comparable to those 
+      based on single-colony picks. Our results lend firm support to more widespread 
+      consideration of genomic epidemiology with mixed infection samples.
+FAU - Mäklin, Tommi
+AU  - Mäklin T
+AD  - Helsinki Institute for Information Technology HIIT, Department of Mathematics and 
+      Statistics, University of Helsinki, Helsinki, Finland.
+FAU - Kallonen, Teemu
+AU  - Kallonen T
+AD  - Department of Biostatistics, University of Oslo, Oslo, Norway.
+AD  - Wellcome Sanger Institute, Hinxton, Cambridgeshire, UK.
+FAU - Alanko, Jarno
+AU  - Alanko J
+AD  - Helsinki Institute for Information Technology HIIT, Department of Computer 
+      Science, University of Helsinki, Helsinki, Finland.
+FAU - Samuelsen, Ørjan
+AU  - Samuelsen Ø
+AD  - Norwegian National Advisory Unit on Detection of Antimicrobial Resistance, 
+      Department of Microbiology and Infection Control, University Hospital of North 
+      Norway, Tromsø, Norway.
+AD  - Department of Pharmacy, UT The Arctic University of Norway, Tromsø, Norway.
+FAU - Hegstad, Kristin
+AU  - Hegstad K
+AD  - Norwegian National Advisory Unit on Detection of Antimicrobial Resistance, 
+      Department of Microbiology and Infection Control, University Hospital of North 
+      Norway, Tromsø, Norway.
+AD  - Research group for Host-Microbe Interactions, Department of Medical Biology, 
+      Faculty of Health Sciences, UT The Arctic University of Norway, Tromsø, Norway.
+FAU - Mäkinen, Veli
+AU  - Mäkinen V
+AD  - Helsinki Institute for Information Technology HIIT, Department of Computer 
+      Science, University of Helsinki, Helsinki, Finland.
+FAU - Corander, Jukka
+AU  - Corander J
+AD  - Helsinki Institute for Information Technology HIIT, Department of Mathematics and 
+      Statistics, University of Helsinki, Helsinki, Finland.
+AD  - Department of Biostatistics, University of Oslo, Oslo, Norway.
+AD  - Wellcome Sanger Institute, Hinxton, Cambridgeshire, UK.
+FAU - Heinz, Eva
+AU  - Heinz E
+AD  - Department of Biostatistics, University of Oslo, Oslo, Norway.
+AD  - Liverpool School of Tropical Medicine, Liverpool, UK.
+FAU - Honkela, Antti
+AU  - Honkela A
+AD  - Helsinki Institute for Information Technology HIIT, Department of Computer 
+      Science, University of Helsinki, Helsinki, Finland.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PL  - England
+TA  - Microb Genom
+JT  - Microbial genomics
+JID - 101671820
+SB  - IM
+MH  - *Genome, Bacterial
+MH  - *Genomics
+MH  - Sequence Analysis
+MH  - Whole Genome Sequencing
+PMC - PMC8743562
+OTO - NOTNLM
+OT  - genomic epidemiology
+OT  - pathogen surveillance
+OT  - plate sweeps
+OT  - probabilistic modelling
+OT  - pseudoalignment
+COIS- The authors declare that there are no conflicts of interest.
+EDAT- 2021/11/16 06:00
+MHDA- 2022/04/05 06:00
+PMCR- 2021/11/15
+CRDT- 2021/11/15 12:18
+PHST- 2021/11/16 06:00 [pubmed]
+PHST- 2022/04/05 06:00 [medline]
+PHST- 2021/11/15 12:18 [entrez]
+PHST- 2021/11/15 00:00 [pmc-release]
+AID - 000691 [pii]
+AID - 10.1099/mgen.0.000691 [doi]
+PST - ppublish
+SO  - Microb Genom. 2021 Nov;7(11):000691. doi: 10.1099/mgen.0.000691.
+
+PMID- 27803195
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20180112
+LR  - 20220318
+IS  - 1549-5469 (Electronic)
+IS  - 1088-9051 (Print)
+IS  - 1088-9051 (Linking)
+VI  - 26
+IP  - 11
+DP  - 2016 Nov
+TI  - An integrated metagenomics pipeline for strain profiling reveals novel patterns 
+      of bacterial transmission and biogeography.
+PG  - 1612-1625
+AB  - We present the Metagenomic Intra-species Diversity Analysis System (MIDAS), which 
+      is an integrated computational pipeline for quantifying bacterial species 
+      abundance and strain-level genomic variation, including gene content and 
+      single-nucleotide polymorphisms (SNPs), from shotgun metagenomes. Our method 
+      leverages a database of more than 30,000 bacterial reference genomes that we 
+      clustered into species groups. These cover the majority of abundant species in 
+      the human microbiome but only a small proportion of microbes in other 
+      environments, including soil and seawater. We applied MIDAS to stool metagenomes 
+      from 98 Swedish mothers and their infants over one year and used rare SNPs to 
+      track strains between hosts. Using this approach, we found that although species 
+      compositions of mothers and infants converged over time, strain-level similarity 
+      diverged. Specifically, early colonizing bacteria were often transmitted from an 
+      infant's mother, while late colonizing bacteria were often transmitted from other 
+      sources in the environment and were enriched for spore-formation genes. We also 
+      applied MIDAS to 198 globally distributed marine metagenomes and used gene 
+      content to show that many prevalent bacterial species have population structure 
+      that correlates with geographic location. Strain-level genetic variants present 
+      in metagenomes clearly reveal extensive structure and dynamics that are obscured 
+      when data are analyzed at a coarser taxonomic resolution.
+CI  - © 2016 Nayfach et al.; Published by Cold Spring Harbor Laboratory Press.
+FAU - Nayfach, Stephen
+AU  - Nayfach S
+AD  - Integrative Program in Quantitative Biology, University of California, San 
+      Francisco, San Francisco, California 94158, USA.
+AD  - Gladstone Institutes, San Francisco, California 94158, USA.
+FAU - Rodriguez-Mueller, Beltran
+AU  - Rodriguez-Mueller B
+AD  - Gladstone Institutes, San Francisco, California 94158, USA.
+FAU - Garud, Nandita
+AU  - Garud N
+AD  - Gladstone Institutes, San Francisco, California 94158, USA.
+FAU - Pollard, Katherine S
+AU  - Pollard KS
+AUID- ORCID: 0000-0002-9870-6196
+AD  - Integrative Program in Quantitative Biology, University of California, San 
+      Francisco, San Francisco, California 94158, USA.
+AD  - Gladstone Institutes, San Francisco, California 94158, USA.
+AD  - Institute for Human Genetics, Institute for Computational Health Sciences, and 
+      Department of Epidemiology and Biostatistics, University of California, San 
+      Francisco, San Francisco, California 94158, USA.
+LA  - eng
+GR  - T32 GM067547/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20161018
+PL  - United States
+TA  - Genome Res
+JT  - Genome research
+JID - 9518021
+SB  - IM
+MH  - Adult
+MH  - Bacteria/classification/genetics
+MH  - Bacterial Infections/transmission
+MH  - DNA Fingerprinting/*methods/standards
+MH  - Feces/microbiology
+MH  - Female
+MH  - *Genome, Bacterial
+MH  - Humans
+MH  - Infant
+MH  - *Infectious Disease Transmission, Vertical
+MH  - *Metagenome
+MH  - Metagenomics/*methods/standards
+MH  - Phylogeny
+MH  - Phylogeography
+MH  - Polymorphism, Single Nucleotide
+MH  - Reference Standards
+MH  - Sequence Analysis, DNA/methods/standards
+MH  - Soil Microbiology
+MH  - Water Microbiology
+PMC - PMC5088602
+EDAT- 2016/11/03 06:00
+MHDA- 2018/01/13 06:00
+PMCR- 2016/11/01
+CRDT- 2016/11/03 06:00
+PHST- 2015/11/12 00:00 [received]
+PHST- 2016/09/08 00:00 [accepted]
+PHST- 2016/11/03 06:00 [pubmed]
+PHST- 2018/01/13 06:00 [medline]
+PHST- 2016/11/03 06:00 [entrez]
+PHST- 2016/11/01 00:00 [pmc-release]
+AID - gr.201863.115 [pii]
+AID - 10.1101/gr.201863.115 [doi]
+PST - ppublish
+SO  - Genome Res. 2016 Nov;26(11):1612-1625. doi: 10.1101/gr.201863.115. Epub 2016 Oct 
+      18.
+
+PMID- 33462508
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210827
+LR  - 20230128
+IS  - 1546-1696 (Electronic)
+IS  - 1087-0156 (Print)
+IS  - 1087-0156 (Linking)
+VI  - 39
+IP  - 6
+DP  - 2021 Jun
+TI  - inStrain profiles population microdiversity from metagenomic data and sensitively 
+      detects shared microbial strains.
+PG  - 727-736
+LID - 10.1038/s41587-020-00797-0 [doi]
+AB  - Coexisting microbial cells of the same species often exhibit genetic variation 
+      that can affect phenotypes ranging from nutrient preference to pathogenicity. 
+      Here we present inStrain, a program that uses metagenomic paired reads to profile 
+      intra-population genetic diversity (microdiversity) across whole genomes and 
+      compares microbial populations in a microdiversity-aware manner, greatly 
+      increasing the accuracy of genomic comparisons when benchmarked against existing 
+      methods. We use inStrain to profile >1,000 fecal metagenomes from newborn 
+      premature infants and find that siblings share significantly more strains than 
+      unrelated infants, although identical twins share no more strains than fraternal 
+      siblings. Infants born by cesarean section harbor Klebsiella with significantly 
+      higher nucleotide diversity than infants delivered vaginally, potentially 
+      reflecting acquisition from hospital rather than maternal microbiomes. Genomic 
+      loci that show diversity in individual infants include variants found between 
+      other infants, possibly reflecting inoculation from diverse hospital-associated 
+      sources. inStrain can be applied to any metagenomic dataset for microdiversity 
+      analysis and rigorous strain comparison.
+FAU - Olm, Matthew R
+AU  - Olm MR
+AD  - Department of Earth and Planetary Science, University of California, Berkeley, 
+      CA, USA.
+AD  - Department of Plant and Microbial Biology, University of California, Berkeley, 
+      CA, USA.
+AD  - Department of Microbiology and Immunology, Stanford University School of 
+      Medicine, Stanford, CA, USA.
+FAU - Crits-Christoph, Alexander
+AU  - Crits-Christoph A
+AD  - Department of Plant and Microbial Biology, University of California, Berkeley, 
+      CA, USA.
+FAU - Bouma-Gregson, Keith
+AU  - Bouma-Gregson K
+AUID- ORCID: 0000-0002-0304-6034
+AD  - Office of Information Management and Analysis, California State Water Resources 
+      Control Board, Sacramento, CA, USA.
+FAU - Firek, Brian A
+AU  - Firek BA
+AD  - Department of Surgery, University of Pittsburgh School of Medicine, Pittsburgh, 
+      PA, USA.
+FAU - Morowitz, Michael J
+AU  - Morowitz MJ
+AD  - Department of Surgery, University of Pittsburgh School of Medicine, Pittsburgh, 
+      PA, USA.
+FAU - Banfield, Jillian F
+AU  - Banfield JF
+AUID- ORCID: 0000-0001-8203-8771
+AD  - Department of Earth and Planetary Science, University of California, Berkeley, 
+      CA, USA. jbanfield@berkeley.edu.
+AD  - Department of Environmental Science, Policy, and Management, University of 
+      California, Berkeley, CA, USA. jbanfield@berkeley.edu.
+AD  - Earth Sciences Division, Lawrence Berkeley National Laboratory, Berkeley, CA, 
+      USA. jbanfield@berkeley.edu.
+AD  - Chan Zuckerberg Biohub, San Francisco, CA, USA. jbanfield@berkeley.edu.
+LA  - eng
+SI  - figshare/10.6084/m9.figshare.c.4740080.v1
+GR  - R01 AI092531/AI/NIAID NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20210118
+PL  - United States
+TA  - Nat Biotechnol
+JT  - Nature biotechnology
+JID - 9604648
+SB  - IM
+MH  - *Biodiversity
+MH  - Humans
+MH  - Infant, Newborn
+MH  - *Metagenomics
+MH  - *Microbiota
+MH  - Polymorphism, Single Nucleotide
+PMC - PMC9223867
+MID - NIHMS1814140
+COIS- Conflict of Interest The authors declare no conflict of interest.
+EDAT- 2021/01/20 06:00
+MHDA- 2021/08/28 06:00
+PMCR- 2022/06/23
+CRDT- 2021/01/19 05:58
+PHST- 2020/01/31 00:00 [received]
+PHST- 2020/12/11 00:00 [accepted]
+PHST- 2021/01/20 06:00 [pubmed]
+PHST- 2021/08/28 06:00 [medline]
+PHST- 2021/01/19 05:58 [entrez]
+PHST- 2022/06/23 00:00 [pmc-release]
+AID - 10.1038/s41587-020-00797-0 [pii]
+AID - 10.1038/s41587-020-00797-0 [doi]
+PST - ppublish
+SO  - Nat Biotechnol. 2021 Jun;39(6):727-736. doi: 10.1038/s41587-020-00797-0. Epub 
+      2021 Jan 18.
+
+PMID- 37628698
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20230828
+LR  - 20240923
+IS  - 2073-4425 (Electronic)
+IS  - 2073-4425 (Linking)
+VI  - 14
+IP  - 8
+DP  - 2023 Aug 18
+TI  - StrainIQ: A Novel n-Gram-Based Method for Taxonomic Profiling of Human Microbiota 
+      at the Strain Level.
+LID - 10.3390/genes14081647 [doi]
+LID - 1647
+AB  - The emergence of next-generation sequencing (NGS) technology has greatly 
+      influenced microbiome research and led to the development of novel bioinformatics 
+      tools to deeply analyze metagenomics datasets. Identifying strain-level 
+      variations in microbial communities is important to understanding the onset and 
+      progression of diseases, host-pathogen interrelationships, and drug resistance, 
+      in addition to designing new therapeutic regimens. In this study, we developed a 
+      novel tool called StrainIQ (strain identification and quantification) based on a 
+      new n-gram-based (series of n number of adjacent nucleotides in the DNA sequence) 
+      algorithm for predicting and quantifying strain-level taxa from whole-genome 
+      metagenomic sequencing data. We thoroughly evaluated our method using simulated 
+      and mock metagenomic datasets and compared its performance with existing methods. 
+      On average, it showed 85.8% sensitivity and 78.2% specificity on simulated 
+      datasets. It also showed higher specificity and sensitivity using n-gram models 
+      built from reduced reference genomes and on models with lower coverage sequencing 
+      data. It outperforms alternative approaches in genus- and strain-level prediction 
+      and strain abundance estimation. Overall, the results show that StrainIQ achieves 
+      high accuracy by implementing customized model-building and is an efficient tool 
+      for site-specific microbial community profiling.
+FAU - Pandey, Sanjit
+AU  - Pandey S
+AD  - Department of Genetics, Cell Biology and Anatomy, University of Nebraska Medical 
+      Center, Omaha, NE 68198, USA.
+FAU - Avuthu, Nagavardhini
+AU  - Avuthu N
+AUID- ORCID: 0009-0005-3942-4075
+AD  - Department of Genetics, Cell Biology and Anatomy, University of Nebraska Medical 
+      Center, Omaha, NE 68198, USA.
+FAU - Guda, Chittibabu
+AU  - Guda C
+AUID- ORCID: 0000-0002-5393-9316
+AD  - Department of Genetics, Cell Biology and Anatomy, University of Nebraska Medical 
+      Center, Omaha, NE 68198, USA.
+AD  - Center for Biomedical Informatics Research and Innovation, University of Nebraska 
+      Medical Center, Omaha, NE 68198, USA.
+LA  - eng
+GR  - P20 GM103427/GM/NIGMS NIH HHS/United States
+GR  - P30 CA036727/CA/NCI NIH HHS/United States
+GR  - U54 GM115458/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+DEP - 20230818
+PL  - Switzerland
+TA  - Genes (Basel)
+JT  - Genes
+JID - 101551097
+SB  - IM
+MH  - Humans
+MH  - *Microbiota/genetics
+MH  - Metagenome/genetics
+MH  - Algorithms
+MH  - Computational Biology
+MH  - High-Throughput Nucleotide Sequencing
+PMC - PMC10454763
+OTO - NOTNLM
+OT  - DSEM
+OT  - StrainIQ
+OT  - metagenomics
+OT  - microbiota
+OT  - n-grams
+OT  - site-specific
+OT  - strain-level
+COIS- The authors declare no conflict of interest.
+EDAT- 2023/08/26 10:42
+MHDA- 2023/08/28 07:16
+PMCR- 2023/08/18
+CRDT- 2023/08/26 01:13
+PHST- 2023/07/19 00:00 [received]
+PHST- 2023/08/13 00:00 [revised]
+PHST- 2023/08/15 00:00 [accepted]
+PHST- 2023/08/28 07:16 [medline]
+PHST- 2023/08/26 10:42 [pubmed]
+PHST- 2023/08/26 01:13 [entrez]
+PHST- 2023/08/18 00:00 [pmc-release]
+AID - genes14081647 [pii]
+AID - genes-14-01647 [pii]
+AID - 10.3390/genes14081647 [doi]
+PST - epublish
+SO  - Genes (Basel). 2023 Aug 18;14(8):1647. doi: 10.3390/genes14081647.
+
+PMID- 35337386
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220429
+LR  - 20240825
+IS  - 2049-2618 (Electronic)
+IS  - 2049-2618 (Linking)
+VI  - 10
+IP  - 1
+DP  - 2022 Mar 25
+TI  - Metagenomic strain detection with SameStr: identification of a persisting core 
+      gut microbiota transferable by fecal transplantation.
+PG  - 53
+LID - 10.1186/s40168-022-01251-w [doi]
+LID - 53
+AB  - BACKGROUND: The understanding of how microbiomes assemble, function, and evolve 
+      requires metagenomic tools that can resolve microbiota compositions at the strain 
+      level. However, the identification and tracking of microbial strains in fecal 
+      metagenomes is challenging and available tools variably classify subspecies 
+      lineages, which affects their applicability to infer microbial persistence and 
+      transfer. RESULTS: We introduce SameStr, a bioinformatic tool that identifies 
+      shared strains in metagenomes by determining single-nucleotide variants (SNV) in 
+      species-specific marker genes, which are compared based on a maximum variant 
+      profile similarity. We validated SameStr on mock strain populations, available 
+      human fecal metagenomes from healthy individuals and newly generated data from 
+      recurrent Clostridioides difficile infection (rCDI) patients treated with fecal 
+      microbiota transplantation (FMT). SameStr demonstrated enhanced sensitivity to 
+      detect shared dominant and subdominant strains in related samples (where strain 
+      persistence or transfer would be expected) when compared to other tools, while 
+      being robust against false-positive shared strain calls between unrelated samples 
+      (where neither strain persistence nor transfer would be expected). We applied 
+      SameStr to identify strains that are stably maintained in fecal microbiomes of 
+      healthy adults over time (strain persistence) and that successfully engraft in 
+      rCDI patients after FMT (strain engraftment). Taxonomy-dependent strain 
+      persistence and engraftment frequencies were positively correlated, indicating 
+      that a specific core microbiota of intestinal species is adapted to be 
+      competitive both in healthy microbiomes and during post-FMT microbiome assembly. 
+      We explored other use cases for strain-level microbiota profiling, as a 
+      metagenomics quality control measure and to identify individuals based on the 
+      persisting core gut microbiota. CONCLUSION: SameStr provides for a robust 
+      identification of shared strains in metagenomic sequence data with sufficient 
+      specificity and sensitivity to examine strain persistence, transfer, and 
+      engraftment in human fecal microbiomes. Our findings identify a persisting 
+      healthy adult core gut microbiota, which should be further studied to shed light 
+      on microbiota contributions to chronic diseases. Video abstract.
+CI  - © 2022. The Author(s).
+FAU - Podlesny, Daniel
+AU  - Podlesny D
+AD  - Department of Microbiome Research and Applied Bioinformatics, University of 
+      Hohenheim, Stuttgart, Germany. daniel.podlesny@uni-hohenheim.de.
+FAU - Arze, Cesar
+AU  - Arze C
+AD  - Department of Microbiome Research and Applied Bioinformatics, University of 
+      Hohenheim, Stuttgart, Germany.
+AD  - Current address: Ring Therapeutics, Cambridge, MA, USA.
+FAU - Dörner, Elisabeth
+AU  - Dörner E
+AD  - Department of Microbiome Research and Applied Bioinformatics, University of 
+      Hohenheim, Stuttgart, Germany.
+FAU - Verma, Sandeep
+AU  - Verma S
+AD  - Division of Gastroenterology, Sinai Hospital of Baltimore, Baltimore, MD, USA.
+FAU - Dutta, Sudhir
+AU  - Dutta S
+AD  - Division of Gastroenterology, Sinai Hospital of Baltimore, Baltimore, MD, USA.
+FAU - Walter, Jens
+AU  - Walter J
+AD  - APC Microbiome Ireland, School of Microbiology, and Department of Medicine, 
+      University College Cork, Cork, Ireland.
+FAU - Fricke, W Florian
+AU  - Fricke WF
+AUID- ORCID: 0000-0003-1586-0962
+AD  - Department of Microbiome Research and Applied Bioinformatics, University of 
+      Hohenheim, Stuttgart, Germany. w.florian.fricke@uni-hohenheim.de.
+AD  - Institute for Genome Sciences, University of Maryland School of Medicine, 
+      Baltimore, MD, USA. w.florian.fricke@uni-hohenheim.de.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Video-Audio Media
+DEP - 20220325
+PL  - England
+TA  - Microbiome
+JT  - Microbiome
+JID - 101615147
+SB  - IM
+MH  - Adult
+MH  - *Clostridium Infections/therapy
+MH  - Fecal Microbiota Transplantation
+MH  - Feces
+MH  - *Gastrointestinal Microbiome/genetics
+MH  - Humans
+MH  - Metagenome
+MH  - Metagenomics
+MH  - Treatment Outcome
+PMC - PMC8951724
+COIS- The authors declare that they have no competing interests.
+EDAT- 2022/03/27 06:00
+MHDA- 2022/04/30 06:00
+PMCR- 2022/03/25
+CRDT- 2022/03/26 05:25
+PHST- 2021/10/27 00:00 [received]
+PHST- 2022/02/24 00:00 [accepted]
+PHST- 2022/03/26 05:25 [entrez]
+PHST- 2022/03/27 06:00 [pubmed]
+PHST- 2022/04/30 06:00 [medline]
+PHST- 2022/03/25 00:00 [pmc-release]
+AID - 10.1186/s40168-022-01251-w [pii]
+AID - 1251 [pii]
+AID - 10.1186/s40168-022-01251-w [doi]
+PST - epublish
+SO  - Microbiome. 2022 Mar 25;10(1):53. doi: 10.1186/s40168-022-01251-w.
+
+PMID- 37745000
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20230926
+IS  - 2635-0041 (Electronic)
+IS  - 2635-0041 (Linking)
+VI  - 3
+IP  - 1
+DP  - 2023
+TI  - mStrain: strain-level identification of Yersinia pestis using metagenomic data.
+PG  - vbad115
+LID - 10.1093/bioadv/vbad115 [doi]
+LID - vbad115
+AB  - MOTIVATION: High-resolution target pathogen detection using metagenomic 
+      sequencing data represents a major challenge due to the low concentration of 
+      target pathogens in samples. We introduced mStrain, a novel Yesinia pestis 
+      strain/lineage-level identification tool that utilizes metagenomic data. mStrain 
+      successfully identified Y. pestis at the strain/lineage level by extracting 
+      sufficient information regarding single-nucleotide polymorphisms (SNPs), which 
+      can therefore be an effective tool for identification and source tracking of Y. 
+      pestis based on metagenomic data during a plague outbreak. DEFINITION:  . 
+      STRAIN-LEVEL IDENTIFICATION: Assigning the reads in the metagenomic sequencing 
+      data to an exactly known or most closely representative Y. pestis strain. 
+      LINEAGE-LEVEL IDENTIFICATION: Assigning the reads in the metagenomic sequencing 
+      data to a specific lineage on the phylogenetic tree. CANOSNPS: The unique and 
+      typical SNPs present in all representative strains. ANCESTOR/DERIVED STATE: An 
+      SNP is defined as the ancestor state when consistent with the allele of Yersinia 
+      pseudotuberculosis strain IP32953; otherwise, the SNP is defined as the derived 
+      state. AVAILABILITY AND IMPLEMENTATION: The code for running mStrain, the test 
+      dataset, and instructions for running the code can be found at the following 
+      GitHub repository: https://github.com/xwqian1123/mStrain.
+CI  - © The Author(s) 2023. Published by Oxford University Press.
+FAU - Qian, Xiuwei
+AU  - Qian X
+AUID- ORCID: 0000-0002-8219-1992
+AD  - School of Basic Medical Sciences, Anhui Medical University, Hefei 230032, China.
+AD  - State Key Laboratory of Pathogen and Biosecurity, Beijing Institute of 
+      Microbiology and Epidemiology, Beijing 100071, China.
+FAU - Wu, Yarong
+AU  - Wu Y
+AD  - State Key Laboratory of Pathogen and Biosecurity, Beijing Institute of 
+      Microbiology and Epidemiology, Beijing 100071, China.
+FAU - Zuo, Xiujuan
+AU  - Zuo X
+AD  - School of Basic Medical Sciences, Anhui Medical University, Hefei 230032, China.
+AD  - State Key Laboratory of Pathogen and Biosecurity, Beijing Institute of 
+      Microbiology and Epidemiology, Beijing 100071, China.
+FAU - Peng, Xin
+AU  - Peng X
+AD  - State Key Laboratory of Pathogen and Biosecurity, Beijing Institute of 
+      Microbiology and Epidemiology, Beijing 100071, China.
+FAU - Guo, Yan
+AU  - Guo Y
+AD  - State Key Laboratory of Pathogen and Biosecurity, Beijing Institute of 
+      Microbiology and Epidemiology, Beijing 100071, China.
+FAU - Yang, Ruifu
+AU  - Yang R
+AD  - State Key Laboratory of Pathogen and Biosecurity, Beijing Institute of 
+      Microbiology and Epidemiology, Beijing 100071, China.
+FAU - Zhang, Xianglilan
+AU  - Zhang X
+AUID- ORCID: 0000-0002-4946-4880
+AD  - School of Basic Medical Sciences, Anhui Medical University, Hefei 230032, China.
+AD  - State Key Laboratory of Pathogen and Biosecurity, Beijing Institute of 
+      Microbiology and Epidemiology, Beijing 100071, China.
+FAU - Cui, Yujun
+AU  - Cui Y
+AUID- ORCID: 0000-0001-7236-2412
+AD  - School of Basic Medical Sciences, Anhui Medical University, Hefei 230032, China.
+AD  - State Key Laboratory of Pathogen and Biosecurity, Beijing Institute of 
+      Microbiology and Epidemiology, Beijing 100071, China.
+LA  - eng
+PT  - Journal Article
+DEP - 20230915
+PL  - England
+TA  - Bioinform Adv
+JT  - Bioinformatics advances
+JID - 9918282081306676
+PMC - PMC10516513
+COIS- None declared.
+EDAT- 2023/09/25 06:42
+MHDA- 2023/09/25 06:43
+PMCR- 2023/09/15
+CRDT- 2023/09/25 04:52
+PHST- 2023/03/22 00:00 [received]
+PHST- 2023/08/08 00:00 [revised]
+PHST- 2023/09/07 00:00 [accepted]
+PHST- 2023/09/25 06:43 [medline]
+PHST- 2023/09/25 06:42 [pubmed]
+PHST- 2023/09/25 04:52 [entrez]
+PHST- 2023/09/15 00:00 [pmc-release]
+AID - vbad115 [pii]
+AID - 10.1093/bioadv/vbad115 [doi]
+PST - epublish
+SO  - Bioinform Adv. 2023 Sep 15;3(1):vbad115. doi: 10.1093/bioadv/vbad115. eCollection 
+      2023.
+
+PMID- 40811063
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250829
+LR  - 20250924
+IS  - 2211-1247 (Electronic)
+VI  - 44
+IP  - 8
+DP  - 2025 Aug 26
+TI  - Intraspecies associations from strain-rich metagenome samples.
+PG  - 116134
+LID - S2211-1247(25)00905-2 [pii]
+LID - 10.1016/j.celrep.2025.116134 [doi]
+AB  - Genetically distinct strains of a species can vary widely in phenotype, reducing 
+      the utility of species-resolved microbiome measurements for detecting 
+      associations with health or disease. While metagenomics theoretically provides 
+      information on all strains in a sample, current strain-resolved analysis methods 
+      face a tradeoff: de novo genotyping approaches can detect novel strains but 
+      struggle when applied to strain-rich or low-coverage samples, while reference 
+      database methods work robustly across sample types but are insensitive to novel 
+      diversity. We present PHLAME, a method that bridges this divide by combining the 
+      advantages of reference database approaches with novelty awareness. PHLAME 
+      explicitly defines clades at multiple phylogenetic levels and introduces a 
+      probabilistic, mutation-based framework to quantify novelty from the nearest 
+      reference. By applying PHLAME to publicly available human skin and vaginal 
+      metagenomes, we find clade associations with coexisting species, geography, and 
+      host age. The ability to characterize intraspecies associations and dynamics in 
+      previously inaccessible environments will enable strain-level insights from 
+      accumulating metagenomic data.
+CI  - Copyright © 2025 The Author(s). Published by Elsevier Inc. All rights reserved.
+FAU - Qu, Evan B
+AU  - Qu EB
+AD  - Institute for Medical Engineering and Sciences, Massachusetts Institute of 
+      Technology, Cambridge, MA 02139, USA; Department of Civil and Environmental 
+      Engineering, Massachusetts Institute of Technology, Cambridge, MA 02139, USA.
+FAU - Baker, Jacob S
+AU  - Baker JS
+AD  - Institute for Medical Engineering and Sciences, Massachusetts Institute of 
+      Technology, Cambridge, MA 02139, USA; Department of Civil and Environmental 
+      Engineering, Massachusetts Institute of Technology, Cambridge, MA 02139, USA.
+FAU - Markey, Laura
+AU  - Markey L
+AD  - Institute for Medical Engineering and Sciences, Massachusetts Institute of 
+      Technology, Cambridge, MA 02139, USA; Department of Civil and Environmental 
+      Engineering, Massachusetts Institute of Technology, Cambridge, MA 02139, USA.
+FAU - Khadka, Veda
+AU  - Khadka V
+AD  - Institute for Medical Engineering and Sciences, Massachusetts Institute of 
+      Technology, Cambridge, MA 02139, USA; Department of Civil and Environmental 
+      Engineering, Massachusetts Institute of Technology, Cambridge, MA 02139, USA.
+FAU - Mancuso, Chris
+AU  - Mancuso C
+AD  - Institute for Medical Engineering and Sciences, Massachusetts Institute of 
+      Technology, Cambridge, MA 02139, USA; Department of Civil and Environmental 
+      Engineering, Massachusetts Institute of Technology, Cambridge, MA 02139, USA.
+FAU - Tripp, A Delphine
+AU  - Tripp AD
+AD  - Institute for Medical Engineering and Sciences, Massachusetts Institute of 
+      Technology, Cambridge, MA 02139, USA; Department of Civil and Environmental 
+      Engineering, Massachusetts Institute of Technology, Cambridge, MA 02139, USA; 
+      Department of Systems Biology, Harvard University, Cambridge, MA 02138, USA.
+FAU - Lieberman, Tami D
+AU  - Lieberman TD
+AD  - Institute for Medical Engineering and Sciences, Massachusetts Institute of 
+      Technology, Cambridge, MA 02139, USA; Department of Civil and Environmental 
+      Engineering, Massachusetts Institute of Technology, Cambridge, MA 02139, USA; 
+      Broad Institute of MIT and Harvard, Cambridge, MA 02139, USA; Ragon Institute of 
+      MGH, MIT, and Harvard, Cambridge, MA 02139, USA. Electronic address: 
+      tami@mit.edu.
+LA  - eng
+GR  - DP2 GM140922/GM/NIGMS NIH HHS/United States
+GR  - R35 GM156282/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+DEP - 20250812
+PL  - United States
+TA  - Cell Rep
+JT  - Cell reports
+JID - 101573691
+SB  - IM
+UOF - bioRxiv. 2025 Feb 08:2025.02.07.636498. doi: 10.1101/2025.02.07.636498. PMID: 
+      39974997
+MH  - Humans
+MH  - *Metagenome/genetics
+MH  - Phylogeny
+MH  - *Microbiota/genetics
+MH  - Female
+MH  - *Metagenomics/methods
+MH  - Vagina/microbiology
+MH  - Skin/microbiology
+PMC - PMC12452263
+MID - NIHMS2107287
+OTO - NOTNLM
+OT  - CP: Microbiology
+OT  - metagenomics
+OT  - skin microbiome
+OT  - strain
+OT  - vaginal microbiome
+COIS- Declaration of interests The authors declare no competing interests.
+EDAT- 2025/08/14 22:50
+MHDA- 2025/08/31 20:07
+PMCR- 2025/09/22
+CRDT- 2025/08/14 12:36
+PHST- 2025/01/21 00:00 [received]
+PHST- 2025/06/09 00:00 [revised]
+PHST- 2025/07/18 00:00 [accepted]
+PHST- 2025/08/31 20:07 [medline]
+PHST- 2025/08/14 22:50 [pubmed]
+PHST- 2025/08/14 12:36 [entrez]
+PHST- 2025/09/22 00:00 [pmc-release]
+AID - S2211-1247(25)00905-2 [pii]
+AID - 10.1016/j.celrep.2025.116134 [doi]
+PST - ppublish
+SO  - Cell Rep. 2025 Aug 26;44(8):116134. doi: 10.1016/j.celrep.2025.116134. Epub 2025 
+      Aug 12.
+
+PMID- 34311761
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220121
+LR  - 20250530
+IS  - 1474-760X (Electronic)
+IS  - 1474-7596 (Print)
+IS  - 1474-7596 (Linking)
+VI  - 22
+IP  - 1
+DP  - 2021 Jul 26
+TI  - STRONG: metagenomics strain resolution on assembly graphs.
+PG  - 214
+LID - 10.1186/s13059-021-02419-7 [doi]
+LID - 214
+AB  - We introduce STrain Resolution ON assembly Graphs (STRONG), which identifies 
+      strains de novo, from multiple metagenome samples. STRONG performs coassembly, 
+      and binning into metagenome assembled genomes (MAGs), and stores the coassembly 
+      graph prior to variant simplification. This enables the subgraphs and their 
+      unitig per-sample coverages, for individual single-copy core genes (SCGs) in each 
+      MAG, to be extracted. A Bayesian algorithm, BayesPaths, determines the number of 
+      strains present, their haplotypes or sequences on the SCGs, and abundances. 
+      STRONG is validated using synthetic communities and for a real anaerobic digestor 
+      time series generates haplotypes that match those observed from long Nanopore 
+      reads.
+CI  - © 2021. The Author(s).
+FAU - Quince, Christopher
+AU  - Quince C
+AUID- ORCID: 0000-0003-1884-8440
+AD  - Organisms and Ecosystems, Earlham Institute, Norwich, NR4 7UZ, UK. 
+      christopher.quince@earlham.ac.uk.
+AD  - Gut Microbes and Health, Quadram Institute, Norwich, NR4 7UQ, UK. 
+      christopher.quince@earlham.ac.uk.
+AD  - Warwick Medical School, University of Warwick, Coventry, CV4 7AL, UK. 
+      christopher.quince@earlham.ac.uk.
+FAU - Nurk, Sergey
+AU  - Nurk S
+AD  - Genome Informatics Section, Computational and Statistical Genomics Branch, 
+      National Human Genome Research Institute, National Institutes of Health, 
+      Bethesda, 20892, MD, USA. sergey.nurk@nih.gov.
+FAU - Raguideau, Sebastien
+AU  - Raguideau S
+AD  - Organisms and Ecosystems, Earlham Institute, Norwich, NR4 7UZ, UK.
+AD  - Warwick Medical School, University of Warwick, Coventry, CV4 7AL, UK.
+FAU - James, Robert
+AU  - James R
+AD  - Gut Microbes and Health, Quadram Institute, Norwich, NR4 7UQ, UK.
+FAU - Soyer, Orkun S
+AU  - Soyer OS
+AD  - School of Life Sciences, University of Warwick, Coventry, CV4 7AL, UK.
+FAU - Summers, J Kimberly
+AU  - Summers JK
+AD  - Warwick Medical School, University of Warwick, Coventry, CV4 7AL, UK.
+FAU - Limasset, Antoine
+AU  - Limasset A
+AD  - Univ. Lille, CNRS, Inria, UMR 9189 - CRIStAL, Lille, France.
+FAU - Eren, A Murat
+AU  - Eren AM
+AD  - Department of Medicine, University of Chicago, Chicago, Illinois, USA.
+AD  - Josephine Bay Paul Center, Marine Biological Laboratory, Woods Hole, 
+      Massachusetts, USA.
+FAU - Chikhi, Rayan
+AU  - Chikhi R
+AD  - Department of Computational Biology, Institut Pasteur, C3BI USR 3756 IP CNRS, 
+      Paris, France.
+FAU - Darling, Aaron E
+AU  - Darling AE
+AD  - The iThree institute, University of Technology Sydney, 15 Broadway, Ultimo, 2007, 
+      NSW, Australia.
+LA  - eng
+GR  - BBS/E/T/000PR9817/BB_/Biotechnology and Biological Sciences Research 
+      Council/United Kingdom
+GR  - MR/M50161X/1/MRC_/Medical Research Council/United Kingdom
+GR  - BB/N023285/1/BB_/Biotechnology and Biological Sciences Research Council/United 
+      Kingdom
+GR  - BB/L502029/1/BB_/Biotechnology and Biological Sciences Research Council/United 
+      Kingdom
+GR  - BB/K003240/2/BB_/Biotechnology and Biological Sciences Research Council/United 
+      Kingdom
+GR  - MR/L015080/1/MRC_/Medical Research Council/United Kingdom
+GR  - MR/S037195/1/MRC_/Medical Research Council/United Kingdom
+GR  - BB/R015171/1/BB_/Biotechnology and Biological Sciences Research Council/United 
+      Kingdom
+PT  - Journal Article
+PT  - Research Support, N.I.H., Intramural
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20210726
+PL  - England
+TA  - Genome Biol
+JT  - Genome biology
+JID - 100960660
+SB  - IM
+MH  - *Algorithms
+MH  - Bayes Theorem
+MH  - Contig Mapping
+MH  - *Genome, Bacterial
+MH  - Haplotypes
+MH  - *Metagenome
+MH  - Metagenomics/methods
+MH  - Microbial Consortia/*genetics
+MH  - Sequence Analysis, DNA
+MH  - *Software
+PMC - PMC8311964
+OTO - NOTNLM
+OT  - Assembly graph
+OT  - Bayesian
+OT  - Metagenome
+OT  - Microbial community
+OT  - Microbiome
+OT  - Strains
+COIS- Aaron Darling is a cofounder of Longas Technologies Pty Ltd, a company that is 
+      developing synthetic long read sequencing technologies.
+EDAT- 2021/07/28 06:00
+MHDA- 2022/01/22 06:00
+PMCR- 2021/07/26
+CRDT- 2021/07/27 05:44
+PHST- 2020/08/22 00:00 [received]
+PHST- 2021/06/29 00:00 [accepted]
+PHST- 2021/07/27 05:44 [entrez]
+PHST- 2021/07/28 06:00 [pubmed]
+PHST- 2022/01/22 06:00 [medline]
+PHST- 2021/07/26 00:00 [pmc-release]
+AID - 10.1186/s13059-021-02419-7 [pii]
+AID - 2419 [pii]
+AID - 10.1186/s13059-021-02419-7 [doi]
+PST - epublish
+SO  - Genome Biol. 2021 Jul 26;22(1):214. doi: 10.1186/s13059-021-02419-7.
+
+PMID- 39781512
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250109
+LR  - 20250414
+IS  - 2631-9268 (Electronic)
+IS  - 2631-9268 (Linking)
+VI  - 7
+IP  - 1
+DP  - 2025 Mar
+TI  - stana: an R package for metagenotyping analysis and interactive application based 
+      on clinical data.
+PG  - lqae191
+LID - 10.1093/nargab/lqae191 [doi]
+LID - lqae191
+AB  - Metagenotyping of metagenomic data has recently attracted increasing attention as 
+      it resolves intraspecies diversity by identifying single nucleotide variants. 
+      Furthermore, gene copy number analysis within species provides a deeper 
+      understanding of metabolic functions in microbial communities. However, a 
+      platform for examining metagenotyping results based on relevant grouping data is 
+      lacking. Here, we have developed the R package, stana, for the processing and 
+      analysis of metagenotyping results. The package consists of modules for 
+      preprocessing, statistical analysis, functional analysis and visualization. An 
+      interactive analysis environment for exploring the metagenotyping results was 
+      also developed and publicly released with over 1000 publicly available metagenome 
+      samples related to human diseases. Three examples exploring the relationship 
+      between the metagenotypes of the gut microbiome and human diseases are 
+      presented-end-stage renal disease, Crohn's disease and Parkinson's disease. The 
+      results suggest that stana facilitated the confirmation of the original study's 
+      findings and the generation of a new hypothesis. The GitHub repository for the 
+      package is available at https://github.com/noriakis/stana.
+CI  - © The Author(s) 2025. Published by Oxford University Press on behalf of NAR 
+      Genomics and Bioinformatics.
+FAU - Sato, Noriaki
+AU  - Sato N
+AUID- ORCID: 0000-0001-7721-9359
+AD  - Division of Health Medical Intelligence, Human Genome Center, The Institute of 
+      Medical Science, The University of Tokyo, 4-6-1 Shirokanedai, 
+      Minato-ku, Tokyo 108-8639, Japan.
+FAU - Katayama, Kotoe
+AU  - Katayama K
+AD  - Laboratory of Sequence Analysis, Human Genome Center, The Institute of Medical 
+      Science, The University of Tokyo, 4-6-1 Shirokanedai, Minato-ku, Tokyo 108-8639, 
+      Japan.
+FAU - Miyaoka, Daichi
+AU  - Miyaoka D
+AD  - Department of Immunology and Genomics, Graduate School of Medicine, Osaka 
+      Metropolitan University, 1-4-3 Asahi-machi, Abeno-ku, Osaka 545-8585, Japan.
+FAU - Uematsu, Miho
+AU  - Uematsu M
+AD  - Department of Immunology and Genomics, Graduate School of Medicine, Osaka 
+      Metropolitan University, 1-4-3 Asahi-machi, Abeno-ku, Osaka 545-8585, Japan.
+AD  - Division of Metagenome Medicine, Human Genome Center, The Institute of Medical 
+      Science, The University of Tokyo, 4-6-1 Shirokanedai, Minato-ku, Tokyo 108-8639, 
+      Japan.
+FAU - Saito, Ayumu
+AU  - Saito A
+AD  - Division of Health Medical Intelligence, Human Genome Center, The Institute of 
+      Medical Science, The University of Tokyo, 4-6-1 Shirokanedai, 
+      Minato-ku, Tokyo 108-8639, Japan.
+FAU - Fujimoto, Kosuke
+AU  - Fujimoto K
+AD  - Department of Immunology and Genomics, Graduate School of Medicine, Osaka 
+      Metropolitan University, 1-4-3 Asahi-machi, Abeno-ku, Osaka 545-8585, Japan.
+AD  - Division of Metagenome Medicine, Human Genome Center, The Institute of Medical 
+      Science, The University of Tokyo, 4-6-1 Shirokanedai, Minato-ku, Tokyo 108-8639, 
+      Japan.
+FAU - Uematsu, Satoshi
+AU  - Uematsu S
+AD  - Department of Immunology and Genomics, Graduate School of Medicine, Osaka 
+      Metropolitan University, 1-4-3 Asahi-machi, Abeno-ku, Osaka 545-8585, Japan.
+AD  - Division of Metagenome Medicine, Human Genome Center, The Institute of Medical 
+      Science, The University of Tokyo, 4-6-1 Shirokanedai, Minato-ku, Tokyo 108-8639, 
+      Japan.
+FAU - Imoto, Seiya
+AU  - Imoto S
+AUID- ORCID: 0000-0002-2989-308X
+AD  - Division of Health Medical Intelligence, Human Genome Center, The Institute of 
+      Medical Science, The University of Tokyo, 4-6-1 Shirokanedai, 
+      Minato-ku, Tokyo 108-8639, Japan.
+AD  - Laboratory of Sequence Analysis, Human Genome Center, The Institute of Medical 
+      Science, The University of Tokyo, 4-6-1 Shirokanedai, Minato-ku, Tokyo 108-8639, 
+      Japan.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20250108
+PL  - England
+TA  - NAR Genom Bioinform
+JT  - NAR genomics and bioinformatics
+JID - 101756213
+SB  - IM
+MH  - Humans
+MH  - *Software
+MH  - *Gastrointestinal Microbiome/genetics
+MH  - Crohn Disease/genetics/microbiology
+MH  - Metagenomics/methods
+MH  - Parkinson Disease/genetics
+MH  - Kidney Failure, Chronic/genetics
+MH  - Metagenome/genetics
+PMC - PMC11707543
+EDAT- 2025/01/09 06:22
+MHDA- 2025/01/09 06:23
+PMCR- 2025/01/08
+CRDT- 2025/01/09 04:20
+PHST- 2024/07/18 00:00 [received]
+PHST- 2024/10/22 00:00 [revised]
+PHST- 2025/01/05 00:00 [accepted]
+PHST- 2025/01/09 06:23 [medline]
+PHST- 2025/01/09 06:22 [pubmed]
+PHST- 2025/01/09 04:20 [entrez]
+PHST- 2025/01/08 00:00 [pmc-release]
+AID - lqae191 [pii]
+AID - 10.1093/nargab/lqae191 [doi]
+PST - epublish
+SO  - NAR Genom Bioinform. 2025 Jan 8;7(1):lqae191. doi: 10.1093/nargab/lqae191. 
+      eCollection 2025 Mar.
+
+PMID- 38940183
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240628
+LR  - 20240912
+IS  - 1367-4811 (Electronic)
+IS  - 1367-4803 (Print)
+IS  - 1367-4803 (Linking)
+VI  - 40
+IP  - Suppl 1
+DP  - 2024 Jun 28
+TI  - Floria: fast and accurate strain haplotyping in metagenomes.
+PG  - i30-i38
+LID - 10.1093/bioinformatics/btae252 [doi]
+AB  - SUMMARY: Shotgun metagenomics allows for direct analysis of microbial community 
+      genetics, but scalable computational methods for the recovery of bacterial strain 
+      genomes from microbiomes remains a key challenge. We introduce Floria, a novel 
+      method designed for rapid and accurate recovery of strain haplotypes from short 
+      and long-read metagenome sequencing data, based on minimum error correction (MEC) 
+      read clustering and a strain-preserving network flow model. Floria can function 
+      as a standalone haplotyping method, outputting alleles and reads that co-occur on 
+      the same strain, as well as an end-to-end read-to-assembly pipeline (Floria-PL) 
+      for strain-level assembly. Benchmarking evaluations on synthetic metagenomes show 
+      that Floria is  > 3× faster and recovers 21% more strain content than base-level 
+      assembly methods (Strainberry) while being over an order of magnitude faster when 
+      only phasing is required. Applying Floria to a set of 109 deeply sequenced 
+      nanopore metagenomes took <20 min on average per sample and identified several 
+      species that have consistent strain heterogeneity. Applying Floria's short-read 
+      haplotyping to a longitudinal gut metagenomics dataset revealed a dynamic 
+      multi-strain Anaerostipes hadrus community with frequent strain loss and 
+      emergence events over 636 days. With Floria, accurate haplotyping of metagenomic 
+      datasets takes mere minutes on standard workstations, paving the way for 
+      extensive strain-level metagenomic analyses. AVAILABILITY AND IMPLEMENTATION: 
+      Floria is available at https://github.com/bluenote-1577/floria, and the Floria-PL 
+      pipeline is available at https://github.com/jsgounot/Floria_analysis_workflow 
+      along with code for reproducing the benchmarks.
+CI  - © The Author(s) 2024. Published by Oxford University Press.
+FAU - Shaw, Jim
+AU  - Shaw J
+AUID- ORCID: 0000-0002-6990-7829
+AD  - Department of Mathematics, University of Toronto, Toronto, Ontario, M5S 2E4, 
+      Canada.
+FAU - Gounot, Jean-Sebastien
+AU  - Gounot JS
+AD  - Genome Institute of Singapore (GIS), Agency for Science, Technology and Research 
+      (A*STAR), 60 Biopolis Street, Singapore, 138672, Republic of Singapore.
+FAU - Chen, Hanrong
+AU  - Chen H
+AD  - Genome Institute of Singapore (GIS), Agency for Science, Technology and Research 
+      (A*STAR), 60 Biopolis Street, Singapore, 138672, Republic of Singapore.
+FAU - Nagarajan, Niranjan
+AU  - Nagarajan N
+AD  - Genome Institute of Singapore (GIS), Agency for Science, Technology and Research 
+      (A*STAR), 60 Biopolis Street, Singapore, 138672, Republic of Singapore.
+AD  - Yong Loo Lin School of Medicine, National University of Singapore, Singapore, 
+      117597, Republic of Singapore.
+FAU - Yu, Yun William
+AU  - Yu YW
+AD  - Department of Mathematics, University of Toronto, Toronto, Ontario, M5S 2E4, 
+      Canada.
+AD  - Ray and Stephanie Lane Computational Biology Department, Carnegie Mellon 
+      University, Pittsburgh, PA, 15213, United States.
+LA  - eng
+GR  - A*STAR Computational Resource Centre/
+GR  - RGPIN-2022-03074/Natural Sciences and Engineering Research Council of Canada/
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PL  - England
+TA  - Bioinformatics
+JT  - Bioinformatics (Oxford, England)
+JID - 9808944
+SB  - IM
+MH  - *Metagenome
+MH  - *Metagenomics/methods
+MH  - Haplotypes
+MH  - Software
+MH  - Humans
+MH  - Genome, Bacterial
+MH  - Microbiota/genetics
+MH  - Bacteria/genetics/classification
+MH  - High-Throughput Nucleotide Sequencing/methods
+MH  - Sequence Analysis, DNA/methods
+PMC - PMC11211831
+COIS- None declared.
+EDAT- 2024/06/28 06:41
+MHDA- 2024/06/28 12:43
+PMCR- 2024/06/28
+CRDT- 2024/06/28 05:43
+PHST- 2024/06/28 12:43 [medline]
+PHST- 2024/06/28 06:41 [pubmed]
+PHST- 2024/06/28 05:43 [entrez]
+PHST- 2024/06/28 00:00 [pmc-release]
+AID - 7700908 [pii]
+AID - btae252 [pii]
+AID - 10.1093/bioinformatics/btae252 [doi]
+PST - ppublish
+SO  - Bioinformatics. 2024 Jun 28;40(Suppl 1):i30-i38. doi: 
+      10.1093/bioinformatics/btae252.
+
+PMID- 41896477
+OWN - NLM
+STAT- Publisher
+LR  - 20260401
+IS  - 1546-1696 (Electronic)
+IS  - 1087-0156 (Print)
+IS  - 1087-0156 (Linking)
+DP  - 2026 Mar 27
+TI  - High-resolution metagenome assembly for modern long reads with myloasm.
+LID - 10.1038/s41587-026-03053-z [doi]
+AB  - Long-read metagenome assembly promises complete genomic recovery from 
+      microbiomes. However, the complexity of metagenomes poses challenges. Here we 
+      present myloasm, a metagenome assembler for modern long reads such as PacBio HiFi 
+      and Oxford Nanopore Technologies (ONT) R10.4 long reads. Myloasm uses polymorphic 
+      k-mers to construct a high-resolution string graph and then leverages 
+      differential abundance for graph simplification. On real-world ONT metagenomes, 
+      myloasm assembled three times more complete circular contigs than the next-best 
+      assembler. Myloasm can make ONT and HiFi assemblies comparable. For example, on a 
+      jointly sequenced gut metagenome, myloasm with ONT assembled more complete 
+      circular genomes than any assembler with HiFi. Myloasm also recovers previously 
+      inaccessible within-species diversity. Here, we recovered six complete Prevotella 
+      copri single-contig genomes from a gut metagenome and eight complete TM7 
+      (Saccharibacteria) contigs with >93% similarity from an oral metagenome. Overall, 
+      we show that myloasm outperforms existing long-read metagenome assemblers across 
+      a range of environments and modern sequencing technologies.
+CI  - © 2026. The Author(s), under exclusive licence to Springer Nature America, Inc.
+FAU - Shaw, Jim
+AU  - Shaw J
+AUID- ORCID: 0000-0002-6990-7829
+AD  - Department of Data Science, Dana-Farber Cancer Institute, Boston, MA, USA. 
+      jshaw@ds.dfci.harvard.edu.
+AD  - Department of Biomedical Informatics, Harvard Medical School, Boston, MA, USA. 
+      jshaw@ds.dfci.harvard.edu.
+FAU - Marin, Maximillian G
+AU  - Marin MG
+AUID- ORCID: 0000-0002-9108-3328
+AD  - Department of Data Science, Dana-Farber Cancer Institute, Boston, MA, USA.
+AD  - Department of Biomedical Informatics, Harvard Medical School, Boston, MA, USA.
+FAU - Li, Heng
+AU  - Li H
+AUID- ORCID: 0000-0003-4874-2874
+AD  - Department of Data Science, Dana-Farber Cancer Institute, Boston, MA, USA. 
+      hli@ds.dfci.harvard.edu.
+AD  - Department of Biomedical Informatics, Harvard Medical School, Boston, MA, USA. 
+      hli@ds.dfci.harvard.edu.
+LA  - eng
+GR  - R01 HG010040/HG/NHGRI NIH HHS/United States
+GR  - PDF-587396/Canadian Network for Research and Innovation in Machining Technology, 
+      Natural Sciences and Engineering Research Council of Canada (NSERC Canadian 
+      Network for Research and Innovation in Machining Technology)/
+GR  - R01HG010040/U.S. Department of Health & Human Services | NIH | National Human 
+      Genome Research Institute (NHGRI)/
+PT  - Journal Article
+DEP - 20260327
+PL  - United States
+TA  - Nat Biotechnol
+JT  - Nature biotechnology
+JID - 9604648
+SB  - IM
+UOF - bioRxiv. 2025 Sep 06:2025.09.05.674543. doi: 10.1101/2025.09.05.674543. PMID: 
+      40950048
+PMC - PMC13035328
+MID - NIHMS2152955
+COIS- Competing interests: The authors declare no competing interests.
+EDAT- 2026/03/28 06:39
+MHDA- 2026/03/28 06:39
+PMCR- 2026/03/30
+CRDT- 2026/03/28 00:26
+PHST- 2025/09/07 00:00 [received]
+PHST- 2026/02/12 00:00 [accepted]
+PHST- 2026/03/28 06:39 [medline]
+PHST- 2026/03/28 06:39 [pubmed]
+PHST- 2026/03/28 00:26 [entrez]
+PHST- 2026/03/30 00:00 [pmc-release]
+AID - 10.1038/s41587-026-03053-z [pii]
+AID - 10.1038/s41587-026-03053-z [doi]
+PST - aheadofprint
+SO  - Nat Biotechnol. 2026 Mar 27:10.1038/s41587-026-03053-z. doi: 
+      10.1038/s41587-026-03053-z.
+
+PMID- 40987526
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20251203
+LR  - 20251205
+IS  - 1549-5469 (Electronic)
+IS  - 1088-9051 (Print)
+IS  - 1088-9051 (Linking)
+VI  - 35
+IP  - 12
+DP  - 2025 Dec 3
+TI  - Long-read reconstruction of many diverse haplotypes with devider.
+PG  - 2637-2649
+LID - 10.1101/gr.280510.125 [doi]
+AB  - Reconstructing exact haplotypes is important when sequencing a mixture of similar 
+      sequences. Long-read sequencing can connect distant alleles to disentangle 
+      similar haplotypes, but handling sequencing errors requires specialized 
+      techniques. Here, we present devider, an algorithm for haplotyping small 
+      sequences, such as viruses or genes, from long-read sequencing. devider uses a 
+      positional de Bruijn graph with sequence-to-graph alignment on an alphabet of 
+      informative alleles to provide a fast assembly-inspired approach compatible with 
+      various long-read sequencing technologies. On a synthetic Oxford Nanopore 
+      Technologies (ONT) long-read data set containing seven HIV strains, devider 
+      recovers 97% of the haplotype content and has the most accurate abundance 
+      estimates while taking <4 min and 1 GB of memory for >8000× coverage. 
+      Benchmarking on synthetic mixtures of antimicrobial-resistance (AMR) genes shows 
+      that devider recovers 83% of haplotypes, 23 percentage points higher than the 
+      next best method. On real Pacific Biosciences (PacBio) and ONT data sets, devider 
+      recapitulates previously known results in seconds, disentangling a bacterial 
+      community with more than 10 strains and an HIV-1 coinfection data set. We use 
+      devider to investigate the within-host diversity of a long-read bovine gut 
+      metagenome enriched for AMR genes, discovering 13 distinct haplotypes for a 
+      tet(Q) tetracycline-resistance gene with >18,000× coverage and six haplotypes for 
+      a CfxA2 beta-lactamase gene. We find clear recombination blocks for these AMR 
+      gene haplotypes, showcasing devider's ability to unveil evolutionary signals for 
+      heterogeneous mixtures.
+CI  - © 2025 Shaw et al.; Published by Cold Spring Harbor Laboratory Press.
+FAU - Shaw, Jim
+AU  - Shaw J
+AUID- ORCID: 0000-0002-6990-7829
+AD  - Department of Data Science, Dana-Farber Cancer Institute, Boston, Massachusetts 
+      02215, USA; jshaw@ds.dfci.harvard.edu.
+AD  - Department of Biomedical Informatics, Harvard Medical School, Boston, 
+      Massachusetts 02215, USA.
+FAU - Boucher, Christina
+AU  - Boucher C
+AUID- ORCID: 0000-0001-9509-9725
+AD  - Department of Computer and Information Science and Engineering, University of 
+      Florida, Gainesville, Florida 32611, USA.
+FAU - Yu, Yun William
+AU  - Yu YW
+AUID- ORCID: 0000-0002-8275-9576
+AD  - Ray and Stephanie Lane Computational Biology Department, Carnegie Mellon 
+      University, Pittsburgh, Pennsylvania 15213, USA.
+FAU - Noyes, Noelle
+AU  - Noyes N
+AUID- ORCID: 0000-0001-6149-1008
+AD  - Department of Veterinary Population Medicine, University of Minnesota, St. Paul, 
+      Minnesota 55421, USA.
+FAU - Li, Heng
+AU  - Li H
+AUID- ORCID: 0000-0003-4874-2874
+AD  - Department of Data Science, Dana-Farber Cancer Institute, Boston, Massachusetts 
+      02215, USA.
+AD  - Department of Biomedical Informatics, Harvard Medical School, Boston, 
+      Massachusetts 02215, USA.
+LA  - eng
+GR  - R01 AI141810/AI/NIAID NIH HHS/United States
+GR  - R01 AI173928/AI/NIAID NIH HHS/United States
+GR  - R01 HG010040/HG/NHGRI NIH HHS/United States
+PT  - Journal Article
+DEP - 20251203
+PL  - United States
+TA  - Genome Res
+JT  - Genome research
+JID - 9518021
+SB  - IM
+MH  - *Haplotypes
+MH  - *Algorithms
+MH  - Humans
+MH  - High-Throughput Nucleotide Sequencing/methods
+MH  - HIV-1/genetics
+MH  - *Sequence Analysis, DNA/methods
+MH  - *Software
+PMC - PMC12642997
+MID - NIHMS2114104
+COIS- Competing interest statement The authors declare no conflict of interest.
+EDAT- 2025/09/24 00:40
+MHDA- 2025/12/04 02:11
+PMCR- 2025/11/25
+CRDT- 2025/09/23 21:03
+PHST- 2025/02/14 00:00 [received]
+PHST- 2025/09/09 00:00 [accepted]
+PHST- 2025/12/04 02:11 [medline]
+PHST- 2025/09/24 00:40 [pubmed]
+PHST- 2025/09/23 21:03 [entrez]
+PHST- 2025/11/25 00:00 [pmc-release]
+AID - gr.280510.125 [pii]
+AID - 10.1101/gr.280510.125 [doi]
+PST - epublish
+SO  - Genome Res. 2025 Dec 3;35(12):2637-2649. doi: 10.1101/gr.280510.125.
+
+PMID- 34949778
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220414
+LR  - 20241016
+IS  - 1546-1696 (Electronic)
+IS  - 1087-0156 (Linking)
+VI  - 40
+IP  - 4
+DP  - 2022 Apr
+TI  - Fast and accurate metagenotyping of the human gut microbiome with GT-Pro.
+PG  - 507-516
+LID - 10.1038/s41587-021-01102-3 [doi]
+AB  - Single nucleotide polymorphisms (SNPs) in metagenomics are used to quantify 
+      population structure, track strains and identify genetic determinants of 
+      microbial phenotypes. However, existing alignment-based approaches for 
+      metagenomic SNP detection require high-performance computing and enough read 
+      coverage to distinguish SNPs from sequencing errors. To address these issues, we 
+      developed the GenoTyper for Prokaryotes (GT-Pro), a suite of methods to catalog 
+      SNPs from genomes and use unique k-mers to rapidly genotype these SNPs from 
+      metagenomes. Compared to methods that use read alignment, GT-Pro is more accurate 
+      and two orders of magnitude faster. Using high-quality genomes, we constructed a 
+      catalog of 104 million SNPs in 909 human gut species and used unique k-mers 
+      targeting this catalog to characterize the global population structure of gut 
+      microbes from 7,459 samples. GT-Pro enables fast and memory-efficient 
+      metagenotyping of millions of SNPs on a personal computer.
+CI  - © 2021. The Author(s), under exclusive licence to Springer Nature America, Inc.
+FAU - Shi, Zhou Jason
+AU  - Shi ZJ
+AD  - Data Science, Chan Zuckerberg Biohub, San Francisco, CA, USA.
+AD  - Data Science and Biotechnology, Gladstone Institutes, San Francisco, CA, USA.
+FAU - Dimitrov, Boris
+AU  - Dimitrov B
+AD  - Chan Zuckerberg Initiative, Redwood city, CA, USA.
+FAU - Zhao, Chunyu
+AU  - Zhao C
+AD  - Data Science, Chan Zuckerberg Biohub, San Francisco, CA, USA.
+FAU - Nayfach, Stephen
+AU  - Nayfach S
+AUID- ORCID: 0000-0003-4625-4164
+AD  - Department of Energy, Joint Genome Institute, Walnut Creek, CA, USA. 
+      snayfach@lbl.gov.
+AD  - Environmental Genomics and Systems Biology Division, Lawrence Berkeley National 
+      Laboratory, Berkeley, CA, USA. snayfach@lbl.gov.
+FAU - Pollard, Katherine S
+AU  - Pollard KS
+AUID- ORCID: 0000-0002-9870-6196
+AD  - Data Science, Chan Zuckerberg Biohub, San Francisco, CA, USA. 
+      katherine.pollard@gladstone.ucsf.edu.
+AD  - Data Science and Biotechnology, Gladstone Institutes, San Francisco, CA, USA. 
+      katherine.pollard@gladstone.ucsf.edu.
+AD  - Epidemiology and Biostatistics, University of California, San Francisco, CA, USA. 
+      katherine.pollard@gladstone.ucsf.edu.
+LA  - eng
+PT  - Journal Article
+DEP - 20211223
+PL  - United States
+TA  - Nat Biotechnol
+JT  - Nature biotechnology
+JID - 9604648
+SB  - IM
+MH  - *Gastrointestinal Microbiome/genetics
+MH  - Genotype
+MH  - Humans
+MH  - Metagenome/genetics
+MH  - Metagenomics/methods
+MH  - *Microbiota/genetics
+MH  - Software
+EDAT- 2021/12/25 06:00
+MHDA- 2022/04/15 06:00
+CRDT- 2021/12/24 05:40
+PHST- 2020/06/29 00:00 [received]
+PHST- 2021/09/20 00:00 [accepted]
+PHST- 2021/12/25 06:00 [pubmed]
+PHST- 2022/04/15 06:00 [medline]
+PHST- 2021/12/24 05:40 [entrez]
+AID - 10.1038/s41587-021-01102-3 [pii]
+AID - 10.1038/s41587-021-01102-3 [doi]
+PST - ppublish
+SO  - Nat Biotechnol. 2022 Apr;40(4):507-516. doi: 10.1038/s41587-021-01102-3. Epub 
+      2021 Dec 23.
+
+PMID- 40210439
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250503
+LR  - 20250504
+IS  - 1549-5469 (Electronic)
+IS  - 1088-9051 (Print)
+IS  - 1088-9051 (Linking)
+VI  - 35
+IP  - 5
+DP  - 2025 May 2
+TI  - Accurate estimation of intraspecific microbial gene content variation in 
+      metagenomic data with MIDAS v3 and StrainPGC.
+PG  - 1247-1260
+LID - 10.1101/gr.279543.124 [doi]
+AB  - Metagenomics has greatly expanded our understanding of the human gut microbiome 
+      by revealing a vast diversity of bacterial species within and across individuals. 
+      Even within a single species, different strains can have highly divergent gene 
+      content, affecting traits such as antibiotic resistance, metabolism, and 
+      virulence. Methods that harness metagenomic data to resolve strain-level 
+      differences in functional potential are crucial for understanding the causes and 
+      consequences of this intraspecific diversity. The enormous size of pangenome 
+      references, strain mixing within samples, and inconsistent sequencing depth 
+      present challenges for existing tools that analyze samples one at a time. To 
+      address this gap, we updated the MIDAS pangenome profiler, now released as 
+      version 3, and developed StrainPGC, an approach to strain-specific gene content 
+      estimation that combines strain tracking and correlations across multiple 
+      samples. We validate our integrated analysis using a complex synthetic community 
+      of strains from the human gut and find that StrainPGC outperforms existing 
+      approaches. Analyzing a large, publicly available metagenome collection from 
+      inflammatory bowel disease patients and healthy controls, we catalog the 
+      functional repertoires of thousands of strains across hundreds of species, 
+      capturing extensive diversity missing from reference databases. Finally, we apply 
+      StrainPGC to metagenomes from a clinical trial of fecal microbiota 
+      transplantation for the treatment of ulcerative colitis. We identify two 
+      Escherichia coli strains, from two different donors, that are both frequently 
+      transmitted to patients but have notable differences in functional potential. 
+      StrainPGC and MIDAS v3 together enable precise, intraspecific pangenomic 
+      investigations using large collections of metagenomic data without microbial 
+      isolation or de novo assembly.
+CI  - © 2025 Smith et al.; Published by Cold Spring Harbor Laboratory Press.
+FAU - Smith, Byron J
+AU  - Smith BJ
+AUID- ORCID: 0000-0002-0182-404X
+AD  - The Gladstone Institute of Data Science and Biotechnology, San Francisco, 
+      California 94158, USA.
+FAU - Zhao, Chunyu
+AU  - Zhao C
+AUID- ORCID: 0000-0001-9589-2416
+AD  - Chan Zuckerberg Biohub San Francisco, San Francisco, California 94158, USA.
+FAU - Dubinkina, Veronika
+AU  - Dubinkina V
+AUID- ORCID: 0000-0002-4844-6795
+AD  - The Gladstone Institute of Data Science and Biotechnology, San Francisco, 
+      California 94158, USA.
+FAU - Jin, Xiaofan
+AU  - Jin X
+AUID- ORCID: 0000-0002-0802-7692
+AD  - The Gladstone Institute of Data Science and Biotechnology, San Francisco, 
+      California 94158, USA.
+AD  - Department of Biomedical Engineering, University of Calgary, Calgary, Alberta T2N 
+      1N4, Canada.
+FAU - Zahavi, Liron
+AU  - Zahavi L
+AUID- ORCID: 0000-0001-8867-1287
+AD  - Department of Computer Science and Applied Mathematics, Weizmann Institute of 
+      Science, Rehovot 7610001, Israel.
+AD  - Department of Molecular Cell Biology, Weizmann Institute of Science, Rehovot 
+      7610001, Israel.
+FAU - Shoer, Saar
+AU  - Shoer S
+AUID- ORCID: 0000-0003-0883-1434
+AD  - Department of Computer Science and Applied Mathematics, Weizmann Institute of 
+      Science, Rehovot 7610001, Israel.
+AD  - Department of Molecular Cell Biology, Weizmann Institute of Science, Rehovot 
+      7610001, Israel.
+FAU - Moltzau-Anderson, Jacqueline
+AU  - Moltzau-Anderson J
+AUID- ORCID: 0000-0003-1398-5980
+AD  - Department of Gastroenterology, University of California, San Francisco, 
+      California 94115, USA.
+AD  - Benioff Center for Microbiome Medicine, Department of Medicine, University of 
+      California San Francisco, San Francisco, California 94143, USA.
+FAU - Segal, Eran
+AU  - Segal E
+AD  - Department of Computer Science and Applied Mathematics, Weizmann Institute of 
+      Science, Rehovot 7610001, Israel.
+AD  - Department of Molecular Cell Biology, Weizmann Institute of Science, Rehovot 
+      7610001, Israel.
+FAU - Pollard, Katherine S
+AU  - Pollard KS
+AUID- ORCID: 0000-0002-9870-6196
+AD  - The Gladstone Institute of Data Science and Biotechnology, San Francisco, 
+      California 94158, USA; katherine.pollard@gladstone.ucsf.edu.
+AD  - Chan Zuckerberg Biohub San Francisco, San Francisco, California 94158, USA.
+AD  - Department of Epidemiology and Biostatistics, University of California, San 
+      Francisco, California 94158, USA.
+LA  - eng
+GR  - R01 HL160862/HL/NHLBI NIH HHS/United States
+PT  - Journal Article
+DEP - 20250502
+PL  - United States
+TA  - Genome Res
+JT  - Genome research
+JID - 9518021
+SB  - IM
+MH  - Humans
+MH  - *Metagenomics/methods
+MH  - *Gastrointestinal Microbiome/genetics
+MH  - *Metagenome
+MH  - *Genetic Variation
+MH  - *Bacteria/genetics/classification
+PMC - PMC12047655
+EDAT- 2025/04/11 00:32
+MHDA- 2025/05/03 22:23
+PMCR- 2025/05/01
+CRDT- 2025/04/10 21:22
+PHST- 2024/05/03 00:00 [received]
+PHST- 2025/03/06 00:00 [accepted]
+PHST- 2025/05/03 22:23 [medline]
+PHST- 2025/04/11 00:32 [pubmed]
+PHST- 2025/04/10 21:22 [entrez]
+PHST- 2025/05/01 00:00 [pmc-release]
+AID - gr.279543.124 [pii]
+AID - 10.1101/gr.279543.124 [doi]
+PST - epublish
+SO  - Genome Res. 2025 May 2;35(5):1247-1260. doi: 10.1101/gr.279543.124.
+
+PMID- 36304283
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20221029
+IS  - 2673-7647 (Electronic)
+IS  - 2673-7647 (Linking)
+VI  - 2
+DP  - 2022
+TI  - Scalable Microbial Strain Inference in Metagenomic Data Using StrainFacts.
+PG  - 867386
+LID - 10.3389/fbinf.2022.867386 [doi]
+LID - 867386
+AB  - While genome databases are nearing a complete catalog of species commonly 
+      inhabiting the human gut, their representation of intraspecific diversity is 
+      lacking for all but the most abundant and frequently studied taxa. Statistical 
+      deconvolution of allele frequencies from shotgun metagenomic data into strain 
+      genotypes and relative abundances is a promising approach, but existing methods 
+      are limited by computational scalability. Here we introduce StrainFacts, a method 
+      for strain deconvolution that enables inference across tens of thousands of 
+      metagenomes. We harness a "fuzzy" genotype approximation that makes the 
+      underlying graphical model fully differentiable, unlike existing methods. This 
+      allows parameter estimates to be optimized with gradient-based methods, speeding 
+      up model fitting by two orders of magnitude. A GPU implementation provides 
+      additional scalability. Extensive simulations show that StrainFacts can perform 
+      strain inference on thousands of metagenomes and has comparable accuracy to more 
+      computationally intensive tools. We further validate our strain inferences using 
+      single-cell genomic sequencing from a human stool sample. Applying StrainFacts to 
+      a collection of more than 10,000 publicly available human stool metagenomes, we 
+      quantify patterns of strain diversity, biogeography, and linkage-disequilibrium 
+      that agree with and expand on what is known based on existing reference genomes. 
+      StrainFacts paves the way for large-scale biogeography and population genetic 
+      studies of microbiomes using metagenomic data.
+CI  - Copyright © 2022 Smith, Li, Shi, Abate and Pollard.
+FAU - Smith, Byron J
+AU  - Smith BJ
+AD  - The Gladstone Institute of Data Science and Biotechnology, San Francisco, CA, 
+      United States.
+AD  - Department of Epidemiology and Biostatistics, University of California, San 
+      Francisco, San Francisco, CA, United States.
+FAU - Li, Xiangpeng
+AU  - Li X
+AD  - Department of Bioengineering and Therapeutic Sciences, University of California, 
+      San Francisco, San Francisco, CA, United States.
+FAU - Shi, Zhou Jason
+AU  - Shi ZJ
+AD  - The Gladstone Institute of Data Science and Biotechnology, San Francisco, CA, 
+      United States.
+AD  - Chan-Zuckerberg Biohub, San Francisco, CA, United States.
+FAU - Abate, Adam
+AU  - Abate A
+AD  - Department of Bioengineering and Therapeutic Sciences, University of California, 
+      San Francisco, San Francisco, CA, United States.
+AD  - Chan-Zuckerberg Biohub, San Francisco, CA, United States.
+FAU - Pollard, Katherine S
+AU  - Pollard KS
+AD  - The Gladstone Institute of Data Science and Biotechnology, San Francisco, CA, 
+      United States.
+AD  - Department of Epidemiology and Biostatistics, University of California, San 
+      Francisco, San Francisco, CA, United States.
+AD  - Chan-Zuckerberg Biohub, San Francisco, CA, United States.
+LA  - eng
+PT  - Journal Article
+DEP - 20220516
+PL  - Switzerland
+TA  - Front Bioinform
+JT  - Frontiers in bioinformatics
+JID - 9918227263306676
+PMC - PMC9580935
+OTO - NOTNLM
+OT  - biogeography
+OT  - metagenomics
+OT  - microbiome
+OT  - model-based inference
+OT  - population genetics
+OT  - strains
+COIS- KP is on the scientific advisory board of Phylagen. The remaining authors declare 
+      that the research was conducted in the absence of any commercial or financial 
+      relationships that could be construed as a potential conflict of interest.
+EDAT- 2022/10/29 06:00
+MHDA- 2022/10/29 06:01
+PMCR- 2022/05/16
+CRDT- 2022/10/28 02:47
+PHST- 2022/02/01 00:00 [received]
+PHST- 2022/04/14 00:00 [accepted]
+PHST- 2022/10/28 02:47 [entrez]
+PHST- 2022/10/29 06:00 [pubmed]
+PHST- 2022/10/29 06:01 [medline]
+PHST- 2022/05/16 00:00 [pmc-release]
+AID - 867386 [pii]
+AID - 10.3389/fbinf.2022.867386 [doi]
+PST - epublish
+SO  - Front Bioinform. 2022 May 16;2:867386. doi: 10.3389/fbinf.2022.867386. 
+      eCollection 2022.
+
+PMID- 28167665
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20180112
+LR  - 20210218
+IS  - 1549-5469 (Electronic)
+IS  - 1088-9051 (Print)
+IS  - 1088-9051 (Linking)
+VI  - 27
+IP  - 4
+DP  - 2017 Apr
+TI  - Microbial strain-level population structure and genetic diversity from 
+      metagenomes.
+PG  - 626-638
+LID - 10.1101/gr.216242.116 [doi]
+AB  - Among the human health conditions linked to microbial communities, phenotypes are 
+      often associated with only a subset of strains within causal microbial groups. 
+      Although it has been critical for decades in microbial physiology to characterize 
+      individual strains, this has been challenging when using culture-independent 
+      high-throughput metagenomics. We introduce StrainPhlAn, a novel metagenomic 
+      strain identification approach, and apply it to characterize the genetic 
+      structure of thousands of strains from more than 125 species in more than 1500 
+      gut metagenomes drawn from populations spanning North and South American, 
+      European, Asian, and African countries. The method relies on per-sample dominant 
+      sequence variant reconstruction within species-specific marker genes. It 
+      identified primarily subject-specific strain variants (<5% inter-subject strain 
+      sharing), and we determined that a single strain typically dominated each species 
+      and was retained over time (for >70% of species). Microbial population structure 
+      was correlated in several distinct ways with the geographic structure of the host 
+      population. In some cases, discrete subspecies (e.g., for Eubacterium rectale and 
+      Prevotella copri) or continuous microbial genetic variations (e.g., for 
+      Faecalibacterium prausnitzii) were associated with geographically distinct human 
+      populations, whereas few strains occurred in multiple unrelated cohorts. We 
+      further estimated the genetic variability of gut microbes, with Bacteroides 
+      species appearing remarkably consistent (0.45% median number of nucleotide 
+      variants between strains), whereas P. copri was among the most plastic gut 
+      colonizers. We thus characterize here the population genetics of previously 
+      inaccessible intestinal microbes, providing a comprehensive strain-level genetic 
+      overview of the gut microbial diversity.
+CI  - © 2017 Truong et al.; Published by Cold Spring Harbor Laboratory Press.
+FAU - Truong, Duy Tin
+AU  - Truong DT
+AUID- ORCID: 0000-0002-4169-7727
+AD  - Centre for Integrative Biology, University of Trento, 38123 Trento, Italy.
+FAU - Tett, Adrian
+AU  - Tett A
+AD  - Centre for Integrative Biology, University of Trento, 38123 Trento, Italy.
+FAU - Pasolli, Edoardo
+AU  - Pasolli E
+AUID- ORCID: 0000-0003-0799-3490
+AD  - Centre for Integrative Biology, University of Trento, 38123 Trento, Italy.
+FAU - Huttenhower, Curtis
+AU  - Huttenhower C
+AUID- ORCID: 0000-0002-1110-0096
+AD  - Biostatistics Department, Harvard School of Public Health, Boston, Massachusetts 
+      02115, USA.
+AD  - The Broad Institute, Cambridge, Massachusetts 02142, USA.
+FAU - Segata, Nicola
+AU  - Segata N
+AUID- ORCID: 0000-0002-1583-5794
+AD  - Centre for Integrative Biology, University of Trento, 38123 Trento, Italy.
+LA  - eng
+GR  - P30 DK043351/DK/NIDDK NIH HHS/United States
+GR  - R01 HG005969/HG/NHGRI NIH HHS/United States
+GR  - U54 DE023798/DE/NIDCR NIH HHS/United States
+GR  - U54 DK102557/DK/NIDDK NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20170206
+PL  - United States
+TA  - Genome Res
+JT  - Genome research
+JID - 9518021
+SB  - IM
+MH  - Algorithms
+MH  - Bacteroides/genetics/isolation & purification
+MH  - Eubacterium/genetics/isolation & purification
+MH  - *Genome, Human
+MH  - Humans
+MH  - *Metagenome
+MH  - *Microbiota
+MH  - Molecular Typing/methods
+MH  - Polymorphism, Genetic
+MH  - Prevotella/genetics/isolation & purification
+MH  - Sequence Analysis, DNA/methods
+PMC - PMC5378180
+EDAT- 2017/02/09 06:00
+MHDA- 2018/01/13 06:00
+PMCR- 2017/04/01
+CRDT- 2017/02/08 06:00
+PHST- 2016/09/19 00:00 [received]
+PHST- 2017/02/02 00:00 [accepted]
+PHST- 2017/02/09 06:00 [pubmed]
+PHST- 2018/01/13 06:00 [medline]
+PHST- 2017/02/08 06:00 [entrez]
+PHST- 2017/04/01 00:00 [pmc-release]
+AID - gr.216242.116 [pii]
+AID - 10.1101/gr.216242.116 [doi]
+PST - ppublish
+SO  - Genome Res. 2017 Apr;27(4):626-638. doi: 10.1101/gr.216242.116. Epub 2017 Feb 6.
+
+PMID- 35255937
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220502
+LR  - 20230120
+IS  - 1474-760X (Electronic)
+IS  - 1474-7596 (Print)
+IS  - 1474-7596 (Linking)
+VI  - 23
+IP  - 1
+DP  - 2022 Mar 7
+TI  - StrainGE: a toolkit to track and characterize low-abundance strains in complex 
+      microbial communities.
+PG  - 74
+LID - 10.1186/s13059-022-02630-0 [doi]
+LID - 74
+AB  - Human-associated microbial communities comprise not only complex mixtures of 
+      bacterial species, but also mixtures of conspecific strains, the implications of 
+      which are mostly unknown since strain level dynamics are underexplored due to the 
+      difficulties of studying them. We introduce the Strain Genome Explorer (StrainGE) 
+      toolkit, which deconvolves strain mixtures and characterizes component strains at 
+      the nucleotide level from short-read metagenomic sequencing with higher 
+      sensitivity and resolution than other tools. StrainGE is able to identify strains 
+      at 0.1x coverage and detect variants for multiple conspecific strains within a 
+      sample from coverages as low as 0.5x.
+CI  - © 2022. The Author(s).
+FAU - van Dijk, Lucas R
+AU  - van Dijk LR
+AD  - Infectious Disease & Microbiome Program, Broad Institute, 415 Main Street, 
+      Cambridge, MA, 02142, USA.
+AD  - Delft Bioinformatics Lab, Delft University of Technology, Van Mourik Broekmanweg 
+      6, Delft, 2628 XE, The Netherlands.
+FAU - Walker, Bruce J
+AU  - Walker BJ
+AD  - Infectious Disease & Microbiome Program, Broad Institute, 415 Main Street, 
+      Cambridge, MA, 02142, USA.
+AD  - Applied Invention, Cambridge, MA, USA.
+FAU - Straub, Timothy J
+AU  - Straub TJ
+AD  - Infectious Disease & Microbiome Program, Broad Institute, 415 Main Street, 
+      Cambridge, MA, 02142, USA.
+AD  - Department of Immunology and Infectious Diseases, Harvard T.H. Chan School of 
+      Public Health, Boston, MA, 02115, USA.
+FAU - Worby, Colin J
+AU  - Worby CJ
+AD  - Infectious Disease & Microbiome Program, Broad Institute, 415 Main Street, 
+      Cambridge, MA, 02142, USA.
+FAU - Grote, Alexandra
+AU  - Grote A
+AD  - Infectious Disease & Microbiome Program, Broad Institute, 415 Main Street, 
+      Cambridge, MA, 02142, USA.
+FAU - Schreiber, Henry L 4th
+AU  - Schreiber HL 4th
+AD  - Department of Molecular Microbiology, Washington University School of Medicine, 
+      St. Louis, MO, 63110, USA.
+AD  - Center for Women's Infectious Disease Research (CWIDR), Washington University 
+      School of Medicine, St. Louis, MO, 63110, USA.
+FAU - Anyansi, Christine
+AU  - Anyansi C
+AD  - Delft Bioinformatics Lab, Delft University of Technology, Van Mourik Broekmanweg 
+      6, Delft, 2628 XE, The Netherlands.
+FAU - Pickering, Amy J
+AU  - Pickering AJ
+AD  - Department of Civil and Environmental Engineering, University of California, 
+      Berkeley, Berkeley, CA, 94720, USA.
+AD  - Stuart B. Levy Center for Integrated Management of Antimicrobial Resistance (Levy 
+      CIMAR), Tufts University, Boston, MA, USA.
+FAU - Hultgren, Scott J
+AU  - Hultgren SJ
+AD  - Department of Molecular Microbiology, Washington University School of Medicine, 
+      St. Louis, MO, 63110, USA.
+AD  - Center for Women's Infectious Disease Research (CWIDR), Washington University 
+      School of Medicine, St. Louis, MO, 63110, USA.
+FAU - Manson, Abigail L
+AU  - Manson AL
+AD  - Infectious Disease & Microbiome Program, Broad Institute, 415 Main Street, 
+      Cambridge, MA, 02142, USA.
+FAU - Abeel, Thomas
+AU  - Abeel T
+AD  - Infectious Disease & Microbiome Program, Broad Institute, 415 Main Street, 
+      Cambridge, MA, 02142, USA.
+AD  - Delft Bioinformatics Lab, Delft University of Technology, Van Mourik Broekmanweg 
+      6, Delft, 2628 XE, The Netherlands.
+FAU - Earl, Ashlee M
+AU  - Earl AM
+AUID- ORCID: 0000-0001-7857-9145
+AD  - Infectious Disease & Microbiome Program, Broad Institute, 415 Main Street, 
+      Cambridge, MA, 02142, USA. aearl@broadinstitute.org.
+LA  - eng
+GR  - R01 DK121822/DK/NIDDK NIH HHS/United States
+GR  - U01 AI095776/AI/NIAID NIH HHS/United States
+GR  - U19 AI110818/AI/NIAID NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+DEP - 20220307
+PL  - England
+TA  - Genome Biol
+JT  - Genome biology
+JID - 100960660
+SB  - IM
+MH  - Bacteria/genetics
+MH  - Humans
+MH  - Metagenome
+MH  - Metagenomics
+MH  - *Microbiota/genetics
+PMC - PMC8900328
+OTO - NOTNLM
+OT  - Metagenomics
+OT  - Microbiome
+OT  - Strain-tracking
+COIS- BJW is an employee of Applied Invention (Cambridge, MA). No other authors declare 
+      competing interests.
+EDAT- 2022/03/09 06:00
+MHDA- 2022/05/03 06:00
+PMCR- 2022/03/07
+CRDT- 2022/03/08 05:33
+PHST- 2021/05/28 00:00 [received]
+PHST- 2022/02/09 00:00 [accepted]
+PHST- 2022/03/08 05:33 [entrez]
+PHST- 2022/03/09 06:00 [pubmed]
+PHST- 2022/05/03 06:00 [medline]
+PHST- 2022/03/07 00:00 [pmc-release]
+AID - 10.1186/s13059-022-02630-0 [pii]
+AID - 2630 [pii]
+AID - 10.1186/s13059-022-02630-0 [doi]
+PST - epublish
+SO  - Genome Biol. 2022 Mar 7;23(1):74. doi: 10.1186/s13059-022-02630-0.
+
+PMID- 34301928
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210810
+LR  - 20250530
+IS  - 2041-1723 (Electronic)
+IS  - 2041-1723 (Linking)
+VI  - 12
+IP  - 1
+DP  - 2021 Jul 23
+TI  - Strainberry: automated strain separation in low-complexity metagenomes using long 
+      reads.
+PG  - 4485
+LID - 10.1038/s41467-021-24515-9 [doi]
+LID - 4485
+AB  - High-throughput short-read metagenomics has enabled large-scale species-level 
+      analysis and functional characterization of microbial communities. Microbiomes 
+      often contain multiple strains of the same species, and different strains have 
+      been shown to have important differences in their functional roles. Recent 
+      advances on long-read based methods enabled accurate assembly of bacterial 
+      genomes from complex microbiomes and an as-yet-unrealized opportunity to resolve 
+      strains. Here we present Strainberry, a metagenome assembly pipeline that 
+      performs strain separation in single-sample low-complexity metagenomes and that 
+      relies uniquely on long-read data. We benchmarked Strainberry on mock communities 
+      for which it produces strain-resolved assemblies with near-complete reference 
+      coverage and 99.9% base accuracy. We also applied Strainberry on real datasets 
+      for which it improved assemblies generating 20-118% additional genomic material 
+      than conventional metagenome assemblies on individual strain genomes. We show 
+      that Strainberry is also able to refine microbial diversity in a complex 
+      microbiome, with complete separation of strain genomes. We anticipate this work 
+      to be a starting point for further methodological improvements on strain-resolved 
+      metagenome assembly in environments of higher complexities.
+CI  - © 2021. The Author(s).
+FAU - Vicedomini, Riccardo
+AU  - Vicedomini R
+AUID- ORCID: 0000-0002-7706-0998
+AD  - Sequence Bioinformatics, Department of Computational Biology, Institut Pasteur, 
+      Paris, France. riccardo.vicedomini@pasteur.fr.
+FAU - Quince, Christopher
+AU  - Quince C
+AD  - Organisms and Ecosystems, Earlham Institute, Norwich, United Kingdom.
+AD  - Gut Microbes and Health, Quadram Institute, Norwich, United Kingdom.
+AD  - Warwick Medical School, University of Warwick, Coventry, United Kingdom.
+FAU - Darling, Aaron E
+AU  - Darling AE
+AUID- ORCID: 0000-0003-2397-7925
+AD  - The iThree Institute, University of Technology Sydney, Ultimo, NSW, Australia.
+FAU - Chikhi, Rayan
+AU  - Chikhi R
+AUID- ORCID: 0000-0003-1099-8735
+AD  - Sequence Bioinformatics, Department of Computational Biology, Institut Pasteur, 
+      Paris, France.
+LA  - eng
+GR  - BBS/E/T/000PR9817/BB_/Biotechnology and Biological Sciences Research 
+      Council/United Kingdom
+GR  - MR/L015080/1/MRC_/Medical Research Council/United Kingdom
+GR  - MR/S037195/1/MRC_/Medical Research Council/United Kingdom
+GR  - MR/T030062/1/MRC_/Medical Research Council/United Kingdom
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20210723
+PL  - England
+TA  - Nat Commun
+JT  - Nature communications
+JID - 101528555
+SB  - IM
+MH  - Bacteria/classification/genetics
+MH  - Computational Biology/*methods
+MH  - Genome, Bacterial/*genetics
+MH  - Genomics/methods
+MH  - High-Throughput Nucleotide Sequencing
+MH  - Metagenome/*genetics
+MH  - Metagenomics/*methods
+MH  - Species Specificity
+PMC - PMC8302730
+COIS- A.E.D. holds equity in and is cofounder and CSO of Longas Technologies Pty Ltd, 
+      which is a commercial entity developing synthetic long-read sequencing 
+      technologies. The authors declare no additional competing interest.
+EDAT- 2021/07/25 06:00
+MHDA- 2021/08/11 06:00
+PMCR- 2021/07/23
+CRDT- 2021/07/24 05:45
+PHST- 2021/01/11 00:00 [received]
+PHST- 2021/06/18 00:00 [accepted]
+PHST- 2021/07/24 05:45 [entrez]
+PHST- 2021/07/25 06:00 [pubmed]
+PHST- 2021/08/11 06:00 [medline]
+PHST- 2021/07/23 00:00 [pmc-release]
+AID - 10.1038/s41467-021-24515-9 [pii]
+AID - 24515 [pii]
+AID - 10.1038/s41467-021-24515-9 [doi]
+PST - epublish
+SO  - Nat Commun. 2021 Jul 23;12(1):4485. doi: 10.1038/s41467-021-24515-9.
+
+PMID- 38476299
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240314
+IS  - 2635-0041 (Electronic)
+IS  - 2635-0041 (Linking)
+VI  - 4
+IP  - 1
+DP  - 2024
+TI  - MetaQuad: shared informative variants discovery in metagenomic samples.
+PG  - vbae030
+LID - 10.1093/bioadv/vbae030 [doi]
+LID - vbae030
+AB  - MOTIVATION: Strain-level analysis of metagenomic data has garnered significant 
+      interest in recent years. Microbial single nucleotide polymorphisms (SNPs) are 
+      genomic variants that can reflect strain-level differences within a microbial 
+      species. The diversity and emergence of SNPs in microbial genomes may reveal 
+      evolutionary history and environmental adaptation in microbial populations. 
+      However, efficient discovery of shared polymorphic variants in a large collection 
+      metagenomic samples remains a computational challenge. RESULTS: MetaQuad utilizes 
+      a density-based clustering technique to effectively distinguish between shared 
+      variants and non-polymorphic sites using shotgun metagenomic data. Empirical 
+      comparisons with other state-of-the-art methods show that MetaQuad significantly 
+      reduces the number of false positive SNPs without greatly affecting the true 
+      positive rate. We used MetaQuad to identify antibiotic-associated variants in 
+      patients who underwent Helicobacter pylori eradication therapy. MetaQuad detected 
+      7591 variants across 529 antibiotic resistance genes. The nucleotide diversity of 
+      some genes is increased 6 weeks after antibiotic treatment, potentially 
+      indicating the role of these genes in specific antibiotic treatments. 
+      AVAILABILITY AND IMPLEMENTATION: MetaQuad is an open-source Python package 
+      available via https://github.com/holab-hku/MetaQuad.
+CI  - © The Author(s) 2024. Published by Oxford University Press.
+FAU - Xu, Sheng
+AU  - Xu S
+AUID- ORCID: 0009-0004-0771-8995
+AD  - School of Biomedical Sciences, Li Ka Shing Faculty of Medicine, The University of 
+      Hong Kong, Pokfulam, Hong Kong SAR, China.
+AD  - Laboratory of Data Discovery for Health Limited (D24H), Hong Kong Science Park, 
+      Hong Kong SAR, China.
+FAU - Morgan, Daniel C
+AU  - Morgan DC
+AUID- ORCID: 0000-0001-8326-6178
+AD  - School of Biomedical Sciences, Li Ka Shing Faculty of Medicine, The University of 
+      Hong Kong, Pokfulam, Hong Kong SAR, China.
+AD  - Laboratory of Data Discovery for Health Limited (D24H), Hong Kong Science Park, 
+      Hong Kong SAR, China.
+FAU - Qian, Gordon
+AU  - Qian G
+AD  - School of Biomedical Sciences, Li Ka Shing Faculty of Medicine, The University of 
+      Hong Kong, Pokfulam, Hong Kong SAR, China.
+AD  - Laboratory of Data Discovery for Health Limited (D24H), Hong Kong Science Park, 
+      Hong Kong SAR, China.
+FAU - Huang, Yuanhua
+AU  - Huang Y
+AD  - School of Biomedical Sciences, Li Ka Shing Faculty of Medicine, The University of 
+      Hong Kong, Pokfulam, Hong Kong SAR, China.
+FAU - Ho, Joshua W K
+AU  - Ho JWK
+AUID- ORCID: 0000-0003-2331-7011
+AD  - School of Biomedical Sciences, Li Ka Shing Faculty of Medicine, The University of 
+      Hong Kong, Pokfulam, Hong Kong SAR, China.
+AD  - Laboratory of Data Discovery for Health Limited (D24H), Hong Kong Science Park, 
+      Hong Kong SAR, China.
+LA  - eng
+PT  - Journal Article
+DEP - 20240224
+PL  - England
+TA  - Bioinform Adv
+JT  - Bioinformatics advances
+JID - 9918282081306676
+PMC - PMC10932609
+COIS- None declared.
+EDAT- 2024/03/13 06:46
+MHDA- 2024/03/13 06:47
+PMCR- 2024/02/24
+CRDT- 2024/03/13 03:49
+PHST- 2023/10/23 00:00 [received]
+PHST- 2024/02/08 00:00 [revised]
+PHST- 2024/02/23 00:00 [accepted]
+PHST- 2024/03/13 06:47 [medline]
+PHST- 2024/03/13 06:46 [pubmed]
+PHST- 2024/03/13 03:49 [entrez]
+PHST- 2024/02/24 00:00 [pmc-release]
+AID - vbae030 [pii]
+AID - 10.1093/bioadv/vbae030 [doi]
+PST - epublish
+SO  - Bioinform Adv. 2024 Feb 24;4(1):vbae030. doi: 10.1093/bioadv/vbae030. eCollection 
+      2024.
+
+PMID- 38977664
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240708
+LR  - 20240711
+IS  - 2041-1723 (Electronic)
+IS  - 2041-1723 (Linking)
+VI  - 15
+IP  - 1
+DP  - 2024 Jul 9
+TI  - MAGinator enables accurate profiling of de novo MAGs with strain-level 
+      phylogenies.
+PG  - 5734
+LID - 10.1038/s41467-024-49958-8 [doi]
+LID - 5734
+AB  - Metagenomic sequencing has provided great advantages in the characterisation of 
+      microbiomes, but currently available analysis tools lack the ability to combine 
+      subspecies-level taxonomic resolution and accurate abundance estimation with 
+      functional profiling of assembled genomes. To define the microbiome and its 
+      associations with human health, improved tools are needed to enable comprehensive 
+      understanding of the microbial composition and elucidation of the phylogenetic 
+      and functional relationships between the microbes. Here, we present MAGinator, a 
+      freely available tool, tailored for profiling of shotgun metagenomics datasets. 
+      MAGinator provides de novo identification of subspecies-level microbes and 
+      accurate abundance estimates of metagenome-assembled genomes (MAGs). MAGinator 
+      utilises the information from both gene- and contig-based methods yielding 
+      insight into both taxonomic profiles and the origin of genes and genetic content, 
+      used for inference of functional content of each sample by host organism. 
+      Additionally, MAGinator facilitates the reconstruction of phylogenetic 
+      relationships between the MAGs, providing a framework to identify clade-level 
+      differences.
+CI  - © 2024. The Author(s).
+FAU - Zachariasen, Trine
+AU  - Zachariasen T
+AUID- ORCID: 0000-0001-6477-904X
+AD  - Department of Health and Technology, Section of Bioinformatics, Technical 
+      University of Denmark, Lyngby, Denmark. trine_zachariasen@hotmail.com.
+FAU - Russel, Jakob
+AU  - Russel J
+AD  - Department of Biology, Section of Microbiology, University of Copenhagen, 
+      Copenhagen, Denmark.
+FAU - Petersen, Charisse
+AU  - Petersen C
+AUID- ORCID: 0000-0003-4045-2610
+AD  - Department of Pediatrics, BC Children's Hospital, University of British Columbia, 
+      950 West 28th Avenue, Vancouver, BC, Canada.
+FAU - Vestergaard, Gisle A
+AU  - Vestergaard GA
+AUID- ORCID: 0000-0003-2541-4974
+AD  - Department of Health and Technology, Section of Bioinformatics, Technical 
+      University of Denmark, Lyngby, Denmark.
+FAU - Shah, Shiraz
+AU  - Shah S
+AUID- ORCID: 0000-0002-4665-577X
+AD  - COPSAC, Copenhagen Prospective Studies on Asthma in Childhood, Herlev and 
+      Gentofte Hospital, University of Copenhagen, Copenhagen, Denmark.
+FAU - Atienza Lopez, Pablo
+AU  - Atienza Lopez P
+AUID- ORCID: 0009-0002-1093-693X
+AD  - Danish Multiple Sclerosis Center, Department of Neurology, Copenhagen University 
+      Hospital, Rigshospitalet-Glostrup, Glostrup, Denmark.
+AD  - Department of Food Science, University of Copenhagen, Copenhagen, Denmark.
+FAU - Passali, Moschoula
+AU  - Passali M
+AUID- ORCID: 0000-0003-2759-7903
+AD  - Danish Multiple Sclerosis Center, Department of Neurology, Copenhagen University 
+      Hospital, Rigshospitalet-Glostrup, Glostrup, Denmark.
+FAU - Turvey, Stuart E
+AU  - Turvey SE
+AD  - Department of Pediatrics, BC Children's Hospital, University of British Columbia, 
+      950 West 28th Avenue, Vancouver, BC, Canada.
+FAU - Sørensen, Søren J
+AU  - Sørensen SJ
+AUID- ORCID: 0000-0001-6227-9906
+AD  - Department of Biology, Section of Microbiology, University of Copenhagen, 
+      Copenhagen, Denmark.
+FAU - Lund, Ole
+AU  - Lund O
+AD  - Department of Health and Technology, Section of Bioinformatics, Technical 
+      University of Denmark, Lyngby, Denmark.
+FAU - Stokholm, Jakob
+AU  - Stokholm J
+AD  - Department of Biology, Section of Microbiology, University of Copenhagen, 
+      Copenhagen, Denmark.
+AD  - COPSAC, Copenhagen Prospective Studies on Asthma in Childhood, Herlev and 
+      Gentofte Hospital, University of Copenhagen, Copenhagen, Denmark.
+FAU - Brejnrod, Asker
+AU  - Brejnrod A
+AUID- ORCID: 0000-0002-1327-2051
+AD  - Department of Health and Technology, Section of Bioinformatics, Technical 
+      University of Denmark, Lyngby, Denmark.
+FAU - Thorsen, Jonathan
+AU  - Thorsen J
+AUID- ORCID: 0000-0003-0200-0461
+AD  - COPSAC, Copenhagen Prospective Studies on Asthma in Childhood, Herlev and 
+      Gentofte Hospital, University of Copenhagen, Copenhagen, Denmark.
+LA  - eng
+PT  - Journal Article
+DEP - 20240709
+PL  - England
+TA  - Nat Commun
+JT  - Nature communications
+JID - 101528555
+SB  - IM
+MH  - *Phylogeny
+MH  - *Metagenomics/methods
+MH  - *Metagenome/genetics
+MH  - Humans
+MH  - *Microbiota/genetics
+MH  - Software
+MH  - Bacteria/genetics/classification
+MH  - Genome, Bacterial/genetics
+PMC - PMC11231285
+COIS- The authors declare no competing interests.
+EDAT- 2024/07/09 00:42
+MHDA- 2024/07/09 00:43
+PMCR- 2024/07/09
+CRDT- 2024/07/08 23:23
+PHST- 2023/09/18 00:00 [received]
+PHST- 2024/06/21 00:00 [accepted]
+PHST- 2024/07/09 00:43 [medline]
+PHST- 2024/07/09 00:42 [pubmed]
+PHST- 2024/07/08 23:23 [entrez]
+PHST- 2024/07/09 00:00 [pmc-release]
+AID - 10.1038/s41467-024-49958-8 [pii]
+AID - 49958 [pii]
+AID - 10.1038/s41467-024-49958-8 [doi]
+PST - epublish
+SO  - Nat Commun. 2024 Jul 9;15(1):5734. doi: 10.1038/s41467-024-49958-8.
+
+PMID- 41535070
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20260203
+LR  - 20260204
+IS  - 1549-5469 (Electronic)
+IS  - 1088-9051 (Print)
+IS  - 1088-9051 (Linking)
+VI  - 36
+IP  - 2
+DP  - 2026 Feb 3
+TI  - Strain-level metagenomic profiling using pangenome graphs with PanTax.
+PG  - 405-420
+LID - 10.1101/gr.280858.125 [doi]
+AB  - Microbes are omnipresent, thriving in a range of habitats, from oceans to soils, 
+      and even within our gastrointestinal tracts. They play a vital role in 
+      maintaining ecological equilibrium and promoting the health of their hosts. 
+      Consequently, understanding the diversity in terms of strains in microbial 
+      communities is crucial, as variations between strains can lead to different 
+      phenotypic expressions or diverse biological functions. However, current methods 
+      for taxonomic classification from metagenomic sequencing data have several 
+      limitations, including their reliance solely on species resolution, support for 
+      either short or long reads, or their confinement to a given single species. Most 
+      notably, most existing strain-level taxonomic classifiers rely on the sequence 
+      representation of multiple linear reference genomes, which fails to capture the 
+      sequence correlations among these genomes, potentially introducing ambiguity and 
+      biases in metagenomic profiling. Here, we present PanTax, a pangenome graph-based 
+      taxonomic profiler that overcomes the shortcomings of sequence-based approaches, 
+      because pangenome graphs possess the capability to depict the full range of 
+      genetic variability present across multiple evolutionarily or environmentally 
+      related genomes. PanTax provides a comprehensive solution to taxonomic 
+      classification for strain resolution, compatibility with both short and long 
+      reads, and compatibility with single or multiple species. Extensive benchmarking 
+      results demonstrate that PanTax drastically outperforms state-of-the-art 
+      approaches, primarily evidenced by its significantly higher F1 score at the 
+      strain level, while maintaining comparable or better performance in other aspects 
+      across various data sets.
+CI  - © 2026 Zhang et al.; Published by Cold Spring Harbor Laboratory Press.
+FAU - Zhang, Wenhai
+AU  - Zhang W
+AUID- ORCID: 0009-0001-7381-3462
+AD  - Hunan Research Center of the Basic Discipline for Cell Signaling, Hunan 
+      University, Changsha, Hunan 410082, China.
+AD  - College of Biology, Hunan University, Changsha, Hunan 410082, China.
+FAU - Liu, Yuansheng
+AU  - Liu Y
+AUID- ORCID: 0000-0002-7680-3155
+AD  - College of Computer Science and Electronic Engineering, Hunan University, 
+      Changsha, Hunan 410082, China.
+FAU - Li, Guangyi
+AU  - Li G
+AD  - College of Biology, Hunan University, Changsha, Hunan 410082, China.
+FAU - Xu, Jialu
+AU  - Xu J
+AD  - College of Biology, Hunan University, Changsha, Hunan 410082, China.
+FAU - Chen, Enlian
+AU  - Chen E
+AD  - College of Biology, Hunan University, Changsha, Hunan 410082, China.
+FAU - Schönhuth, Alexander
+AU  - Schönhuth A
+AUID- ORCID: 0000-0003-3529-0856
+AD  - Faculty of Technology, Bielefeld University, Bielefeld 33615, Germany 
+      aschoen@cebitec.uni-bielefeld.de xluo@hnu.edu.cn.
+FAU - Luo, Xiao
+AU  - Luo X
+AUID- ORCID: 0000-0002-3914-359X
+AD  - Hunan Research Center of the Basic Discipline for Cell Signaling, Hunan 
+      University, Changsha, Hunan 410082, China; aschoen@cebitec.uni-bielefeld.de 
+      xluo@hnu.edu.cn.
+AD  - College of Biology, Hunan University, Changsha, Hunan 410082, China.
+LA  - eng
+PT  - Journal Article
+DEP - 20260203
+PL  - United States
+TA  - Genome Res
+JT  - Genome research
+JID - 9518021
+SB  - IM
+MH  - *Metagenomics/methods
+MH  - *Metagenome
+MH  - *Software
+MH  - Phylogeny
+MH  - *Genome, Bacterial
+PMC - PMC12863173
+EDAT- 2026/01/15 16:13
+MHDA- 2026/02/04 05:06
+PMCR- 2026/02/01
+CRDT- 2026/01/14 21:13
+PHST- 2025/04/29 00:00 [received]
+PHST- 2025/11/05 00:00 [accepted]
+PHST- 2026/02/04 05:06 [medline]
+PHST- 2026/01/15 16:13 [pubmed]
+PHST- 2026/01/14 21:13 [entrez]
+PHST- 2026/02/01 00:00 [pmc-release]
+AID - gr.280858.125 [pii]
+AID - 10.1101/gr.280858.125 [doi]
+PST - epublish
+SO  - Genome Res. 2026 Feb 3;36(2):405-420. doi: 10.1101/gr.280858.125.
+
+PMID- 36321886
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20230103
+LR  - 20240104
+IS  - 1367-4811 (Electronic)
+IS  - 1367-4803 (Print)
+IS  - 1367-4803 (Linking)
+VI  - 39
+IP  - 1
+DP  - 2023 Jan 1
+TI  - MIDAS2: Metagenomic Intra-species Diversity Analysis System.
+LID - 10.1093/bioinformatics/btac713 [doi]
+LID - btac713
+AB  - SUMMARY: The Metagenomic Intra-Species Diversity Analysis System (MIDAS) is a 
+      scalable metagenomic pipeline that identifies single nucleotide variants (SNVs) 
+      and gene copy number variants in microbial populations. Here, we present MIDAS2, 
+      which addresses the computational challenges presented by increasingly large 
+      reference genome databases, while adding functionality for building custom 
+      databases and leveraging paired-end reads to improve SNV accuracy. This fast and 
+      scalable reengineering of the MIDAS pipeline enables thousands of metagenomic 
+      samples to be efficiently genotyped. AVAILABILITY AND IMPLEMENTATION: The source 
+      code is available at https://github.com/czbiohub/MIDAS2. SUPPLEMENTARY 
+      INFORMATION: Supplementary data are available at Bioinformatics online.
+CI  - © The Author(s) 2022. Published by Oxford University Press.
+FAU - Zhao, Chunyu
+AU  - Zhao C
+AUID- ORCID: 0000-0001-9589-2416
+AD  - Data Science, Chan Zuckerberg Biohub, San Francisco, CA 94158, USA.
+AD  - Gladstone Institute of Data Science and Biotechnology, Gladstone Institutes, San 
+      Francisco, CA 94158, USA.
+FAU - Dimitrov, Boris
+AU  - Dimitrov B
+AD  - Chan Zuckerberg Initiative, Redwood City, CA 94063, USA.
+FAU - Goldman, Miriam
+AU  - Goldman M
+AD  - Gladstone Institute of Data Science and Biotechnology, Gladstone Institutes, San 
+      Francisco, CA 94158, USA.
+AD  - Biomedical Informatics Graduate Program, University of California San Francisco, 
+      San Francisco, CA 94158, USA.
+FAU - Nayfach, Stephen
+AU  - Nayfach S
+AD  - Department of Energy, Joint Genome Institute, Berkeley, CA 94720, USA.
+AD  - Environmental Genomics and Systems Biology Division, Lawrence Berkeley National 
+      Laboratory, Berkeley, CA 94720, USA.
+FAU - Pollard, Katherine S
+AU  - Pollard KS
+AD  - Data Science, Chan Zuckerberg Biohub, San Francisco, CA 94158, USA.
+AD  - Gladstone Institute of Data Science and Biotechnology, Gladstone Institutes, San 
+      Francisco, CA 94158, USA.
+AD  - Department of Epidemiology and Biostatistics, University of California, San 
+      Francisco, CA 94158, USA.
+LA  - eng
+GR  - R01 HL160862/HL/NHLBI NIH HHS/United States
+GR  - T32 GM067547/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+PL  - England
+TA  - Bioinformatics
+JT  - Bioinformatics (Oxford, England)
+JID - 9808944
+SB  - IM
+MH  - *Metagenome
+MH  - *Software
+MH  - Metagenomics
+MH  - Genotype
+MH  - Databases, Factual
+PMC - PMC9805558
+EDAT- 2022/11/03 06:00
+MHDA- 2023/01/04 06:00
+PMCR- 2022/11/02
+CRDT- 2022/11/02 09:54
+PHST- 2022/06/17 00:00 [received]
+PHST- 2022/10/07 00:00 [revised]
+PHST- 2022/10/28 00:00 [accepted]
+PHST- 2022/11/03 06:00 [pubmed]
+PHST- 2023/01/04 06:00 [medline]
+PHST- 2022/11/02 09:54 [entrez]
+PHST- 2022/11/02 00:00 [pmc-release]
+AID - 6793850 [pii]
+AID - btac713 [pii]
+AID - 10.1093/bioinformatics/btac713 [doi]
+PST - ppublish
+SO  - Bioinformatics. 2023 Jan 1;39(1):btac713. doi: 10.1093/bioinformatics/btac713.
+
+PMID- 38649836
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240424
+LR  - 20240426
+IS  - 1471-2105 (Electronic)
+IS  - 1471-2105 (Linking)
+VI  - 25
+IP  - 1
+DP  - 2024 Apr 23
+TI  - Mora: abundance aware metagenomic read re-assignment for disentangling similar 
+      strains.
+PG  - 161
+LID - 10.1186/s12859-024-05768-9 [doi]
+LID - 161
+AB  - BACKGROUND: Taxonomic classification of reads obtained by metagenomic sequencing 
+      is often a first step for understanding a microbial community, but correctly 
+      assigning sequencing reads to the strain or sub-species level has remained a 
+      challenging computational problem. RESULTS: We introduce Mora, a MetagenOmic read 
+      Re-Assignment algorithm capable of assigning short and long metagenomic reads 
+      with high precision, even at the strain level. Mora is able to accurately 
+      re-assign reads by first estimating abundances through an 
+      expectation-maximization algorithm and then utilizing abundance information to 
+      re-assign query reads. The key idea behind Mora is to maximize read re-assignment 
+      qualities while simultaneously minimizing the difference from estimated abundance 
+      levels, allowing Mora to avoid over assigning reads to the same genomes. On 
+      simulated diverse reads, this allows Mora to achieve F1 scores comparable to 
+      other algorithms while having less runtime. However, Mora significantly outshines 
+      other algorithms on very similar reads. We show that the high penalty of over 
+      assigning reads to a common reference genome allows Mora to accurately infer 
+      correct strains for real data in the form of E. coli reads. CONCLUSIONS: Mora is 
+      a fast and accurate read re-assignment algorithm that is modularized, allowing it 
+      to be incorporated into general metagenomics and genomics workflows. It is freely 
+      available at https://github.com/AfZheng126/MORA .
+CI  - © 2024. The Author(s).
+FAU - Zheng, Andrew
+AU  - Zheng A
+AD  - Mathematics, University of Toronto, 27 King's College Circle, Toronto, Ontario, 
+      M3R 0A3, Canada.
+FAU - Shaw, Jim
+AU  - Shaw J
+AD  - Mathematics, University of Toronto, 27 King's College Circle, Toronto, Ontario, 
+      M3R 0A3, Canada. jshaw@math.toronto.edu.
+FAU - Yu, Yun William
+AU  - Yu YW
+AD  - Mathematics, University of Toronto, 27 King's College Circle, Toronto, Ontario, 
+      M3R 0A3, Canada. ywyu@cmu.edu.
+AD  - Computer and Mathematical Sciences, University of Toronto at Scarborough, 1265 
+      Military Trail, Toronto, Ontario, M1C 1A4, Canada. ywyu@cmu.edu.
+AD  - Ray and Stephanie Lane Computational Biology Department, Carnegie Mellon 
+      University, 5000 Forbes Ave, Pittsburgh, Pennsylvania, 15213, USA. ywyu@cmu.edu.
+LA  - eng
+GR  - RGPIN-2022- 03074/Natural Sciences and Engineering Research Council of Canada/
+GR  - CGS-D/Natural Sciences and Engineering Research Council of Canada/
+GR  - DGDND-2022-03074/Ministère de la Défense Nationale/
+PT  - Journal Article
+DEP - 20240423
+PL  - England
+TA  - BMC Bioinformatics
+JT  - BMC bioinformatics
+JID - 100965194
+SB  - IM
+MH  - *Metagenomics/methods
+MH  - *Algorithms
+MH  - Escherichia coli/genetics
+MH  - Sequence Analysis, DNA/methods
+MH  - Software
+MH  - Metagenome/genetics
+MH  - Genome, Bacterial
+PMC - PMC11035124
+OTO - NOTNLM
+OT  - Abundance quantification
+OT  - Metagenomics
+OT  - Read re-assignment
+COIS- The authors declare no competing interests
+EDAT- 2024/04/23 15:04
+MHDA- 2024/04/25 00:54
+PMCR- 2024/04/23
+CRDT- 2024/04/22 23:45
+PHST- 2023/08/02 00:00 [received]
+PHST- 2024/04/05 00:00 [accepted]
+PHST- 2024/04/25 00:54 [medline]
+PHST- 2024/04/23 15:04 [pubmed]
+PHST- 2024/04/22 23:45 [entrez]
+PHST- 2024/04/23 00:00 [pmc-release]
+AID - 10.1186/s12859-024-05768-9 [pii]
+AID - 5768 [pii]
+AID - 10.1186/s12859-024-05768-9 [doi]
+PST - epublish
+SO  - BMC Bioinformatics. 2024 Apr 23;25(1):161. doi: 10.1186/s12859-024-05768-9.
+
+PMID- 39311770
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20241107
+LR  - 20260402
+IS  - 2165-0497 (Electronic)
+IS  - 2165-0497 (Linking)
+VI  - 12
+IP  - 11
+DP  - 2024 Nov 5
+TI  - An integrated strain-level analytic pipeline utilizing longitudinal metagenomic 
+      data.
+PG  - e0143124
+LID - 10.1128/spectrum.01431-24 [doi]
+LID - e01431-24
+AB  - With the development of sequencing technology and analytic tools, studying 
+      within-species variations enhances the understanding of microbial biological 
+      processes. Nevertheless, most existing methods designed for strain-level analysis 
+      lack the capability to concurrently assess both strain proportions and 
+      genome-wide single nucleotide variants (SNVs) across longitudinal metagenomic 
+      samples. In this study, we introduce LongStrain, an integrated pipeline for the 
+      analysis of large-scale metagenomic data from individuals with longitudinal or 
+      repeated samples. In LongStrain, we first utilize two efficient tools, Kraken2 
+      and Bowtie2, for the taxonomic classification and alignment of sequencing reads, 
+      respectively. Subsequently, we propose to jointly model strain proportions and 
+      shared haplotypes across samples within individuals. This approach specifically 
+      targets tracking a primary strain and a secondary strain for each subject, 
+      providing their respective proportions and SNVs as output. With extensive 
+      simulation studies of a microbial community and single species, our results 
+      demonstrate that LongStrain is superior to two genotyping methods and two 
+      deconvolution methods across a majority of scenarios. Furthermore, we illustrate 
+      the potential applications of LongStrain in the real data analysis of The 
+      Environmental Determinants of Diabetes in the Young study and a gastric 
+      intestinal metaplasia microbiome study. In summary, the proposed analytic 
+      pipeline demonstrates marked statistical efficiency over the same type of methods 
+      and has great potential in understanding the genomic variants and dynamic changes 
+      at strain level. LongStrain and its tutorial are freely available online at 
+      https://github.com/BoyanZhou/LongStrain. IMPORTANCE: The advancement in 
+      DNA-sequencing technology has enabled the high-resolution identification of 
+      microorganisms in microbial communities. Since different microbial strains within 
+      species may contain extreme phenotypic variability (e.g., nutrition metabolism, 
+      antibiotic resistance, and pathogen virulence), investigating within-species 
+      variations holds great scientific promise in understanding the underlying 
+      mechanism of microbial biological processes. To fully utilize the shared genomic 
+      variants across longitudinal metagenomics samples collected in microbiome 
+      studies, we develop an integrated analytic pipeline (LongStrain) for longitudinal 
+      metagenomics data. It concurrently leverages the information on proportions of 
+      mapped reads for individual strains and genome-wide SNVs to enhance the 
+      efficiency and accuracy of strain identification. Our method helps to understand 
+      strains' dynamic changes and their association with genome-wide variants. Given 
+      the fast-growing longitudinal studies of microbial communities, LongStrain which 
+      streamlines analyses of large-scale raw sequencing data should be of great value 
+      in microbiome research communities.
+FAU - Zhou, Boyan
+AU  - Zhou B
+AUID- ORCID: 0000-0001-7067-4578
+AD  - Division of Biostatistics, Department of Population Health, New York University 
+      School of Medicine, New York, New York, USA.
+FAU - Wang, Chan
+AU  - Wang C
+AD  - Division of Biostatistics, Department of Population Health, New York University 
+      School of Medicine, New York, New York, USA.
+FAU - Putzel, Gregory
+AU  - Putzel G
+AD  - Department of Microbiology, New York University School of Medicine, New York, New 
+      York, USA.
+FAU - Hu, Jiyuan
+AU  - Hu J
+AD  - Division of Biostatistics, Department of Population Health, New York University 
+      School of Medicine, New York, New York, USA.
+FAU - Liu, Menghan
+AU  - Liu M
+AD  - Department of Biological Sciences, Columbia University in the City of New York, 
+      New York, New York, USA.
+FAU - Wu, Fen
+AU  - Wu F
+AD  - Division of Epidemiology, Department of Population Health, New York University 
+      School of Medicine, New York, New York, USA.
+FAU - Chen, Yu
+AU  - Chen Y
+AD  - Division of Epidemiology, Department of Population Health, New York University 
+      School of Medicine, New York, New York, USA.
+FAU - Pironti, Alejandro
+AU  - Pironti A
+AD  - Department of Microbiology, New York University School of Medicine, New York, New 
+      York, USA.
+FAU - Li, Huilin
+AU  - Li H
+AUID- ORCID: 0000-0002-8288-7068
+AD  - Division of Biostatistics, Department of Population Health, New York University 
+      School of Medicine, New York, New York, USA.
+LA  - eng
+GR  - R01CA204113/HHS | National Institutes of Health (NIH)/
+GR  - P20 CA252728/CA/NCI NIH HHS/United States
+GR  - R01 LM014085/LM/NLM NIH HHS/United States
+GR  - P20CA252728,R01LM014085/HHS | National Institutes of Health (NIH)/
+GR  - R01 CA204113/CA/NCI NIH HHS/United States
+GR  - R01 CA164964/CA/NCI NIH HHS/United States
+PT  - Journal Article
+DEP - 20240923
+PL  - United States
+TA  - Microbiol Spectr
+JT  - Microbiology spectrum
+JID - 101634614
+SB  - IM
+MH  - *Metagenomics/methods
+MH  - Humans
+MH  - Longitudinal Studies
+MH  - Software
+MH  - Microbiota/genetics
+MH  - Polymorphism, Single Nucleotide
+MH  - High-Throughput Nucleotide Sequencing
+MH  - Metagenome
+MH  - Gastrointestinal Microbiome/genetics
+MH  - Bacteria/genetics/classification/isolation & purification
+MH  - Computational Biology/methods
+MH  - Sequence Analysis, DNA/methods
+PMC - PMC11542597
+OTO - NOTNLM
+OT  - genomic variants
+OT  - longitudinal metagenomic data
+OT  - microbiome
+OT  - strain dynamics
+OT  - strain-level analysis
+COIS- The authors declare no conflict of interest.
+EDAT- 2024/09/23 12:45
+MHDA- 2024/11/12 04:45
+PMCR- 2024/09/23
+CRDT- 2024/09/23 10:33
+PHST- 2024/11/12 04:45 [medline]
+PHST- 2024/09/23 12:45 [pubmed]
+PHST- 2024/09/23 10:33 [entrez]
+PHST- 2024/09/23 00:00 [pmc-release]
+AID - spectrum01431-24 [pii]
+AID - spectrum.01431-24 [pii]
+AID - 10.1128/spectrum.01431-24 [doi]
+PST - ppublish
+SO  - Microbiol Spectr. 2024 Nov 5;12(11):e0143124. doi: 10.1128/spectrum.01431-24. 
+      Epub 2024 Sep 23.
+
+PMID- 37821827
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20231013
+LR  - 20231121
+IS  - 1471-2105 (Electronic)
+IS  - 1471-2105 (Linking)
+VI  - 24
+IP  - 1
+DP  - 2023 Oct 12
+TI  - cgMSI: pathogen detection within species from nanopore metagenomic sequencing 
+      data.
+PG  - 387
+LID - 10.1186/s12859-023-05512-9 [doi]
+LID - 387
+AB  - BACKGROUND: Metagenomic sequencing is an unbiased approach that can potentially 
+      detect all the known and unidentified strains in pathogen detection. Recently, 
+      nanopore sequencing has been emerging as a highly potential tool for rapid 
+      pathogen detection due to its fast turnaround time. However, identifying pathogen 
+      within species is nontrivial for nanopore sequencing data due to the high 
+      sequencing error rate. RESULTS: We developed the core gene alleles metagenome 
+      strain identification (cgMSI) tool, which uses a two-stage maximum a posteriori 
+      probability estimation method to detect pathogens at strain level from nanopore 
+      metagenomic sequencing data at low computational cost. The cgMSI tool can 
+      accurately identify strains and estimate relative abundance at 1× coverage. 
+      CONCLUSIONS: We developed cgMSI for nanopore metagenomic pathogen detection 
+      within species. cgMSI is available at https://github.com/ZHU-XU-xmu/cgMSI .
+CI  - © 2023. BioMed Central Ltd., part of Springer Nature.
+FAU - Zhu, Xu
+AU  - Zhu X
+AD  - School of Informatics, Xiamen University, Xiamen, Fujian, China.
+FAU - Zhao, Lili
+AU  - Zhao L
+AD  - Women and Children's Hospital, School of Medicine, Xiamen University, Xiamen, 
+      Fujian, China.
+FAU - Huang, Lihong
+AU  - Huang L
+AD  - Computer Management Center, The First Affiliated Hospital of Xiamen University, 
+      Xiamen, Fujian, China.
+FAU - Yang, Wenxian
+AU  - Yang W
+AD  - Aginome Scientific, Xiamen, Fujian, China.
+FAU - Wang, Liansheng
+AU  - Wang L
+AD  - School of Informatics, Xiamen University, Xiamen, Fujian, China. 
+      lswang@xmu.edu.cn.
+AD  - National Institute for Data Science in Health and Medicine, Informatics, Xiamen 
+      University, Xiamen, Fujian, China. lswang@xmu.edu.cn.
+FAU - Yu, Rongshan
+AU  - Yu R
+AD  - School of Informatics, Xiamen University, Xiamen, Fujian, China. rsyu@xmu.edu.cn.
+AD  - National Institute for Data Science in Health and Medicine, Informatics, Xiamen 
+      University, Xiamen, Fujian, China. rsyu@xmu.edu.cn.
+LA  - eng
+PT  - Journal Article
+DEP - 20231012
+PL  - England
+TA  - BMC Bioinformatics
+JT  - BMC bioinformatics
+JID - 100965194
+SB  - IM
+MH  - Metagenome
+MH  - *Nanopore Sequencing
+MH  - *Nanopores
+MH  - Alleles
+MH  - Metagenomics/methods
+MH  - High-Throughput Nucleotide Sequencing/methods
+PMC - PMC10568937
+OTO - NOTNLM
+OT  - Metagenomic data
+OT  - Nanopore sequencing
+OT  - Pathogen detection
+OT  - Strain identification
+COIS- RY and WY are shareholders of Aginome Scientific. The authors have no further 
+      financial or nonfinancial competing interests.
+EDAT- 2023/10/12 00:43
+MHDA- 2023/10/13 06:45
+PMCR- 2023/10/12
+CRDT- 2023/10/11 23:46
+PHST- 2022/12/11 00:00 [received]
+PHST- 2023/10/02 00:00 [accepted]
+PHST- 2023/10/13 06:45 [medline]
+PHST- 2023/10/12 00:43 [pubmed]
+PHST- 2023/10/11 23:46 [entrez]
+PHST- 2023/10/12 00:00 [pmc-release]
+AID - 10.1186/s12859-023-05512-9 [pii]
+AID - 5512 [pii]
+AID - 10.1186/s12859-023-05512-9 [doi]
+PST - epublish
+SO  - BMC Bioinformatics. 2023 Oct 12;24(1):387. doi: 10.1186/s12859-023-05512-9.
+
+PMID- 36307411
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20221101
+LR  - 20240628
+IS  - 2041-1723 (Electronic)
+IS  - 2041-1723 (Linking)
+VI  - 13
+IP  - 1
+DP  - 2022 Oct 28
+TI  - Strain level microbial detection and quantification with applications to single 
+      cell metagenomics.
+PG  - 6430
+LID - 10.1038/s41467-022-33869-7 [doi]
+LID - 6430
+AB  - Computational identification and quantification of distinct microbes from high 
+      throughput sequencing data is crucial for our understanding of human health. 
+      Existing methods either use accurate but computationally expensive 
+      alignment-based approaches or less accurate but computationally fast 
+      alignment-free approaches, which often fail to correctly assign reads to genomes. 
+      Here we introduce CAMMiQ, a combinatorial optimization framework to identify and 
+      quantify distinct genomes (specified by a database) in a metagenomic dataset. As 
+      a key methodological innovation, CAMMiQ uses substrings of variable length and 
+      those that appear in two genomes in the database, as opposed to the commonly used 
+      fixed-length, unique substrings. These substrings allow to accurately decouple 
+      mixtures of highly similar genomes resulting in higher accuracy than the leading 
+      alternatives, without requiring additional computational resources, as 
+      demonstrated on commonly used benchmarking datasets. Importantly, we show that 
+      CAMMiQ can distinguish closely related bacterial strains in simulated metagenomic 
+      and real single-cell metatranscriptomic data.
+CI  - © 2022. This is a U.S. Government work and not under copyright protection in the 
+      US; foreign copyright protection may apply.
+FAU - Zhu, Kaiyuan
+AU  - Zhu K
+AD  - Cancer Data Science Laboratory, National Cancer Institute, National Institutes of 
+      Health, Bethesda, MD, USA.
+AD  - Department of Computer Science & Engineering, UC San Diego, La Jolla, CA, USA.
+AD  - Department of Computer Science, Indiana University, Bloomington, IN, USA.
+FAU - Schäffer, Alejandro A
+AU  - Schäffer AA
+AUID- ORCID: 0000-0002-2147-8033
+AD  - Cancer Data Science Laboratory, National Cancer Institute, National Institutes of 
+      Health, Bethesda, MD, USA.
+FAU - Robinson, Welles
+AU  - Robinson W
+AD  - Cancer Data Science Laboratory, National Cancer Institute, National Institutes of 
+      Health, Bethesda, MD, USA.
+AD  - Surgery Branch, Center for Cancer Research, National Cancer Institute, National 
+      Institutes of Health, Bethesda, MD, USA.
+FAU - Xu, Junyan
+AU  - Xu J
+AD  - Cancer Data Science Laboratory, National Cancer Institute, National Institutes of 
+      Health, Bethesda, MD, USA.
+FAU - Ruppin, Eytan
+AU  - Ruppin E
+AD  - Cancer Data Science Laboratory, National Cancer Institute, National Institutes of 
+      Health, Bethesda, MD, USA.
+FAU - Ergun, A Funda
+AU  - Ergun AF
+AD  - Department of Computer Science, Indiana University, Bloomington, IN, USA.
+FAU - Ye, Yuzhen
+AU  - Ye Y
+AD  - Department of Computer Science, Indiana University, Bloomington, IN, USA.
+FAU - Sahinalp, S Cenk
+AU  - Sahinalp SC
+AUID- ORCID: 0000-0002-2170-2808
+AD  - Cancer Data Science Laboratory, National Cancer Institute, National Institutes of 
+      Health, Bethesda, MD, USA. cenk.sahinalp@nih.gov.
+AD  - Department of Computer Science, Indiana University, Bloomington, IN, USA. 
+      cenk.sahinalp@nih.gov.
+LA  - eng
+GR  - R01 AI143254/AI/NIAID NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, N.I.H., Intramural
+DEP - 20221028
+PL  - England
+TA  - Nat Commun
+JT  - Nature communications
+JID - 101528555
+SB  - IM
+MH  - Humans
+MH  - *Metagenomics/methods
+MH  - *Metagenome/genetics
+MH  - High-Throughput Nucleotide Sequencing/methods
+MH  - Bacteria/genetics
+MH  - Algorithms
+MH  - Sequence Analysis, DNA/methods
+PMC - PMC9616933
+COIS- The authors declare no competing interests.
+EDAT- 2022/10/29 06:00
+MHDA- 2022/11/02 06:00
+PMCR- 2022/10/28
+CRDT- 2022/10/28 23:17
+PHST- 2021/09/23 00:00 [received]
+PHST- 2022/10/04 00:00 [accepted]
+PHST- 2022/10/29 06:00 [pubmed]
+PHST- 2022/11/02 06:00 [medline]
+PHST- 2022/10/28 23:17 [entrez]
+PHST- 2022/10/28 00:00 [pmc-release]
+AID - 10.1038/s41467-022-33869-7 [pii]
+AID - 33869 [pii]
+AID - 10.1038/s41467-022-33869-7 [doi]
+PST - epublish
+SO  - Nat Commun. 2022 Oct 28;13(1):6430. doi: 10.1038/s41467-022-33869-7.
