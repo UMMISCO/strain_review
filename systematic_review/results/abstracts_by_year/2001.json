@@ -1,0 +1,22 @@
+[
+  {
+    "doi": "10.1101/gr.173801",
+    "openalex_id": "https://openalex.org/W2124276873",
+    "pmid": null,
+    "title": "From First Base: The Sequence of the Tip of the <i>X</i> Chromosome of <i>Drosophila melanogaster</i>, a Comparison of Two Sequencing Strategies",
+    "year": 2001,
+    "abstract": "We present the sequence of a contiguous 2.63 Mb of DNA extending from the tip of the X chromosome of Drosophila melanogaster. Within this sequence, we predict 277 protein coding genes, of which 94 had been sequenced already in the course of studying the biology of their gene products, and examples of 12 different transposable elements. We show that an interval between bands 3A2 and 3C2, believed in the 1970s to show a correlation between the number of bands on the polytene chromosomes and the 20 genes identified by conventional genetics, is predicted to contain 45 genes from its DNA sequence. We have determined the insertion sites of P-elements from 111 mutant lines, about half of which are in a position likely to affect the expression of novel predicted genes, thus representing a resource for subsequent functional genomic analysis. We compare the European Drosophila Genome Project sequence with the corresponding part of the independently assembled and annotated Joint Sequence determined through \"shotgun\" sequencing. Discounting differences in the distribution of known transposable elements between the strains sequenced in the two projects, we detected three major sequence differences, two of which are probably explained by errors in assembly; the origin of the third major difference is unclear. In addition there are eight sequence gaps within the Joint Sequence. At least six of these eight gaps are likely to be sites of transposable elements; the other two are complex. Of the 275 genes in common to both projects, 60% are identical within 1% of their predicted amino-acid sequence and 31% show minor differences such as in choice of translation initiation or termination codons; the remaining 9% show major differences in interpretation.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1038/nmeth.3802",
+    "openalex_id": "https://openalex.org/W26999001",
+    "pmid": null,
+    "title": "Ação do suco das folhas de \"Babosa\" (Aloe arborescens mill.) sobre a espermatogênese",
+    "year": 2001,
+    "abstract": "Identifying microbial strains and characterizing their functional potential is essential for pathogen discovery, epidemiology and population genomics. We present pangenome-based phylogenomic analysis (PanPhlAn; http://segatalab.cibio.unitn.it/tools/panphlan), a tool that uses metagenomic data to achieve strain-level microbial profiling resolution. PanPhlAn recognized outbreak strains, produced the largest strain-level population genomic study of human-associated bacteria and, in combination with metatranscriptomics, profiled the transcriptional activity of strains in complex communities.",
+    "source": "openalex",
+    "screening_status": "included"
+  }
+]

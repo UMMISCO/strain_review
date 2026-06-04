@@ -1,0 +1,492 @@
+[
+  {
+    "doi": "10.1038/nature23889",
+    "openalex_id": "https://openalex.org/W2756958651",
+    "pmid": null,
+    "title": "Strains, functions and dynamics in the expanded Human Microbiome Project",
+    "year": 2017,
+    "abstract": "The characterization of baseline microbial and functional diversity in the human microbiome has enabled studies of microbiome-related disease, diversity, biogeography, and molecular function. The National Institutes of Health Human Microbiome Project has provided one of the broadest such characterizations so far. Here we introduce a second wave of data from the study, comprising 1,631 new metagenomes (2,355 total) targeting diverse body sites with multiple time points in 265 individuals. We applied updated profiling and assembly methods to provide new characterizations of microbiome personalization. Strain identification revealed subspecies clades specific to body sites; it also quantified species with phylogenetic diversity under-represented in isolate genomes. Body-wide functional profiling classified pathways into universal, human-enriched, and body site-enriched subsets. Finally, temporal analysis decomposed microbial variation into rapidly variable, moderately variable, and stable subsets. This study furthers our knowledge of baseline human microbial diversity and enables an understanding of personalized microbiome function and dynamics.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1186/s40168-017-0271-9",
+    "openalex_id": "https://openalex.org/W2612729422",
+    "pmid": null,
+    "title": "Uncovering the trimethylamine-producing bacteria of the human gut microbiota",
+    "year": 2017,
+    "abstract": "BACKGROUND: Trimethylamine (TMA), produced by the gut microbiota from dietary quaternary amines (mainly choline and carnitine), is associated with atherosclerosis and severe cardiovascular disease. Currently, little information on the composition of TMA producers in the gut is available due to their low abundance and the requirement of specific functional-based detection methods as many taxa show disparate abilities to produce that compound. RESULTS: In order to examine the TMA-forming potential of microbial communities, we established databases for the key genes of the main TMA-synthesis pathways, encoding choline TMA-lyase (cutC) and carnitine oxygenase (cntA), using a multi-level screening approach on 67,134 genomes revealing 1107 and 6738 candidates to exhibit cutC and cntA, respectively. Gene-targeted assays enumerating the TMA-producing community by quantitative PCR and characterizing its composition via Illumina sequencing were developed and applied on human fecal samples (n = 50) where all samples contained potential TMA producers (cutC was detected in all individuals, whereas only 26% harbored cntA) constituting, however, only a minor part of the total community (below 1% in most samples). Obtained cutC amplicons were associated with various taxa, in particular with Clostridium XIVa strains and Eubacterium sp. strain AB3007, though a bulk of sequences displayed low nucleotide identities to references (average 86% ± 7%) indicating that key human TMA producers are yet to be isolated. Co-occurrence analysis revealed specific groups governing the community structure of cutC-exhibiting taxa across samples. CntA amplicons displayed high identities (~99%) to Gammaproteobacteria-derived references, primarily from Escherichia coli. Metagenomic analysis of samples provided by the Human Microbiome Project (n = 154) confirmed the abundance patterns as well as overall taxonomic compositions obtained with our assays, though at much lower resolution, whereas 16S ribosomal RNA gene sequence analysis could not adequately uncover the TMA-producing potential. CONCLUSIONS: In this study, we developed a diagnostic framework that enabled the quantification and comprehensive characterization of the TMA-producing potential in human fecal samples. The key players were identified, and together with predictions on their environmental niches using functional genomics on most closely related reference strains, we provide crucial information for the development of specific treatment strategies to restrain TMA producers and limit their proliferation.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1186/s13059-017-1309-9",
+    "openalex_id": "https://openalex.org/W2760526698",
+    "pmid": null,
+    "title": "DESMAN: a new tool for de novo extraction of strains from metagenomes",
+    "year": 2017,
+    "abstract": "We introduce DESMAN for De novo Extraction of Strains from Metagenomes. Large multi-sample metagenomes are being generated but strain variation results in fragmentary co-assemblies. Current algorithms can bin contigs into metagenome-assembled genomes but are unable to resolve strain-level variation. DESMAN identifies variants in core genes and uses co-occurrence across samples to link variants into haplotypes and abundance profiles. These are then searched for against non-core genes to determine the accessory genome of each strain. We validated DESMAN on a complex 50-species 210-genome 96-sample synthetic mock data set and then applied it to the Tara Oceans microbiome.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1371/journal.pone.0182392",
+    "openalex_id": "https://openalex.org/W2740131984",
+    "pmid": null,
+    "title": "metaSNV: A tool for metagenomic strain level analysis",
+    "year": 2017,
+    "abstract": "We present metaSNV, a tool for single nucleotide variant (SNV) analysis in metagenomic samples, capable of comparing populations of thousands of bacterial and archaeal species. The tool uses as input nucleotide sequence alignments to reference genomes in standard SAM/BAM format, performs SNV calling for individual samples and across the whole data set, and generates various statistics for individual species including allele frequencies and nucleotide diversity per sample as well as distances and fixation indices across samples. Using published data from 676 metagenomic samples of different sites in the oral cavity, we show that the results of metaSNV are comparable to those of MIDAS, an alternative implementation for metagenomic SNV analysis, while data processing is faster and has a smaller storage footprint. Moreover, we implement a set of distance measures that allow the comparison of genomic variation across metagenomic samples and delineate sample-specific variants to enable the tracking of specific strain populations over time. The implementation of metaSNV is available at: http://metasnv.embl.de/.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1093/gigascience/gix007",
+    "openalex_id": "https://openalex.org/W2590595794",
+    "pmid": null,
+    "title": "MinION™ nanopore sequencing of environmental metagenomes: a synthetic approach",
+    "year": 2017,
+    "abstract": "Environmental metagenomic analysis is typically accomplished by assigning taxonomy and/or function from whole genome sequencing or 16S amplicon sequences. Both of these approaches are limited, however, by read length, among other technical and biological factors. A nanopore-based sequencing platform, MinION™, produces reads that are ≥1 × 104 bp in length, potentially providing for more precise assignment, thereby alleviating some of the limitations inherent in determining metagenome composition from short reads. We tested the ability of sequence data produced by MinION (R7.3 flow cells) to correctly assign taxonomy in single bacterial species runs and in three types of low-complexity synthetic communities: a mixture of DNA using equal mass from four species, a community with one relatively rare (1%) and three abundant (33% each) components, and a mixture of genomic DNA from 20 bacterial strains of staggered representation. Taxonomic composition of the low-complexity communities was assessed by analyzing the MinION sequence data with three different bioinformatic approaches: Kraken, MG-RAST, and One Codex. Results: Long read sequences generated from libraries prepared from single strains using the version 5 kit and chemistry, run on the original MinION device, yielded as few as 224 to as many as 3497 bidirectional high-quality (2D) reads with an average overall study length of 6000 bp. For the single-strain analyses, assignment of reads to the correct genus by different methods ranged from 53.1% to 99.5%, assignment to the correct species ranged from 23.9% to 99.5%, and the majority of misassigned reads were to closely related organisms. A synthetic metagenome sequenced with the same setup yielded 714 high quality 2D reads of approximately 5500 bp that were up to 98% correctly assigned to the species level. Synthetic metagenome MinION libraries generated using version 6 kit and chemistry yielded from 899 to 3497 2D reads with lengths averaging 5700 bp with up to 98% assignment accuracy at the species level. The observed community proportions for “equal” and “rare” synthetic libraries were close to the known proportions, deviating from 0.1% to 10% across all tests. For a 20-species mock community with staggered contributions, a sequencing run detected all but 3 species (each included at <0.05% of DNA in the total mixture), 91% of reads were assigned to the correct species, 93% of reads were assigned to the correct genus, and >99% of reads were assigned to the correct family. Conclusions: At the current level of output and sequence quality (just under 4 × 103 2D reads for a synthetic metagenome), MinION sequencing followed by Kraken or One Codex analysis has the potential to provide rapid and accurate metagenomic analysis where the consortium is comprised of a limited number of taxa. Important considerations noted in this study included: high sensitivity of the MinION platform to the quality of input DNA, high variability of sequencing results across libraries and flow cells, and relatively small numbers of 2D reads per analysis limit. Together, these limited detection of very rare components of the microbial consortia, and would likely limit the utility of MinION for the sequencing of high-complexity metagenomic communities where thousands of taxa are expected. Furthermore, the limitations of the currently available data analysis tools suggest there is considerable room for improvement in the analytical approaches for the characterization of microbial communities using long reads. Nevertheless, the fact that the accurate taxonomic assignment of high-quality reads generated by MinION is approaching 99.5% and, in most cases, the inferred community structure mirrors the known proportions of a synthetic mixture warrants further exploration of practical application to environmental metagenomics as the platform continues to develop and improve. With further improvement in sequence throughput and error rate reduction, this platform shows great promise for precise real-time analysis of the composition and structure of more complex microbial communities.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1038/s41467-017-02209-5",
+    "openalex_id": "https://openalex.org/W2777544090",
+    "pmid": null,
+    "title": "Strain profiling and epidemiology of bacterial species from metagenomic sequencing",
+    "year": 2017,
+    "abstract": "Microbial communities are often composed by complex mixtures of multiple strains of the same species, characterized by a wide genomic and phenotypic variability. Computational methods able to identify, quantify and classify the different strains present in a sample are essential to fully exploit the potential of metagenomic sequencing in microbial ecology, with applications that range from the epidemiology of infectious diseases to the characterization of the dynamics of microbial colonization. Here we present a computational approach that uses the available genomic data to reconstruct complex strain profiles from metagenomic sequencing, quantifying the abundances of the different strains and cataloging them according to the population structure of the species. We validate the method on synthetic data sets and apply it to the characterization of the strain distribution of several important bacterial species in real samples, showing how its application provides novel insights on the structure and complexity of the microbiota.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1093/bioinformatics/btx237",
+    "openalex_id": "https://openalex.org/W2736047874",
+    "pmid": null,
+    "title": "Abundance estimation and differential testing on strain level in metagenomics data",
+    "year": 2017,
+    "abstract": "MOTIVATION: Current metagenomics approaches allow analyzing the composition of microbial communities at high resolution. Important changes to the composition are known to even occur on strain level and to go hand in hand with changes in disease or ecological state. However, specific challenges arise for strain level analysis due to highly similar genome sequences present. Only a limited number of tools approach taxa abundance estimation beyond species level and there is a strong need for dedicated tools for strain resolution and differential abundance testing. METHODS: We present DiTASiC ( fferential axa bundance including milarity orrection) as a novel approach for quantification and differential assessment of individual taxa in metagenomics samples. We introduce a generalized linear model for the resolution of shared read counts which cause a significant bias on strain level. Further, we capture abundance estimation uncertainties, which play a crucial role in differential abundance analysis. A novel statistical framework is built, which integrates the abundance variance and infers abundance distributions for differential testing sensitive to strain level. RESULTS: As a result, we obtain highly accurate abundance estimates down to sub-strain level and enable fine-grained resolution of strain clusters. We demonstrate the relevance of read ambiguity resolution and integration of abundance uncertainties for differential analysis. Accurate detections of even small changes are achieved and false-positives are significantly reduced. Superior performance is shown on latest benchmark sets of various complexities and in comparison to existing methods. AVAILABILITY AND IMPLEMENTATION: DiTASiC code is freely available from https://rki_bioinformatics.gitlab.io/ditasic . CONTACT: renardB@rki.de. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.7554/elife.26580",
+    "openalex_id": "https://openalex.org/W2593203552",
+    "pmid": null,
+    "title": "Microfluidic-based mini-metagenomics enables discovery of novel microbial lineages from complex environmental samples",
+    "year": 2017,
+    "abstract": "Metagenomics and single-cell genomics have enabled genome discovery from unknown branches of life. However, extracting novel genomes from complex mixtures of metagenomic data can still be challenging and represents an ill-posed problem which is generally approached with ad hoc methods. Here we present a microfluidic-based mini-metagenomic method which offers a statistically rigorous approach to extract novel microbial genomes while preserving single-cell resolution. We used this approach to analyze two hot spring samples from Yellowstone National Park and extracted 29 new genomes, including three deeply branching lineages. The single-cell resolution enabled accurate quantification of genome function and abundance, down to 1% in relative abundance. Our analyses of genome level SNP distributions also revealed low to moderate environmental selection. The scale, resolution, and statistical power of microfluidic-based mini-metagenomics make it a powerful tool to dissect the genomic structure of microbial communities while effectively preserving the fundamental unit of biology, the single cell.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1038/s41467-017-02018-w",
+    "openalex_id": "https://openalex.org/W2769228004",
+    "pmid": null,
+    "title": "Strain-resolved analysis of hospital rooms and infants reveals overlap between the human and room microbiome",
+    "year": 2017,
+    "abstract": "Preterm infants exhibit different microbiome colonization patterns relative to full-term infants, and it is speculated that the hospital room environment may contribute to infant microbiome development. Here, we present a genome-resolved metagenomic study of microbial genotypes from the gastrointestinal tracts of infants and from the neonatal intensive care unit (NICU) room environment. Some strains detected in hospitalized infants also occur in sinks and on surfaces, and belong to species such as Staphylococcus epidermidis, Enterococcus faecalis, Pseudomonas aeruginosa, and Klebsiella pneumoniae, which are frequently implicated in nosocomial infection and preterm infant gut colonization. Of the 15 K. pneumoniae strains detected in the study, four were detected in both infant gut and room samples. Time series experiments showed that nearly all strains associated with infant gut colonization can be detected in the room after, and often before, detection in the gut. Thus, we conclude that a component of premature infant gut colonization is the cycle of microbial exchange between the room and the occupant.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1038/nbt.3886",
+    "openalex_id": "https://openalex.org/W2623492145",
+    "pmid": null,
+    "title": "1,003 reference genomes of bacterial and archaeal isolates expand coverage of the tree of life",
+    "year": 2017,
+    "abstract": "We present 1,003 reference genomes that were sequenced as part of the Genomic Encyclopedia of Bacteria and Archaea (GEBA) initiative, selected to maximize sequence coverage of phylogenetic space. These genomes double the number of existing type strains and expand their overall phylogenetic diversity by 25%. Comparative analyses with previously available finished and draft genomes reveal a 10.5% increase in novel protein families as a function of phylogenetic diversity. The GEBA genomes recruit 25 million previously unassigned metagenomic proteins from 4,650 samples, improving their phylogenetic and functional interpretation. We identify numerous biosynthetic clusters and experimentally validate a divergent phenazine cluster with potential new chemical structure and antimicrobial activity. This Resource is the largest single release of reference genomes to date. Bacterial and archaeal isolate sequence space is still far from saturated, and future endeavors in this direction will continue to be a valuable resource for scientific discovery.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1371/journal.pone.0176469",
+    "openalex_id": "https://openalex.org/W2610952444",
+    "pmid": null,
+    "title": "MGmapper: Reference based mapping and taxonomy annotation of metagenomics sequence reads",
+    "year": 2017,
+    "abstract": "An increasing amount of species and gene identification studies rely on the use of next generation sequence analysis of either single isolate or metagenomics samples. Several methods are available to perform taxonomic annotations and a previous metagenomics benchmark study has shown that a vast number of false positive species annotations are a problem unless thresholds or post-processing are applied to differentiate between correct and false annotations. MGmapper is a package to process raw next generation sequence data and perform reference based sequence assignment, followed by a post-processing analysis to produce reliable taxonomy annotation at species and strain level resolution. An in-vitro bacterial mock community sample comprised of 8 genuses, 11 species and 12 strains was previously used to benchmark metagenomics classification methods. After applying a post-processing filter, we obtained 100% correct taxonomy assignments at species and genus level. A sensitivity and precision at 75% was obtained for strain level annotations. A comparison between MGmapper and Kraken at species level, shows MGmapper assigns taxonomy at species level using 84.8% of the sequence reads, compared to 70.5% for Kraken and both methods identified all species with no false positives. Extensive read count statistics are provided in plain text and excel sheets for both rejected and accepted taxonomy annotations. The use of custom databases is possible for the command-line version of MGmapper, and the complete pipeline is freely available as a bitbucked package (https://bitbucket.org/genomicepidemiology/mgmapper). A web-version (https://cge.cbs.dtu.dk/services/MGmapper) provides the basic functionality for analysis of small fastq datasets.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1186/s40168-017-0234-1",
+    "openalex_id": "https://openalex.org/W2587583310",
+    "pmid": null,
+    "title": "Sputum DNA sequencing in cystic fibrosis: non-invasive access to the lung microbiome and to pathogen details",
+    "year": 2017,
+    "abstract": "BACKGROUND: Cystic fibrosis (CF) is a life-threatening genetic disorder, characterized by chronic microbial lung infections due to abnormally viscous mucus secretions within airways. The clinical management of CF typically involves regular respiratory-tract cultures in order to identify pathogens and to guide treatment. However, culture-based methods can miss atypical or slow-growing microbes. Furthermore, the isolated microbes are often not classified at the strain level due to limited taxonomic resolution. RESULTS: Here, we show that untargeted metagenomic sequencing of sputum DNA can provide valuable information beyond the possibilities of culture-based diagnosis. We sequenced the sputum of six CF patients and eleven control samples (including healthy subjects and chronic obstructive pulmonary disease patients) without prior depletion of human DNA or cell size selection, thus obtaining the most unbiased and comprehensive characterization of CF respiratory tract microbes to date. We present detailed descriptions of the CF and healthy lung microbiome, reconstruct near complete pathogen genomes, and confirm that the CF lungs consistently exhibit reduced microbial diversity. Crucially, the obtained genomic sequences enabled a detailed identification of the exact pathogen strain types, when analyzed in conjunction with existing multi-locus sequence typing databases. We also detected putative pathogenicity islands and indicators of antibiotic resistance, in good agreement with independent clinical tests. CONCLUSIONS: Unbiased sputum metagenomics provides an in-depth profile of the lung pathogen microbiome, which is complementary to and more detailed than standard culture-based reporting. Furthermore, functional and taxonomic features of the dominant pathogens, including antibiotics resistances, can be deduced-supporting accurate and non-invasive clinical diagnosis.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1038/s41598-017-06085-3",
+    "openalex_id": "https://openalex.org/W2734733035",
+    "pmid": null,
+    "title": "A genomic glance through the fog of plasticity and diversification in Pocillopora",
+    "year": 2017,
+    "abstract": "Scleractinian corals of the genus Pocillopora (Lamarck, 1816) are notoriously difficult to identify morphologically with considerable debate on the degree to which phenotypic plasticity, introgressive hybridization and incomplete lineage sorting obscure well-defined taxonomic lineages. Here, we used RAD-seq to resolve the phylogenetic relationships among seven species of Pocillopora represented by 15 coral holobiont metagenomic libraries. We found strong concordance between the coral holobiont datasets, reads that mapped to the Pocillopora damicornis (Linnaeus, 1758) transcriptome, nearly complete mitochondrial genomes, 430 unlinked high-quality SNPs shared across all Pocillopora taxa, and a conspecificity matrix of the holobiont dataset. These datasets also show strong concordance with previously published clustering of the mitochondrial clades based on the mtDNA open reading frame (ORF). We resolve seven clear monophyletic groups, with no evidence for introgressive hybridization among any but the most recently derived sister species. In contrast, ribosomal and histone datasets, which are most commonly used in coral phylogenies to date, were less informative and contradictory to these other datasets. These data indicate that extant Pocillopora species diversified from a common ancestral lineage within the last ~3 million years. Key to this evolutionary success story may be the high phenotypic plasticity exhibited by Pocillopora species.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1038/s41598-017-00216-6",
+    "openalex_id": "https://openalex.org/W2595821923",
+    "pmid": null,
+    "title": "Acclimation of a low iron adapted Ostreococcus strain to iron limitation through cell biomass lowering",
+    "year": 2017,
+    "abstract": "Iron is an essential micronutrient involved in many biological processes and is often limiting for primary production in large regions of the World Ocean. Metagenomic and physiological studies have identified clades or ecotypes of marine phytoplankton that are specialized in iron depleted ecological niches. Although less studied, eukaryotic picophytoplankton does contribute significantly to primary production and carbon transfer to higher trophic levels. In particular, metagenomic studies of the green picoalga Ostreococcus have revealed the occurrence of two main clades distributed along coast-offshore gradients, suggesting niche partitioning in different nutrient regimes. Here, we present a study of the response to iron limitation of four Ostreococcus strains isolated from contrasted environments. Whereas the strains isolated in nutrient-rich waters showed high iron requirements, the oceanic strains could cope with lower iron concentrations. The RCC802 strain, in particular, was able to maintain high growth rate at low iron levels. Together physiological and transcriptomic data indicate that the competitiveness of RCC802 under iron limitation is related to a lowering of iron needs though a reduction of the photosynthetic machinery and of protein content, rather than to cell size reduction. Our results overall suggest that iron is one of the factors driving the differentiation of physiologically specialized Ostreococcus strains in the ocean.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1371/journal.pone.0184505",
+    "openalex_id": "https://openalex.org/W2750792125",
+    "pmid": null,
+    "title": "Assigning ecological roles to the populations belonging to a phenanthrene-degrading bacterial consortium using omic approaches",
+    "year": 2017,
+    "abstract": "The present study describes the behavior of a natural phenanthrene-degrading consortium (CON), a synthetic consortium (constructed with isolated strains from CON) and an isolated strain form CON (Sphingobium sp. AM) in phenanthrene cultures to understand the interactions among the microorganisms present in the natural consortium during phenanthrene degradation as a sole carbon and energy source in liquid cultures. In the contaminant degradation assay, the defined consortium not only achieved a major phenanthrene degradation percentage (> 95%) but also showed a more efficient elimination of the intermediate metabolite. The opposite behavior occurred in the CON culture where the lowest phenanthrene degradation and the highest HNA accumulation were observed, which suggests the presence of positive and also negative interaction in CON. To consider the uncultured bacteria present in CON, a metagenomic library was constructed with total CON DNA. One of the resulting scaffolds (S1P3) was affiliated with the Betaproteobacteria class and resulted in a significant similarity with a genome fragment from Burkholderia sp. HB1 chromosome 1. A complete gene cluster, which is related to one of the lower pathways (meta-cleavage of catechol) involved in PAH degradation (ORF 31-43), mobile genetic elements and associated proteins, was found. These results suggest the presence of at least one other microorganism in CON besides Sphingobium sp. AM, which is capable of degrading PAH through the meta-cleavage pathway. Burkholderiales order was further found, along with Sphingomonadales order, by a metaproteomic approach, which indicated that both orders were metabolically active in CON. Our results show the presence of negative interactions between bacterial populations found in a natural consortium selected by enrichment techniques; moreover, the synthetic syntrophic processing chain with only one microorganism with the capability of degrading phenanthrene was more efficient in contaminant and intermediate metabolite degradation than a generalist strain (Sphingobium sp. AM).",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.7490/f1000research.1114648.1",
+    "openalex_id": "https://openalex.org/W2951265257",
+    "pmid": null,
+    "title": "Abundance-based reconstitution of microbial pan-genomes from whole-metagenome shotgun sequencing data",
+    "year": 2017,
+    "abstract": "Analysis toolkits for whole-metagenome shotgun sequencing data achieved strain-level characterization of complex microbial communities by capturing intra-species gene content variation. Yet, these tools are hampered by the extent of reference genomes that are far from covering all microbial variability, as many species are still not sequenced or have only few strains available. Binning co-abundant genes obtained from de novo assembly is a powerful reference-free technique for discovering and reconstituting gene repertoire of microbial species. While current methods accurately identify species core genes, they miss many accessory genes or split them in small separated clusters. We introduce MSPminer, a computationally efficient software tool that reconstitutes Metagenomic Species Pan-genomes (MSPs) by binning co-abundant genes across large-scale metagenomic datasets. MSPminer relies on a new robust measure for grouping not only species core genes but accessory genes also. In MSPs, an empirical classifier distinguishes core from accessory and shared genes. We applied MSPminer to the largest publicly available gene abundance table which is composed of 9.9M genes quantified in 1 267 stool samples. We show that MSPminer successfully reconstitutes in a matter of several hours gene repertoire of > 1600 microbial species (some hitherto unknown) and detects many more accessory genes than existing tools. By compiling the information from thousands of samples, species gene content variability is better accounted for and their quantification is subsequently more precise.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1093/nar/gkx574",
+    "openalex_id": "https://openalex.org/W2952659204",
+    "pmid": null,
+    "title": "A massively parallel strategy for STR marker development, capture, and genotyping",
+    "year": 2017,
+    "abstract": "Short tandem repeat (STR) variants are highly polymorphic markers that facilitate powerful population genetic analyses. STRs are especially valuable in conservation and ecological genetic research, yielding detailed information on population structure and short-term demographic fluctuations. Massively parallel sequencing has not previously been leveraged for scalable, efficient STR recovery. Here, we present a pipeline for developing STR markers directly from high-throughput shotgun sequencing data without a reference genome, and an approach for highly parallel target STR recovery. We employed our approach to capture a panel of 5000 STRs from a test group of diademed sifakas (Propithecus diadema, n = 3), endangered Malagasy rainforest lemurs, and we report extremely efficient recovery of targeted loci-97.3-99.6% of STRs characterized with ≥10x non-redundant sequence coverage. We then tested our STR capture strategy on P. diadema fecal DNA, and report robust initial results and suggestions for future implementations. In addition to STR targets, this approach also generates large, genome-wide single nucleotide polymorphism (SNP) panels from flanking regions. Our method provides a cost-effective and scalable solution for rapid recovery of large STR and SNP datasets in any species without needing a reference genome, and can be used even with suboptimal DNA more easily acquired in conservation and ecological studies.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1109/bibm.2017.8217942",
+    "openalex_id": "https://openalex.org/W2775597185",
+    "pmid": null,
+    "title": "When technology meets technology: Retrained ‘Inception V3’ classifier for NGS based pathogen detection",
+    "year": 2017,
+    "abstract": "Accurate characterization of pathogenic microbes that may be present in food or clinical samples is essential in the design of appropriate intervention strategies. Inherent genomic patterns (codon-biases and rate of evolution) do simplify the classification of microbes at most taxonomic levels (genus and above), but mostly blur classification at Species/Strain levels. Hence, their classification at these finer taxonomic levels requires high-resolution genomic-data that provide SNP (Single Nucleotide Polymorphism) level precision. Existing classification methods involve either targeted amplification of sero-specific genes (serotyping and MLST) or sequencing of the entire microbial genome, both of which require extra time and resources. We present a computational approach, which harnesses the power of the metagenomic NGS-data and object-detection abilities of Convolutional Neural Networks (CNN)(Inception V3), for precise classification of pathogens by converting genomic-data (NGS-reads) into images (nucleotide-by-color). A small scale retraining (<;50 images/class) of `Inception V3' resulted in a classifier with 100% and 96% validation and test accuracies, respectively, when classifying pathogens such as Campylobacter coli/jejuni and Escherichia coli (O157:H7 and Non O157-STECs). We aim to extend this protocol to the detection of several microbes (multiple-objects) in a metagenomic image (genomic image of an entire microbial community).",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1371/journal.pone.0181491",
+    "openalex_id": "https://openalex.org/W2737364234",
+    "pmid": null,
+    "title": "Assessing intragenomic variation of the internal transcribed spacer two: Adapting the Illumina metagenomics protocol",
+    "year": 2017,
+    "abstract": "Primary and secondary structural data from the internal transcribed spacer two (ITS2) have been used extensively for diversity studies of many different eukaryotic organisms, including the green algae. Ease of amplification is due, at least in part, to the fact that ITS2 is part of the tandemly-repeated rRNA array. The potential confounding influence of intragenomic variability has yet to be addressed except in a few organisms. Moreover, few of the assessments of intragenomic variation have taken advantage of the deep sequencing capacity of sequence-by-synthesis protocols. We present results from our adaptation of the 16S Metagenomics Sequencing Library Preparation/Illumina protocol for deep sequencing of the ITS2 genes in selected isolates of the green algal genus, Haematococcus. Deep sequencing yielded from just under 20,000 to more than 500,000 merged reads, outpacing results from recent pyrosequencing efforts. Furthermore, a conservative evaluation of these data revealed a range of three to six ITS2 sequence haplotypes (defined as unique sets of nucleotide polymorphisms) across the taxon sampling. The frequency of the dominant haplotype ranged from 0.35 to 0.98. In all but two cases, the haplotype with the greatest frequency corresponded to a sequence obtained by the Sanger method using PCR templates. Our data also show that results from the sequencing-by-synthesis approach are reproducible. In addition to advancing our understanding of ribosomal RNA variation, the results of this investigation will allow us to begin testing hypotheses regarding the maintenance of homogeneity across multi-copy genes.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1038/s41598-017-15729-3",
+    "openalex_id": "https://openalex.org/W2767531113",
+    "pmid": null,
+    "title": "SaccharomycesIDentifier, SID: strain-level analysis of Saccharomyces cerevisiae populations by using microsatellite meta-patterns",
+    "year": 2017,
+    "abstract": "Saccharomyces cerevisiae is a common yeast with several applications, among which the most ancient is winemaking. Because individuals belonging to this species show a wide genetic and phenotypic variability, the possibility to identify the strains driving fermentation is pivotal when aiming at stable and palatable products. Metagenomic sequencing is increasingly used to decipher the fungal populations present in complex samples such as musts. However, it does not provide information at the strain level. Microsatellites are commonly used to describe the genotype of single strains. Here we developed a population-level microsatellite profiling approach, SID (Saccharomyces cerevisiae IDentifier), to identify the strains present in complex environmental samples. We optimized and assessed the performances of the analytical procedure on patterns generated in silico by computationally pooling Saccharomyces cerevisiae microsatellite profiles, and on samples obtained by pooling DNA of different strains, proving its ability to characterize real samples of grape wine fermentations. SID showed clear differences among S. cerevisiae populations in grape fermentation samples, identifying strains that are likely composing the populations and highlighting the impact of the inoculation of selected exogenous strains on natural strains. This tool can be successfully exploited to identify S. cerevisiae strains in any kind of complex samples.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.5455/egyjebb.20170313075413",
+    "openalex_id": "https://openalex.org/W2603273021",
+    "pmid": null,
+    "title": "Screening of Hydrolytic Extremozymes in Haloalkaliphilic Archaea by Culture and Molecular-based Methods",
+    "year": 2017,
+    "abstract": "Exploring of extremophilicArchaeaand their enzymes had great significance to biocatalysis. Enzymes produced by Archaea allow improvement in multiple sectors of industry. They can help reduce the quantity of waste energy and material consumption, thus making the technology more environmentallyfriendly. This study aimed to screen hydrolytic extremozymes in different Soda LakesofWadi Al-Natrun, Egypt, by enzymatic agar-plate assays and molecular-based methods. Five hundred and thirty-fivehaloalkaliphilicarchaeal strains isolated from different Soda Lakes were screened for production of protease, amylase, pectinase, chitinase, cellulase, lipase and esterase at pH 10 and 25% NaCl (w/v). Furthermore, metagenomic DNA was extracted from water sample of Ga\\'ar Lake and constructed library were sequenced to identify the genes encoding target enzymes by using illumina Hiseq2000 system. By enzymatic agar-plate assay, all tested strains showed potential production of extracellular enzymes, a total of 39.4% of screened strains produced protease, 27.1% showed amylase activity, 25.9 % for lipase and 7.4% displayed cellulase activity, but none of tested strains produced chitinase or pectinase. While, by shotgun metagenomic technique, all genes encoding metabolically active hydrolytic enzymes studied were detected in water sample of Ga\\'ar Soda Lake.Metagenome-derived DNA libraries have focused on many classes of enzymes, among these hydrolytic enzymes were prominent. The results of both methods indicated that these soda lakes are prosperous with commercially valuable enzymes.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1007/s12686-017-0699-z",
+    "openalex_id": "https://openalex.org/W4254158236",
+    "pmid": null,
+    "title": "Rapid and effective isolation of candidate sequences for development of microsatellite markers in 30 fish species by using kit-based target capture and multiplexed parallel sequencing",
+    "year": 2017,
+    "abstract": "Recent advances in next-generation sequencing (NGS) technology have accelerated the development of microsatellite markers for wildlife conservation genetics. Although the discovery of microsatellite-containing sequences based on NGS is more efficient with sequencing of a microsatellite-enriched library than with whole-genome shotgun sequencing, the process of constructing a microsatellite-enriched library is somewhat complicated. Therefore, many researchers prefer to use external services for the microsatellite-enrichment, which requires more time. To facilitate the rapid and effective development of novel microsatellite markers, we attempted to simplify the process of constructing a microsatellite-enriched library for multiplexed parallel sequencing. To capture microsatellite-containing sequences, we applied an easy-to-use commercially available kit for the hybridization and wash steps. After preparing shotgun libraries of 30 fish species for NGS, we captured microsatellite-containing DNA fragments directly from the shotgun libraries by using the commercially available kit. Next, three runs of multiplexed parallel sequencing were conducted on the 454 GS Junior platform. The resulting sequences for each species included high proportions of microsatellite-containing sequences (from 46 to 79%). Thus, sufficient numbers of primer sets, ranging from 1029 to 6606, were effectively designed for each species. Microsatellite capture and sequencing were completed in about a week, so the time required was substantially reduced. To validate the effectiveness of our strategy, we screened 44 potential primer sets designed for ayu (Plecoglossus altivelis). The results of polymorphisms revealed that allelic variability at 23 markers will be useful for studying population structure. These results prove the effectiveness of our improved approach for microsatellite marker development.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.30970/vlubs.2017.75.07",
+    "openalex_id": "https://openalex.org/W2909536987",
+    "pmid": null,
+    "title": "PECULIARITIES OF codon CONTEXT AND SUBSTITUTION WITHIN STREPTOMYCETE GENOMES",
+    "year": 2017,
+    "abstract": "Actinobacteria of genus Streptomyces attract great interest of researchers. Their genomes encode cryptic gene clusters for as-yet-unknown antibiotics; heterologous expression of metagenomic libraries in model Streptomyces strains allow to discover new classes of compounds. However, it is crucial to understand the rules that govern codon usage in streptomycete genes, if we are to maximize the chances and level of expression of foreign genes in Streptomyces . In this study we addressed two questions related to codon usage in streptomycete genomes. First, we explored if there are patterns of dicodon usage in Streptomyces . Second, we searched for significant differences in patterns of codon substitution in different families of orthologous genes at different phylogenetic depth and degree of essentiality. To this end, we revealed several codon context rules, which are mainly associated with anomalous frequency of G/C downstream of C-ending codons. We developed a new bioinformatics tool, based on previously described bubble plot approach, allowing matrix-like visualization of codon substitution patterns in the dataset. Using this tool, we show that transcriptional factors of AdpA family carry significant fraction of nonsynonymous substitutions, although changes in its pattern for different actinobacterial orders (and as compared to Streptomycetales ) do not follow simple rules.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1109/bibm.2017.8217673",
+    "openalex_id": "https://openalex.org/W2771920838",
+    "pmid": null,
+    "title": "Signature-based clustering for analysis of the wound microbiome",
+    "year": 2017,
+    "abstract": "Chronic wounds present a significant risk to the patient and a substantial drain on health budgets, with the problem likely to worsen markedly with increased incidence of type II diabetes. The wound fluid microbiome is known to influence wound healing outcomes, but is poorly characterised. Next Generation Sequencing approaches yield abundant data from wound samples, but progress in understanding these microbial communities may be hampered by the speed of existing analysis pipelines and limitations on coverage by 16S databases. This paper presents SigClust, a novel clustering method based on binary signatures derived from sequence reads. SigClust yields superior cluster coherence and separation of metagenomic read data in timeframes substantially reduced from those of alternative methods. We demonstrate its utility in the wound context on a preliminary set of labelled patient data. We show how a time course analysis based on tracking the dominant clusters over successive wound samples can identify markers of both successful wound healing and wounds refractory to treatment. Clusters prominent in these analyses are found to correspond to bacterial species known to be implicated as a determinant of wound outcomes, notably a number of strains of Staphylococcus aureus. The clusters obtained rapidly via SigClust support improved understanding of the wound microbiome without direct reliance on a reference database, offering the promise of a SigClust-based pipeline for wound analysis and prediction, and potentially novel methods for wound treatment and management.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.7717/peerj-cs.117",
+    "openalex_id": "https://openalex.org/W2567609753",
+    "pmid": null,
+    "title": "A probabilistic model to recover individual genomes from metagenomes",
+    "year": 2017,
+    "abstract": "Shotgun metagenomics of microbial communities reveal information about strains of relevance for applications in medicine, biotechnology and ecology. Recovering their genomes is a crucial but very challenging step due to the complexity of the underlying biological system and technical factors. Microbial communities are heterogeneous, with oftentimes hundreds of present genomes deriving from different species or strains, all at varying abundances and with different degrees of similarity to each other and reference data. We present a versatile probabilistic model for genome recovery and analysis, which aggregates three types of information that are commonly used for genome recovery from metagenomes. As potential applications we showcase metagenome contig classification, genome sample enrichment and genome bin comparisons. The open source implementation MGLEX is available via the Python Package Index and on GitHub and can be embedded into metagenome analysis workflows and programs.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.5524/100278",
+    "openalex_id": "https://openalex.org/W2586999021",
+    "pmid": null,
+    "title": "Supporting data for \"MinION nanopore sequencing of environmental metagenomes: a synthetic approach\"",
+    "year": 2017,
+    "abstract": "Environmental metagenomic analysis is typically accomplished by assigning taxonomy and/or function from whole genome sequencing (WGS) or 16S amplicon sequences. Both of these approaches are limited by read length and other technical and biological factors. A nanopore-based sequencing platform, MinION, produces reads that are 10000 bp in length, potentially providing for more precise assignment, thereby alleviating some of the limitations inherent in determining metagenome composition from short reads. We tested the ability of sequence data produced by MinION (R7.3 flow cells) to correctly assign taxonomy in single bacterial species runs and in three types of low complexity synthetic communities: a mixture of DNA using equal mass from four species, a community with one relatively rare (1%) and three abundant (33% each) components, and a mixture of genomic DNA from 20 bacterial strains of staggered representation. Taxonomic composition of the low-complexity communities was assessed by analyzing the MinION sequence data with three different bioinformatic approaches: Kraken, MG-RAST, and One Codex. Long read sequences generated from libraries prepared from single strains using the SQKMAP005 kit and chemistry, run on the original MinION device, yielded as few as 224 to as many as 3,497 bidirectional high-quality (2D) reads with an average overall study length of 6,000 bp. For the single-strain analyses, assignment of reads to the correct genus by different methods ranged from 53.1% to 99.5%, assignment to the correct species ranged from 23.9% to 99.5%, and the majority of mis-assigned reads were to closely related organisms. A synthetic metagenome sequenced with the same setup yielded 714 high quality 2D reads of approximately 5,500 bp that were up to 98% correctly assigned to the species level. Synthetic metagenomes from MinION libraries generated using the SQKMAP006 kit and chemistry yielded 899-3,497 2D reads with lengths averaging 5,700 bp with up to 98% assignment accuracy at the species-level. The observed community proportions for equal and rare synthetic libraries were close to the known proportions, deviating from 0.1 10% across all tests. For a 20-species mock community with staggered contributions, a sequencing run detected all but 3 species (each included at &lt;0.05% of DNA in the total mixture); 91% of reads were assigned to the correct species, 93% of reads were assigned to the correct genus, and &gt;99% of reads were assigned to the correct family.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.14748/ssp.v4i1.3992",
+    "openalex_id": "https://openalex.org/W3134211238",
+    "pmid": null,
+    "title": "A NOVEL PLATFORM FOR TAXONOMIC AND FUNCTIONAL PROFILING OF THE GUT MICROBIOME",
+    "year": 2017,
+    "abstract": "The advent of metagenomic approaches revolutionized our understanding of the role of gut microbial communities and their interactions with the host. However, due to the dominant perception that the majority of bacteria are unculturable, their functional and phenotypic characteristics remain unknown. To address this problem, we developed a novel platform for high-throughput specific phenotypic selection of environmental microbial strains and communities. We collected samples from gastrointestinal tract of the herbivorous fish Kyphosus sydneyanus, which is a hindgut fermenter. Applying the two main approaches, 16S ribosomal RNA gene amplicons and shotgun metagenomics, we profiled the taxonomic composition and functional diversity of the microbial species and compared the ones presented in the original samples to those that grew in the lab. A total of 96 strains were isolated, representing 52 novel species from 10 families belonging to the phyla Firmicutes, Bacteroidetes, Actinobacteria and Proteobacteria In addition, of the 52 species cultured, 47 were strict anaerobes. The metabolic analysis also revealed that the variance in dietary algae, may influence the gut microbiota, due to the difference in nutritional composition between algal groups. In conclusion, our approach enables not only the large-scale culturing and phenotyping of novel microbial species but also unlocks the fish intestinal microbiota for metabolic capabilities. The potential application of seaweed degrading microbes for fishmeal protein production will be discussed. Acknowledgements :  New Zealand Government Funding",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "pmid": "28671549",
+    "doi": "10.7554/elife.24836",
+    "title": "Minimal-assumption inference from population-genomic data.",
+    "year": 2017,
+    "abstract": "Samples of multiple complete genome sequences contain vast amounts of information about the evolutionary history of populations, much of it in the associations among polymorphisms at different loci. We introduce a method, Minimal-Assumption Genomic Inference of Coalescence (MAGIC), that reconstructs key features of the evolutionary history, including the distribution of coalescence times, by integrating information across genomic length scales without using an explicit model of coalescence or recombination, allowing it to analyze arbitrarily large samples without phasing while making no assumptions about ancestral structure, linked selection, or gene conversion. Using simulated data, we show that the performance of MAGIC is comparable to that of PSMC' even on single diploid samples generated with standard coalescent and recombination models. Applying MAGIC to a sample of human genomes reveals evidence of non-demographic factors driving coalescence.",
+    "source": "pubmed_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
+    "pmid": "27933521",
+    "doi": "10.1007/978-1-4939-6427-7_4",
+    "title": "GeneNetwork: A Toolbox for Systems Genetics.",
+    "year": 2017,
+    "abstract": "The goal of systems genetics is to understand the impact of genetic variation across all levels of biological organization, from mRNAs, proteins, and metabolites, to higher-order physiological and behavioral traits. This approach requires the accumulation and integration of many types of data, and also requires the use of many types of statistical tools to extract relevant patterns of covariation and causal relations as a function of genetics, environment, stage, and treatment. In this protocol we explain how to use the GeneNetwork web service, a powerful and free online resource for systems genetics. We provide workflows and methods to navigate massive multiscalar data sets and we explain how to use an extensive systems genetics toolkit for analysis and synthesis. Finally, we provide two detailed case studies that take advantage of human and mouse cohorts to evaluate linkage between gene variants, addiction, and aging.",
+    "source": "pubmed_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
+    "pmid": "28817927",
+    "doi": "10.1093/femsle/fnx155",
+    "title": "Identification of biosynthetic gene clusters from metagenomic libraries using PPTase complementation in a Streptomyces host.",
+    "year": 2017,
+    "abstract": "The majority of environmental bacteria are not readily cultured in the lab, leaving the natural products they make inaccessible using culture-dependent discovery methods. Cloning and heterologous expression of DNA extracted from environmental samples (environmental DNA, eDNA) provides a means of circumventing this discovery bottleneck. To facilitate the identification of clones containing biosynthetic gene clusters, we developed a model heterologous expression reporter strain Streptomyces albus::bpsA ΔPPTase. This strain carries a 4΄-phosphopantetheinyl transferase (PPTase)-dependent blue pigment synthase A gene, bpsA, in a PPTase deletion background. eDNA clones that express a functional PPTase restore production of the blue pigment, indigoidine. As PPTase genes often occur in biosynthetic gene clusters (BGCs), indigoidine production can be used to identify eDNA clones containing BGCs. We screened a soil eDNA library hosted in S. albus::bpsA ΔPPTase and identified clones containing non-ribosomal peptide synthetase (NRPS), polyketide synthase (PKS) and mixed NRPS/PKS biosynthetic gene clusters. One NRPS gene cluster was shown to confer the production of myxochelin A to S. albus::bpsA ΔPPTase.",
+    "source": "pubmed_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
+    "pmid": "28625983",
+    "doi": "10.1128/aem.01144-17",
+    "title": "Strain-Level Metagenomic Analysis of the Fermented Dairy Beverage Nunu Highlights Potential Food Safety Risks.",
+    "year": 2017,
+    "abstract": "The rapid detection of pathogenic strains in food products is essential for the prevention of disease outbreaks. It has already been demonstrated that whole-metagenome shotgun sequencing can be used to detect pathogens in food but, until recently, strain-level detection of pathogens has relied on whole-metagenome assembly, which is a computationally demanding process. Here we demonstrated that three short-read-alignment-based methods, i.e., MetaMLST, PanPhlAn, and StrainPhlAn, could accurately and rapidly identify pathogenic strains in spinach metagenomes that had been intentionally spiked with Shiga toxin-producing Escherichia coli in a previous study. Subsequently, we employed the methods, in combination with other metagenomics approaches, to assess the safety of nunu, a traditional Ghanaian fermented milk product that is produced by the spontaneous fermentation of raw cow milk. We showed that nunu samples were frequently contaminated with bacteria associated with the bovine gut and, worryingly, we detected putatively pathogenic E. coli and Klebsiella pneumoniae strains in a subset of nunu samples. Ultimately, our work establishes that short-read-alignment-based bioinformatics approaches are suitable food safety tools, and we describe a real-life example of their utilization.IMPORTANCE Foodborne pathogens are responsible for millions of illnesses each year. Here we demonstrate that short-read-alignment-based bioinformatics tools can accurately and rapidly detect pathogenic strains in food products by using shotgun metagenomics data. The methods used here are considerably faster than both traditional culturing methods and alternative bioinformatics approaches that rely on metagenome assembly; therefore, they can potentially be used for more high-throughput food safety testing. Overall, our results suggest that whole-metagenome sequencing can be used as a practical food safety tool to prevent diseases or to link outbreaks to specific food products.",
+    "source": "pubmed_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
+    "pmid": "28167665",
+    "doi": "10.1101/gr.216242.116",
+    "title": "Microbial strain-level population structure and genetic diversity from metagenomes.",
+    "year": 2017,
+    "abstract": "Among the human health conditions linked to microbial communities, phenotypes are often associated with only a subset of strains within causal microbial groups. Although it has been critical for decades in microbial physiology to characterize individual strains, this has been challenging when using culture-independent high-throughput metagenomics. We introduce StrainPhlAn, a novel metagenomic strain identification approach, and apply it to characterize the genetic structure of thousands of strains from more than 125 species in more than 1500 gut metagenomes drawn from populations spanning North and South American, European, Asian, and African countries. The method relies on per-sample dominant sequence variant reconstruction within species-specific marker genes. It identified primarily subject-specific strain variants (<5% inter-subject strain sharing), and we determined that a single strain typically dominated each species and was retained over time (for >70% of species). Microbial population structure was correlated in several distinct ways with the geographic structure of the host population. In some cases, discrete subspecies (e.g., for Eubacterium rectale and Prevotella copri) or continuous microbial genetic variations (e.g., for Faecalibacterium prausnitzii) were associated with geographically distinct human populations, whereas few strains occurred in multiple unrelated cohorts. We further estimated the genetic variability of gut microbes, with Bacteroides species appearing remarkably consistent (0.45% median number of nucleotide variants between strains), whereas P. copri was among the most plastic gut colonizers. We thus characterize here the population genetics of previously inaccessible intestinal microbes, providing a comprehensive strain-level genetic overview of the gut microbial diversity.",
+    "source": "pubmed_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
+    "pmid": "28209833",
+    "doi": "10.1128/genomea.01646-16",
+    "title": "Metagenome-Assembled Draft Genome Sequence of a Novel Microbial Stenotrophomonas maltophilia Strain Isolated from Caenorhabditisremanei Tissue.",
+    "year": 2017,
+    "abstract": "Stenotrophomonas maltophilia is a Gram-negative aerobic bacterium and emerging nosocomial pathogen. Here, we present a draft genome sequence for an S. maltophilia strain assembled from a metagenomic DNA extract isolated from a laboratory stock of the nematode worm Caenorhabditis remanei.",
+    "source": "pubmed_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
+    "pmid": "28383661",
+    "doi": "10.1093/molbev/msx110",
+    "title": "PopNet: A Markov Clustering Approach to Study Population Genetic Structure.",
+    "year": 2017,
+    "abstract": "With the advent of low cost, high-throughput genome sequencing technology, population genomic data sets are being generated for hundreds of species of pathogenic, industrial, and agricultural importance. The challenge is how best to analyze and visually display these complex data sets to yield intuitive representations capable of capturing complex evolutionary relationships. Here we present PopNet, a novel computational method that identifies regions of shared ancestry in the chromosomes of related strains through clustering patterns of genetic variation. These relationships are subsequently visualized within a network by a novel implementation of chromosome painting. We apply PopNet to three diverse populations that feature differential rates of recombination and demonstrate its ability to capture evolutionary relationships as well as associate traits to specific loci. Compared with existing tools, PopNet provides substantial advances by both removing the need to predefine a single reference genome that can bias interpretation of population structure, as well as its ability to visualize multiple evolutionary relationships, such as recombination events and shared ancestry, across hundreds of strains.",
+    "source": "pubmed_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
+    "pmid": "28439479",
+    "doi": "10.3732/apps.1700008",
+    "title": "Simple sequence repeat markers for kānuka (Kunzea spp.; Myrtaceae) present in New Zealand.",
+    "year": 2017,
+    "abstract": "PREMISE OF THE STUDY: We developed simple sequence repeat (SSR) markers to facilitate population genetic studies on kānuka (Kunzea spp.; Myrtaceae). METHODS AND RESULTS: A shotgun sequencing library was constructed from leaf material of K. robusta using a Roche 454 Junior sequencer, and a total of 3174 putative SSR regions were identified. Sixteen polymorphic markers were optimized for multiplex PCR on 10 endemic New Zealand Kunzea species. Each of these loci cross-amplified in all tested species. The amplified di-, tri-, and pentanucleotide repeats resulted in eight to 24 alleles per locus for a total of 220 specimens. The mean observed and expected heterozygosity per locus ranged from 0.18 to 0.77 and 0.33 to 0.82, respectively. CONCLUSIONS: The SSR markers we produced are valuable for phylogenetic and population studies on all endemic Kunzea spp. and may also be useful for studies on closely related Kunzea species from Australia.",
+    "source": "pubmed_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
+    "pmid": "28760680",
+    "doi": "10.1016/j.jgar.2017.06.005",
+    "title": "Genetic analysis of a PER-2-producing Shewanella sp. strain harbouring a variety of mobile genetic elements and antibiotic resistance determinants.",
+    "year": 2017,
+    "abstract": "The objective of this study was to investigate the molecular mechanisms explaining the multidrug-resistant (MDR) phenotype found in a novel clinical Shewanella sp. strain (Shew256) recovered from a diabetic patient. Whole-genome shotgun sequencing was performed using Illumina MiSeq-I and Nextera XT DNA library. De novo assembly was performed with SPAdes. RAST Server was used to predict the open-reading frames and the predictions were confirmed using BLAST. Further genomic analysis was carried out using average nucleotide identity (ANI), ACT (Artemis), OrthoMCL, ARG-ANNOT, ISfinder, PHAST, tRNAscan-SE, plasmidSPAdes, PlasmidFinder and MAUVE. PCR and plasmid extraction were also performed. Genomic analysis revealed a total of 456 predicted genes unique to Shew256 compared with other Shewanella genomes. Moreover, the presence of different resistance genes, including bla(PER-2), was found. A complex class 1 integron containing the ISCR1 gene, disrupted by two putative transposase genes, was identified. Furthermore, other resistance genes, a transposon containing aph(3'), insertion sequences, phages and non-coding RNAs were also found. In conclusion, evidence of acquisition of resistance genes and mobile elements that could explain the MDR phenotype were observed. This Shewanella sp. represents a prime example of how antibiotic resistance determinants can be acquired by uncommon pathogens.",
+    "source": "pubmed_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
+    "pmid": "28356154",
+    "doi": "10.1186/s12915-017-0366-6",
+    "title": "Patterns of cross-contamination in a multispecies population genomic project: detection, quantification, impact, and solutions.",
+    "year": 2017,
+    "abstract": "BACKGROUND: Contamination is a well-known but often neglected problem in molecular biology. Here, we investigated the prevalence of cross-contamination among 446 samples from 116 distinct species of animals, which were processed in the same laboratory and subjected to subcontracted transcriptome sequencing. RESULTS: Using cytochrome oxidase 1 as a barcode, we identified a minimum of 782 events of between-species contamination, with approximately 80% of our samples being affected. An analysis of laboratory metadata revealed a strong effect of the sequencing center: nearly all the detected events of between-species contamination involved species that were sent the same day to the same company. We introduce new methods to address the amount of within-species, between-individual contamination, and to correct for this problem when calling genotypes from base read counts. CONCLUSIONS: We report evidence for pervasive within-species contamination in this data set, and show that classical population genomic statistics, such as synonymous diversity, the ratio of non-synonymous to synonymous diversity, inbreeding coefficient F(IT), and Tajima's D, are sensitive to this problem to various extents. Control analyses suggest that our published results are probably robust to the problem of contamination. Recommendations on how to prevent or avoid contamination in large-scale population genomics/molecular ecology are provided based on this analysis.",
+    "source": "pubmed_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
+    "pmid": "29122173",
+    "doi": "10.1016/j.funbio.2017.08.007",
+    "title": "The homothallic mating-type locus of the conifer needle endophyte Phialocephala scopiformis DAOMC 229536 (order Helotiales).",
+    "year": 2017,
+    "abstract": "We describe the complete mating-type (MAT) locus for Phialocephala scopiformis Canadian Collection of Fungal Cultures (DAOMC) 229536 - a basal lineage within Vibrisseaceae. This strain is of interest due to its ability to produce the important antiinsectan rugulosin. We also provide some of the first insights into the genome structure and gene inventory of nonclavicipitalean endophytes. Sequence was obtained through shotgun sequencing of the entire P. scopiformis genome, and the MAT locus was then determined by comparing this genomic sequence to known MAT loci within the Phialocephala fortinii s.l.-Acephala applanata species complex. We also tested the relative levels of sequence conservation for MAT genes within Vibrisseaceae (n = 10), as well as within the Helotiales (n = 27). Our results: (1) show a homothallic gene arrangement for P. scopiformis [MAT1-1-1, MAT1-2-1, and MAT1-1-3 genes are present], (2) increase the genomic survey of homothallism within Vibrisseaceae, (3) confirm that P. scopiformis contains a unique S-adenosyl-l-methionine-dependent methyltransferase (SAM-Mtase) gene proximal to its MAT locus, while also lacking a cytoskeleton assembly control protein (sla2) gene, and (4) indicate that MAT1-1-1 is the more useful molecular marker amongst the MAT genes for phylogenetic reconstructions aimed at tracking evolutionary shifts in reproductive strategy and/or MAT loci gene composition within the Helotiales.",
+    "source": "pubmed_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
+    "pmid": "28449263",
+    "doi": "10.1111/1755-0998.12686",
+    "title": "multi-dice: r package for comparative population genomic inference under hierarchical co-demographic models of independent single-population size changes.",
+    "year": 2017,
+    "abstract": "Population genetic data from multiple taxa can address comparative phylogeographic questions about community-scale response to environmental shifts, and a useful strategy to this end is to employ hierarchical co-demographic models that directly test multi-taxa hypotheses within a single, unified analysis. This approach has been applied to classical phylogeographic data sets such as mitochondrial barcodes as well as reduced-genome polymorphism data sets that can yield 10,000s of SNPs, produced by emergent technologies such as RAD-seq and GBS. A strategy for the latter had been accomplished by adapting the site frequency spectrum to a novel summarization of population genomic data across multiple taxa called the aggregate site frequency spectrum (aSFS), which potentially can be deployed under various inferential frameworks including approximate Bayesian computation, random forest and composite likelihood optimization. Here, we introduce the r package multi-dice, a wrapper program that exploits existing simulation software for flexible execution of hierarchical model-based inference using the aSFS, which is derived from reduced genome data, as well as mitochondrial data. We validate several novel software features such as applying alternative inferential frameworks, enforcing a minimal threshold of time surrounding co-demographic pulses and specifying flexible hyperprior distributions. In sum, multi-dice provides comparative analysis within the familiar R environment while allowing a high degree of user customization, and will thus serve as a tool for comparative phylogeography and population genomics.",
+    "source": "pubmed_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
+    "pmid": "28424669",
+    "doi": "10.3389/fmicb.2017.00525",
+    "title": "Inferring Microbial Interactions in the Gut of the Hong Kong Whipping Frog (Polypedates megacephalus) and a Validation Using Probiotics.",
+    "year": 2017,
+    "abstract": "The concerted activity of intestinal microbes is crucial to the health and development of their host organisms. Investigation of microbial interactions in the gut should deepen our understanding of how these micro-ecosystems function. Due to advances in Next Generation Sequencing (NGS) technologies, various bioinformatic strategies have been proposed to investigate these microbial interactions. However, due to the complexity of the intestinal microbial community and difficulties in monitoring their interactions, at present there is a gap between the theory and biological application. In order to construct and validate microbial relationships, we first induce a community shift from simple to complex by manipulating artificial hibernation (AH) in the treefrog Polypedates megacephalus. To monitor community growth and microbial interactions, we further performed a time-course screen using a 16S rRNA amplicon approach and a Lotka-Volterra model. Lotka-Volterra models, also known as predator-prey equations, predict the dynamics of microbial communities and how communities are structured and sustained. An interaction network of gut microbiota at the genus level in the treefrog was constructed using Metagenomic Microbial Interaction Simulator (MetaMIS) package. The interaction network obtained had 1,568 commensal, 1,737 amensal, 3,777 mutual, and 3,232 competitive relationships, e.g., Lactococcus garvieae has a commensal relationship with Corynebacterium variabile. To validate the interacting relationships, the gut microbe composition was analyzed after probiotic trials using single strain (L. garvieae, C. variabile, and Bacillus coagulans, respectively) and a combination of L. garvieae, C. variabile, and B. coagulans, because of the cooperative relationship among their respective genera identified in the interaction network. After a 2 week trial, we found via 16S rRNA amplicon analysis that the combination of cooperative microbes yielded significantly higher probiotic concentrations than single strains, and the immune response (interleukin-10 expression) also significantly changed in a manner consistent with improved probiotic effects. By taking advantage of microbial community shift from simple to complex, we thus constructed a reliable microbial interaction network, and validated it using probiotic strains as a test system.",
+    "source": "pubmed_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
+    "pmid": "29167244",
+    "doi": "10.1128/genomea.01294-17",
+    "title": "Draft Genome Sequence of the Planktic Cyanobacterium Tychonema bourrellyi, Isolated from Alpine Lentic Freshwater.",
+    "year": 2017,
+    "abstract": "We describe here the draft genome sequence of the cyanobacterium Tychonema bourrellyi, assembled from a metagenome of a nonaxenic culture. The strain (FEM_GT703) was isolated from a freshwater sample taken from Lake Garda, Italy. The draft genome sequence represents the first assembled T. bourrellyi strain.",
+    "source": "pubmed_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
+    "pmid": "28180086",
+    "doi": "10.1016/j.gdata.2017.01.006",
+    "title": "Draft genome sequence of Sugiyamaella xylanicola UFMG-CM-Y1884(T), a xylan-degrading yeast species isolated from rotting wood samples in Brazil.",
+    "year": 2017,
+    "abstract": "We present the draft genome sequence of the type strain of the yeast Sugiyamaella xylanicola UFMG-CM-Y1884(T) (= UFMG-CA-32.1(T) = CBS 12683(T)), a xylan-degrading species capable of fermenting d-xylose to ethanol. The assembled genome has a size of ~ 13.7 Mb and a GC content of 33.8% and contains 5971 protein-coding genes. We identified 15 genes with significant similarity to the d-xylose reductase gene from several other fungal species. The draft genome assembled from whole-genome shotgun sequencing of the yeast Sugiyamaella xylanicola UFMG-CM-Y1884(T) (= UFMG-CA-32.1(T) = CBS 12683(T)) has been deposited at DDBJ/ENA/GenBank under the accession number MQSX00000000 under version MQSX01000000.",
+    "source": "pubmed_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
+    "pmid": "29184019",
+    "doi": "10.1128/mbio.01902-17",
+    "title": "Gut Symbiont Bacteroides fragilis Secretes a Eukaryotic-Like Ubiquitin Protein That Mediates Intraspecies Antagonism.",
+    "year": 2017,
+    "abstract": "Human gut Bacteroides species produce different types of toxins that antagonize closely related members of the gut microbiota. Some are toxic effectors delivered by type VI secretion systems, and others are non-contact-dependent secreted antimicrobial proteins. Many strains of Bacteroides fragilis secrete antimicrobial molecules, but only one of these toxins has been described to date (Bacteroidales secreted antimicrobial protein 1 [BSAP-1]). In this study, we describe a novel secreted protein produced by B. fragilis strain 638R that mediated intraspecies antagonism. Using transposon mutagenesis and deletion mutation, we identified a gene encoding a eukaryotic-like ubiquitin protein (BfUbb) necessary for toxin activity against a subset of B. fragilis strains. The addition of ubb into a heterologous background strain conferred toxic activity on that strain. We found this gene to be one of the most highly expressed in the B. fragilis genome. The mature protein is 84% similar to human ubiquitin but has an N-terminal signal peptidase I (SpI) signal sequence and is secreted extracellularly. We found that the mature 76-amino-acid synthetic protein has very potent activity, confirming that BfUbb mediates the activity. Analyses of human gut metagenomic data sets revealed that ubb is present in 12% of the metagenomes that have evidence of B. fragilis As 638R produces both BSAP-1 and BfUbb, we performed a comprehensive analysis of the toxin activity of BSAP-1 and BfUbb against a set of 40 B. fragilis strains, revealing that 75% of B. fragilis strains are targeted by one or the other of these two secreted proteins of strain 638R.IMPORTANCE We are just beginning to understand some of the important interactions that occur between microbes of the human gut microbiota that dictate the composition and abundance of its constituent members. The ability of one member to produce molecules that directly kill a coresident member has been shown among minor gut species and is just starting to be studied in the abundant Bacteroides species. Here, we show that some strains of Bacteroides fragilis have acquired a gene encoding a secreted eukaryotic-like ubiquitin protein with potent inhibitory activity against other B. fragilis stains. This is the first bacterially encoded ubiquitin-like molecule shown to function like a bacterial toxin. This molecule is an example of a gut symbiont acquiring and adapting a eukaryotic molecule likely to increase its competitiveness in the mammalian gut. Understanding antagonistic factors produced by abundant gut symbionts is an important prerequisite to properly engineer strains to colonize the gut for health benefits.",
+    "source": "pubmed_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
+    "pmid": "27751567",
+    "doi": "10.1016/j.ijfoodmicro.2016.10.012",
+    "title": "The use of 16S rRNA gene metagenetic monitoring of refrigerated food products for understanding the kinetics of microbial subpopulations at different storage temperatures: the example of white pudding.",
+    "year": 2017,
+    "abstract": "In order to control food losses and wastage, monitoring the microbial diversity of food products, during processing and storage is important, as studies have highlighted the metabolic activities of some microorganisms which can lead to spoilage. Knowledge of this diversity can be greatly improved by using a metagenetic approach based on high throughput 16S rRNA gene sequencing, which enables a much higher resolution than culture-based methods. Moreover, the Jameson effect, a phenomenon described by Jameson in 1962, is often used to classify bacterial strains within an ecosystem. According to this, we have studied the bacterial microbiota of Belgian white pudding during storage at different temperatures using culture-dependent and independent methods. The product was inoculated with a mix of dominant strains previously isolated from this foodstuff at the end of its shelf life (Carnobacterium maltaromaticum, Lactobacillus fuchuensis, Lactobacillus graminis, Lactobacillus oligofermentans, Lactococcus lactis, Leuconostoc mesenteroides, Raoultella terrigena and Serratia sp.). Daily during 16days, the absolute abundance of inoculated strain was monitored by combining total count on plate agar and metagenetic analysis. The results were confirmed by qPCR analysis. The growth of each species was modelled for each temperature conditions, representative of good or bad storage practices. These data allowed the bacterial strains subdivision into three classes based on criteria of growth parameters for the studied temperature: the \"dominant\", the \"subdominant\" and the \"inhibited\" bacterial species, according to their maximal concentration (Nmax, log CFU/g), growth rate (μmax, 1/h) and time to reach the stationary phase (TRSP, days). Thereby, depending on the storage conditions, these data have permitted to follow intrinsically the evolution of each strain on the bacterial ecosystem of Belgian white pudding. Interestingly, it has shown that the reliability of the Jameson effect can be discussed. For example, at 4°C when Lactococcus lactis and Serratia sp. stopped growth at day 12, at the same time Carnobacterium maltaromaticum reached its maximal concentration and entered its stationary phase. In opposition to this, it can be noticed that in the same condition, the \"sub-dominant\" organisms continued their growth independently of the \"dominant\" species behaviour. In this case, the Jameson effect was not illustrated. This pattern is described for all storage conditions with the same strain classifications. These results highlighted the importance of combining metagenetic analysis and classical methods, with modelling, to offer a new tool for studying the evolution of microorganisms present in perishable food within different environmental conditions.",
+    "source": "pubmed_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
+    "pmid": "29273795",
+    "doi": "10.1038/s41598-017-18122-2",
+    "title": "Fusimonas intestini gen. nov., sp. nov., a novel intestinal bacterium of the family Lachnospiraceae associated with diabetes in mice.",
+    "year": 2017,
+    "abstract": "Our previous study shows that an anaerobic intestinal bacterium strain AJ110941(P) contributes to type 2 diabetes development in mice. Here we phylogenetically and physiologically characterized this unique mouse gut bacterium. The 16S rRNA gene analysis revealed that the strain belongs to the family Lachnospiraceae but shows low sequence similarities ( < 92.5%) to valid species, and rather formed a distinct cluster with uncultured mouse gut bacteria clones. In metagenomic database survey, the 16S sequence of AJ110941(P) also matched with mouse gut-derived datasets (56% of total datasets) with > 99% similarity, suggesting that AJ110941(P)-related bacteria mainly reside in mouse digestive tracts. Strain AJ110941(P) shared common physiological traits (e.g., Gram-positive, anaerobic, mesophilic, and fermentative growth with carbohydrates) with relative species of the Lachnospiraceae. Notably, the biofilm-forming capacity was found in both AJ110941(P) and relative species. However, AJ110941(P) possessed far more strong ability to produce biofilm than relative species and formed unique structure of extracellular polymeric substances. Furthermore, AJ110941(P) cells are markedly long fusiform-shaped rods (9.0-62.5 µm) with multiple flagella that have never been observed in any other Lachnospiraceae members. Based on the phenotypic and phylogenetic features, we propose a new genus and species, Fusimonas intestini gen. nov., sp. nov. for strain AJ110941(P) (FERM BP-11443).",
+    "source": "pubmed_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
+    "pmid": "36937228",
+    "doi": "10.1016/j.coisb.2017.07.003",
+    "title": "The Microbiome and Big Data.",
+    "year": 2017,
+    "abstract": "Microbiome datasets have expanded rapidly in recent years. Advances in DNA sequencing, as well as the rise of shotgun metagenomics and metabolomics, are producing datasets that exceed the ability of researchers to analyze them on their personal computers. Here we describe what Big Data is in the context of microbiome research, how this data can be transformed into knowledge about microbes and their functions in their environments, and how the knowledge can be applied to move microbiome research forward. In particular, the development of new high-resolution tools to assess strain-level variability (moving away from OTUs), the advent of cloud computing and centralized analysis resources such as Qiita (for sequences) and GNPS (for mass spectrometry), and better methods for curating and describing \"metadata\" (contextual information about the sequence or chemical information) are rapidly assisting the use of microbiome data in fields ranging from human health to environmental studies.",
+    "source": "pubmed_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
+    "pmid": "29181447",
+    "doi": "10.1128/msystems.00096-17",
+    "title": "Increased Biosynthetic Gene Dosage in a Genome-Reduced Defensive Bacterial Symbiont.",
+    "year": 2017,
+    "abstract": "A symbiotic lifestyle frequently results in genome reduction in bacteria; the isolation of small populations promotes genetic drift and the fixation of deletions and deleterious mutations over time. Transitions in lifestyle, including host restriction or adaptation to an intracellular habitat, are thought to precipitate a wave of sequence degradation events and consequent proliferation of pseudogenes. We describe here a verrucomicrobial symbiont of the tunicate Lissoclinum sp. that appears to be undergoing such a transition, with low coding density and many identifiable pseudogenes. However, despite the overall drive toward genome reduction, this symbiont maintains seven copies of a large polyketide synthase (PKS) pathway for the mandelalides (mnd), cytotoxic compounds that likely constitute a chemical defense for the host. There is evidence of ongoing degradation in a small number of these repeats-including variable borders, internal deletions, and single nucleotide polymorphisms (SNPs). However, the gene dosage of most of the pathway is increased at least 5-fold. Correspondingly, this single pathway accounts for 19% of the genome by length and 25.8% of the coding capacity. This increased gene dosage in the face of generalized sequence degradation and genome reduction suggests that mnd genes are under strong purifying selection and are important to the symbiotic relationship. IMPORTANCE Secondary metabolites, which are small-molecule organic compounds produced by living organisms, provide or inspire drugs for many different diseases. These natural products have evolved over millions of years to provide a survival benefit to the producing organism and often display potent biological activity with important therapeutic applications. For instance, defensive compounds in the environment may be cytotoxic to eukaryotic cells, a property exploitable for cancer treatment. Here, we describe the genome of an uncultured symbiotic bacterium that makes such a cytotoxic metabolite. This symbiont is losing genes that do not endow a selective advantage in a hospitable host environment. Secondary metabolism genes, however, are repeated multiple times in the genome, directly demonstrating their selective advantage. This finding shows the strength of selective forces in symbiotic relationships and suggests that uncultured bacteria in such relationships should be targeted for drug discovery efforts.",
+    "source": "pubmed_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1007/978-1-4939-6750-6_13",
+    "openalex_id": "https://openalex.org/W2582675977",
+    "pmid": null,
+    "title": "A Fosmid Pool-Based Next Generation Sequencing Approach to Haplotype-Resolve Whole Genomes",
+    "year": 2017,
+    "abstract": "Haplotype resolution of human genomes is essential to describe and interpret genetic variation and its impact on biology and disease. Our approach to haplotyping relies on converting genomic DNA into a fosmid library, which represents the entire diploid genome as a collection of haploid DNA clones of ~40 kb in size. These can be partitioned into pools such that the probability that the same pool contains both parental haplotypes is reduced to ~1 %. This is the key principle of this method, allowing entire pools of fosmids to be massively parallel sequenced, yielding haploid sequence output. Here, we present a detailed protocol for fosmid pool-based next generation sequencing to haplotype-resolve whole genomes including the following steps: (1) generation of high molecular weight DNA fragments of ~40 kb in size from genomic DNA; (2) fosmid cloning and partitioning into 96-well plates; (3) barcoded sequencing library preparation from fosmid pools for next generation sequencing; and (4) computational analysis of fosmid sequences and assembly into contiguous haploid sequences.This method can be used in combination with, but also without, whole genome shotgun sequencing to extensively resolve heterozygous SNPs and structural variants within genomic regions, resulting in haploid contigs of several hundred kb up to several Mb. This method has a broad range of applications including population and ancestry genetics, the clinical interpretation of mutations in personal genomes, the analysis of cancer genomes and highly complex disease gene regions such as MHC. Moreover, haplotype-resolved genome sequencing allows description and interpretation of the diploid nature of genome biology, for example through the analysis of haploid gene forms and allele-specific phenomena. Application of this method has enabled the production of most of the molecular haplotype-resolved genomes reported to date.",
+    "source": "pubmed_api",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1007/978-1-4939-7447-4_29",
+    "openalex_id": "https://openalex.org/W2767579471",
+    "pmid": null,
+    "title": "Metasecretome Phage Display",
+    "year": 2017,
+    "abstract": "Metasecretome is a collection of cell-surface and secreted proteins that mediate interactions between microbial communities and their environment. These include adhesins, enzymes, surface structures such as pili or flagella, vaccine targets or proteins responsible for immune evasion. Traditional approaches to exploring matasecretome of complex microbial communities via cultivation of microorganisms and screening of individual strains fail to sample extraordinary diversity in these communities, since only a limited fraction of microorganisms are represented by cultures. Advances in culture-independent sequence analysis methods, collectively referred to as metagenomics, offer an alternative approach that enables the direct analysis of collective microbial genomes (metagenome) recovered from environmental samples. This protocol describes a method, metasecretome phage display, which selectively displays the metasecretome portion of the metagenome. The metasecretome library can then be used for two purposes: (1) to sequence the entire metasecretome (using PacBio technology); (2) to identify metasecretome proteins that have a specific function of interest by affinity-screening (bio-panning) using a variety of methods described in other chapters of this volume.",
+    "source": "pubmed_api",
+    "screening_status": "included"
+  }
+]

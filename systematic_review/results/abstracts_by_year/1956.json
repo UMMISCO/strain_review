@@ -1,0 +1,12 @@
+[
+  {
+    "doi": "10.4014/jmb.1507.07029",
+    "openalex_id": "https://openalex.org/W26528538",
+    "pmid": null,
+    "title": "La torre de Gabia la Mayor, desmochada.",
+    "year": 1956,
+    "abstract": "A soil metagenome contains the genomes of all microbes included in a soil sample, including those that cannot be cultured. In this study, soil metagenome libraries were searched for microbial genes exhibiting lipolytic activity and those involved in potential lipid metabolism that could yield valuable products in microorganisms. One of the subclones derived from the original fosmid clone, pELP120, was selected for further analysis. A subclone spanning a 3.3 kb DNA fragment was found to encode for lipase/esterase and contained an additional partial open reading frame encoding a wax ester synthase (WES) motif. Consequently, both pELP120 and the full length of the gene potentially encoding WES were sequenced. To determine if the wes gene encoded a functioning WES protein that produced wax esters, gas chromatography-mass spectroscopy was conducted using ethyl acetate extract from an Escherichia coli strain that expressed the wes gene and was grown with hexadecanol. The ethyl acetate extract from this E. coli strain did indeed produce wax ester compounds of various carbon-chain lengths. DNA sequence analysis of the full-length gene revealed that the gene cluster may be derived from a member of Proteobacteria, whereas the clone does not contain any clear phylogenetic markers. These results suggest that the wes gene discovered in this study encodes a functional protein in E. coli and produces wax esters through a heterologous expression system.",
+    "source": "openalex",
+    "screening_status": "included"
+  }
+]

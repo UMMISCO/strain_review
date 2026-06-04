@@ -1,0 +1,112 @@
+[
+  {
+    "doi": "10.1128/aem.72.5.3291-3301.2006",
+    "openalex_id": "https://openalex.org/W2119882126",
+    "pmid": null,
+    "title": "Environmental Whole-Genome Amplification To Access Microbial Populations in Contaminated Sediments",
+    "year": 2006,
+    "abstract": "Low-biomass samples from nitrate and heavy metal contaminated soils yield DNA amounts that have limited use for direct, native analysis and screening. Multiple displacement amplification (MDA) using phi29 DNA polymerase was used to amplify whole genomes from environmental, contaminated, subsurface sediments. By first amplifying the genomic DNA (gDNA), biodiversity analysis and gDNA library construction of microbes found in contaminated soils were made possible. The MDA method was validated by analyzing amplified genome coverage from approximately five Escherichia coli cells, resulting in 99.2% genome coverage. The method was further validated by confirming overall representative species coverage and also an amplification bias when amplifying from a mix of eight known bacterial strains. We extracted DNA from samples with extremely low cell densities from a U.S. Department of Energy contaminated site. After amplification, small-subunit rRNA analysis revealed relatively even distribution of species across several major phyla. Clone libraries were constructed from the amplified gDNA, and a small subset of clones was used for shotgun sequencing. BLAST analysis of the library clone sequences showed that 64.9% of the sequences had significant similarities to known proteins, and \"clusters of orthologous groups\" (COG) analysis revealed that more than half of the sequences from each library contained sequence similarity to known proteins. The libraries can be readily screened for native genes or any target of interest. Whole-genome amplification of metagenomic DNA from very minute microbial sources, while introducing an amplification bias, will allow access to genomic information that was not previously accessible. The reported SSU rRNA sequences and library clone end sequences are listed with their respective GenBank accession numbers, DQ 404590 to DQ 404652, DQ 404654 to DQ 404938, and DX 385314 to DX 389173.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1073/pnas.0601301103",
+    "openalex_id": "https://openalex.org/W2053664446",
+    "pmid": null,
+    "title": "Phosphate acquisition genes in <i>Prochlorococcus</i> ecotypes: Evidence for genome-wide adaptation",
+    "year": 2006,
+    "abstract": "The cyanobacterium Prochlorococcus is the numerically dominant phototroph in the oligotrophic oceans. This group consists of multiple ecotypes that are physiologically and phylogenetically distinct and occur in different abundances along environmental gradients. Here we examine adaptations to phosphate (P) limitation among ecotypes. First, we used DNA microarrays to identify genes involved in the P-starvation response in two strains belonging to different ecotypes, MED4 (high-light-adapted) and MIT9313 (low-light-adapted). Most of the up-regulated genes under P starvation were unique to one strain. In MIT9313, many ribosomal genes were down-regulated, suggesting a general stress response in this strain. We also observed major differences in regulation. The P-starvation-induced genes comprise two clusters on the chromosome, the first containing the P master regulator phoB and most known P-acquisition genes and the second, absent in MIT9313, containing genes of unknown function. We examined the organization of the phoB gene cluster in 11 Prochlorococcus strains belonging to diverse ecotypes and found high variability in gene content that was not congruent with rRNA phylogeny. We hypothesize that this genome variability is related to differences in P availability in the oceans from which the strains were isolated. Analysis of a metagenomic library from the Sargasso Sea supports this hypothesis; most Prochlorococcus cells in this low-P environment contain the P-acquisition genes seen in MED4, although a number of previously undescribed gene combinations were observed.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1101/gr.5431206",
+    "openalex_id": "https://openalex.org/W2120571246",
+    "pmid": null,
+    "title": "Inference of population genetic parameters in metagenomics: A clean look at messy data",
+    "year": 2006,
+    "abstract": "Metagenomic projects generate short, overlapping fragments of DNA sequence, each deriving from a different individual. We report a new method for inferring the scaled mutation rate, theta = 2Neu, and the scaled exponential growth rate, R = Ner, from the site-frequency spectrum of these data while accounting for sequencing error via Phred quality scores. After obtaining maximum likelihood parameter estimates for theta and R, we calculate empirical Bayes quality scores reflecting the posterior probability that each apparently polymorphic site is truly polymorphic; these scores can then be used for other applications such as SNP discovery. For realistic parameter ranges, analytic and simulation results show our estimates to be essentially unbiased with tight confidence intervals. In contrast, choosing an arbitrary quality score cutoff (e.g., trimming reads) and ignoring further quality information during inference yields biased estimates with greater variance. We illustrate the use of our technique on a new project analyzing activated sludge from a lab-scale bioreactor seeded by a wastewater treatment plant.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1111/j.1462-2920.2006.01128.x",
+    "openalex_id": "https://openalex.org/W2006337521",
+    "pmid": null,
+    "title": "Comparison of chitinolytic enzymes from an alkaline, hypersaline lake and an estuary",
+    "year": 2006,
+    "abstract": "We examined the genetic and physiological characteristics of chitin degrading enzymes expressed by fosmids cloned from two strains of chitinolytic gammaproteobacteria isolated from alkaline, hypersaline Mono Lake, California; and from a metagenomic library derived from an estuarine bacterial community (Dean Creek, Sapelo Island, GA, USA). The Mono Lake chitinolytic enzymes presented unique adaptations in terms of halo- and alkalitolerance. The sequence from one of the Mono Lake isolates (strain 12A) was a conventional family 18 glycosyl hydrolase; however, the expressed protein had a novel secondary activity peak at pH 10. We obtained a novel family 20 glycosyl hydrolase sequence from Mono Lake strain AI21. The activity of the expressed protein had a pH optimum of 10, several pH units higher than any other enzyme currently assigned to this family, and the enzyme retained 80% of its activity at pH 11. The enzyme was also halotolerant, retaining activity in salt solutions of up to 225 g l(-1). Sequence analysis indicated a molecular weight of approximately 90 kDa for the protein, and that it contained two active sites. Culture supernatant contained two chitinolytic proteins, 45 and 31 kDa, suggesting possible post-expression modification of the gene product. In contrast, the sequence found in the estuarine metagenomic library and the functional characteristics of the protein expressed from it were those of a conventional family 18 glycosyl hydrolase.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1248/bpb.29.1314",
+    "openalex_id": "https://openalex.org/W1985888380",
+    "pmid": null,
+    "title": "Cloning of Polyketide Synthase Genes from Amphidinolide-Producing Dinoflagellate Amphidinium sp.",
+    "year": 2006,
+    "abstract": "Cloning of polyketide synthase (PKS) gene for amphidinolide biosynthesis was attempted from a dinoflagellate Amphidinium sp. (strain Y-42). Fourteen beta-ketoacyl synthase gene fragments were obtained by Polymerase Chain Reaction (PCR) amplification from degenerated primer sets designed on the basis of the conserved amino acid sequences of beta-ketoacyl synthase domains in known type I PKSs. The PCR analysis using primer sets designed from these fourteen beta-ketoacyl synthase gene fragments revealed that these DNA sequences exist only in the dinoflagellates producing amphidinolides. The DNA sequence of the positive clone, which was isolated from genomic DNA library of Amphidinium sp. (strain Y-42) by PCR detection using the specific primer set, was analyzed by shotgun sequencing. The deduced gene products in the positive clone showed similarity with beta-ketoacyl synthase (KS), acyl transferase (AT), dehydratase (DH), ketoreductase (KR), and acyl carrier protein (ACP) in known type I PKSs and thioesterase (TE).",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1128/aem.01541-06",
+    "openalex_id": "https://openalex.org/W2072554779",
+    "pmid": null,
+    "title": "Identification of Novel Benzoylformate Decarboxylases by Growth Selection",
+    "year": 2006,
+    "abstract": "ABSTRACT A growth selection system was established using Pseudomonas putida , which can grow on benzaldehyde as the sole carbon source. These bacteria presumably metabolize benzaldehyde via the β-ketoadipate pathway and were unable to grow in benzoylformate-containing selective medium, but the growth deficiency could be restored by expression in trans of genes encoding benzoylformate decarboxylases. The selection system was used to identify three novel benzoylformate decarboxylases, two of them originating from a chromosomal library of P. putida ATCC 12633 and the third from an environmental-DNA library. The novel P. putida enzymes BfdB and BfdC exhibited 83% homology to the benzoylformate decarboxylase from P. aeruginosa and 63% to the enzyme MdlC from P. putida ATCC 12633, whereas the metagenomic BfdM exhibited 72% homology to a putative benzoylformate decarboxylase from Polaromonas naphthalenivorans . BfdC was overexpressed in Escherichia coli , and the enzymatic activity was determined to be 22 U/ml using benzoylformate as the substrate. Our results clearly demonstrate that P. putida KT2440 is an appropriate selection host strain suitable to identify novel benzoylformate decarboxylase-encoding genes. In principle, this system is also applicable to identify a broad range of different industrially important enzymes, such as benzaldehyde lyases, benzoylformate decarboxylases, and hydroxynitrile lyases, which all catalyze the formation of benzaldehyde.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1111/j.1365-2958.2006.05268.x",
+    "openalex_id": "https://openalex.org/W2076767914",
+    "pmid": null,
+    "title": "Metagenomic DNA fragments that affect <i>Escherichia coli</i> mutational pathways",
+    "year": 2006,
+    "abstract": "A multicopy cloning approach was used to search for metagenomic DNA fragments that affect Escherichia coli mutational pathways. Soil metagenomic expression libraries were constructed with DNA samples prepared directly from soil samples collected from the UCLA Botanical Garden. Using frameshift mutator screening, we obtained a total of 26 unique metagenomic fragments that stimulate frameshift rates in an E. coli wild-type host. Mutational enhancer strains such as an ndk-deficient strain and a temperature sensitive mutS strain (mutS60) were used to further verify the mutator phenotype. We found that the presence of multiple copies of certain types of metagenomic DNA sequence repeats cause general genome instability in the wild-type E. coli host and the effect can be suppressed by overproducing a DNA mismatch component MutL. In addition, we identified nine metagenomic mutator genes (designated as smu genes) that encode proteins that have not been linked to mutator phenotypes prior to this study including a putative RNA methyltransferase Smu10A. The strain overproducing Smu10A displays one prominent base substitution hotspot in the rpoB gene, which coincides with the base substitution hotspot we have observed in cells that are partially deficient in the proofreading function carried out by the DNA polymerase III epsilon subunit. Based on the structural conservation of DNA replication/recombination/repair machineries among microorganisms, this approach would allow us to both identify new mutational pathways in E. coli and to find genes involved in DNA replication, recombination or DNA repair from vast unculturable microbes.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "pmid": "16397763",
+    "doi": "10.1007/s00294-005-0054-x",
+    "title": "Gene disruption in Cryptococcus neoformans and Cryptococcus gattii by in vitro transposition.",
+    "year": 2006,
+    "abstract": "Cryptococcus neoformans and Cryptococcus gattii are basidiomycetous fungi that infect immunocompromised and immunocompetent people. We developed an insertional mutagenesis strategy for these species based on in vitro transposition and we tested the method by disrupting the URA5 gene in a strain of C. neoformans and the CAP10 gene in three strains of C. gattii. We targeted plasmid DNA containing the URA5 gene or plasmid DNA containing the CAP10 gene from genomic libraries from the shotgun sequencing project for the C. gatti strain WM276. In the latter case, the availability of the end sequences of the clones from the assembled genomic sequence allows rapid selection of target genes for disruption. Modified transposons containing the nourseothricin (NAT) or neomycin (Neo) resistance cassettes were randomly inserted into the target DNA by in vitro transposition. The disrupted genes were used for biolistic transformation and homologous integration was subsequently confirmed by PCR and Southern blot analysis. These results demonstrate that the emerging genomic resources, combined with in vitro transposition into plasmid DNAs from shotgun sequencing libraries or cloned PCR products, will facilitate high-throughput genetic analysis in Cryptococcus species.",
+    "source": "pubmed_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
+    "pmid": "16511287",
+    "doi": "10.1107/s1744309106000832",
+    "title": "Crystallization and preliminary X-ray crystallographic analysis of EstE1, a new and thermostable esterase cloned from a metagenomic library.",
+    "year": 2006,
+    "abstract": "EstE1, a new thermostable esterase, was isolated by functional screening of a metagenomic DNA library from thermal environment samples. This enzyme showed activity towards short-chain acyl derivatives of length C4-C6 at a temperature of 303-363 K and displayed a high thermostability above 353 K. EstE1 has 64 and 57% amino-acid sequence similarity to est(pc)-encoded carboxylesterase from Pyrobaculum calidifontis and AFEST from Archaeoglobus fulgidus, respectively. The recombinant protein with a histidine tag at the C-terminus was overexpressed in Escherichia coli strain BL21(DE3) and then purified by affinity chromatography. The protein was crystallized at 290 K by the hanging-drop vapour-diffusion method. X-ray diffraction data were collected to 2.3 A resolution from an EstE1 crystal; the crystal belongs to space group P4(1)2(1)2, with unit-cell parameters a = b = 73.71, c = 234.23 A. Assuming the presence of four molecules in the asymmetric unit, the Matthews coefficient VM is calculated to be 2.2 A3 Da(-1) and the solvent content is 44.1%.",
+    "source": "pubmed_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1016/j.jmb.2006.07.034",
+    "openalex_id": "https://openalex.org/W2018018465",
+    "pmid": null,
+    "title": "Systematic Screening of All Signal Peptides from Bacillus subtilis: A Powerful Strategy in Optimizing Heterologous Protein Secretion in Gram-positive Bacteria",
+    "year": 2006,
+    "abstract": "Efficient protein secretion is very important in biotechnology as it provides active and stable enzymes, which are an essential prerequisite for successful biocatalysis. Therefore, optimizing enzyme-producing bacterial strains is a major challenge in the field of biotechnology and protein production. In this study, the Gram-positive model bacterium Bacillus subtilis was optimized for heterologous protein secretion using a novel approach. Two lipolytic enzymes, cutinase from Fusarium solani pisi and a cytoplasmatic esterase of metagenomic origin, were chosen as reporters for heterologous protein secretion. In a systematic screening approach, all naturally occurring (non-lipoprotein) Sec-type signal peptides (SPs) from B. subtilis were characterized for their potential in heterologous protein secretion. Surprisingly, optimal SPs in cutinase secretion were inefficient in esterase secretion and vice versa, indicating the importance of an optimal fit between the SP and the respective mature part of the desired secretion target proteins. These results highlight the need for individually optimal signal peptides for every heterologous secretion target. Therefore, the SP library generated in this study represents a powerful tool for secretion optimization in Gram-positive expression hosts.",
+    "source": "pubmed_api",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1016/j.anaerobe.2006.02.001",
+    "openalex_id": "https://openalex.org/W2029887103",
+    "pmid": null,
+    "title": "Characterization of bacterial community associated to biofilms of corroded oil pipelines from the southeast of Mexico",
+    "year": 2006,
+    "abstract": "Microbial communities associated to biofilms promote corrosion of oil pipelines. The community structure of bacteria in the biofilm formed in oil pipelines is the basic knowledge to understand the complexity and mechanisms of metal corrosion. To assess bacterial diversity, biofilm samples were obtained from X52 steel coupons corroded after 40 days of exposure to normal operation and flow conditions. The biofilm samples were directly used to extract metagenomic DNA, which was used as template to amplify 16S ribosomal gene by PCR. The PCR products of 16S ribosomal gene were also employed as template for sulfate-reducing bacteria (SRB) specific nested-PCR and both PCR products were utilized for the construction of gene libraries. The V3 region of the 16S rRNA gene was also amplified to analyse the bacterial diversity by analysis of denaturing gradient gel electrophoresis (DGGE). Ribosomal library and DGGE profiles exhibited limited bacterial diversity, basically including Citrobacter spp., Enterobacter spp. and Halanaerobium spp. while Desulfovibrio alaskensis and a novel clade within the genus Desulfonatronovibrio were detected from the nested PCR library. The biofilm samples were also taken for the isolation of SRB. Desulfovibrio alaskensis and Desulfovibrio capillatus, as well as some strains related to Citrobacter were isolated. SRB consists in a very small proportion of the community and Desulfovibrio spp. were the relatively abundant groups among the SRB. This is the first study directly exploring bacterial diversity in corrosive biofilms associated to steel pipelines subjected to normal operation conditions.",
+    "source": "pubmed_api",
+    "screening_status": "included"
+  }
+]

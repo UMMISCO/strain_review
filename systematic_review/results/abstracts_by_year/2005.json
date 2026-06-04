@@ -1,0 +1,52 @@
+[
+  {
+    "doi": "10.1159/000084946",
+    "openalex_id": "https://openalex.org/W1994036296",
+    "pmid": null,
+    "title": "Retrotransposable elements on the W chromosome of the silkworm, &lt;i&gt;Bombyx mori&lt;/i&gt;",
+    "year": 2005,
+    "abstract": "The sex chromosomes of the silkworm, Bombyxmori, are designated ZW(XY) for females and ZZ(XX) for males. The W chromosome of B. mori does not recombine with the Z chromosome and autosomes and no genes for morphological characters have been mapped to the W chromosome as yet. Furthermore, femaleness is determined by the presence of a single W chromosome, regardless of the number of autosomes or Z chromosomes. To understand these interesting features of the W chromosome, it is necessary to analyze the W chromosome at the molecular biology level. Initially to isolate DNA sequences specific for the W chromosome as randomly amplified polymorphic DNA (RAPD) markers, we compared the genomic DNAs between males and females by PCR with arbitrary 10-mer primers. To the present, we have identified 12 W-specific RAPD markers, and with the exception of one RAPD marker, all of the deduced amino acid sequences of these W-specific RAPD markers show similarity to previously reported amino acid sequences of retrotransposable elements from various organisms. After constructing a genomic DNA lambda phage library of B. mori we obtained two lambda phage clones, one containing the W-Kabuki RAPD sequence and one containing the W-Samurai RAPD sequence and found that these DNA sequences comprised nested structures of many retrotransposable elements. To further analyze the W chromosome, we obtained 14 W-specific bacterial artificial chromosome (BAC) clones from three BAC libraries and subjected these clones to shotgun sequencing. The resulting assembly of sequences did not produce a single contiguous sequence due to the presence of many retrotransposable elements. Therefore, we coupled PCR with shotgun sequencing. Through these analyses, we found that many long terminal repeat (LTR) and non-LTR retrotransposons, retroposons, DNA transposons and their derivatives, have accumulated on the W chromosome as strata. These results strongly indicate that retrotransposable elements are the main structural component of the W chromosome.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.2983/0730-8000(2005)24[429:tcfstp]2.0.co;2",
+    "openalex_id": "https://openalex.org/W2135438056",
+    "pmid": null,
+    "title": "THE CASE FOR SEQUENCING THE PACIFIC OYSTER GENOME",
+    "year": 2005,
+    "abstract": "An international community of biologists presents the Pacific oyster Crassostrea gigas as a candidate for genome sequencing. This oyster has global distribution and for the past several years the highest annual production of any freshwater or marine organism (4.2 million metric tons, worth $3.5 billion US). Economic and cultural importance of oysters motivates a great deal of biologic research, which provides a compelling rationale for sequencing an oyster genome. Strong rationales for sequencing the oyster genome also come from contrasts to other genomes: membership in the Lophotrochozoa, an understudied branch of the Eukaryotes and high fecundity, with concomitantly high DNA sequence polymorphism and a population biology that is more like plants than any of the model animals whose genomes have been sequenced to date. Finally, oysters play an important, sentinel role in the estuarine and coastal marine habitats, where most humans live, environmental degradation is substantial, and oysters suffer intense fishing pressures and natural mortalities from disease and stress. Consumption of contaminated oysters can pose risks to human health from infectious diseases. The genome of the Pacific oyster, at 1C = 0.89 pg or ~824 Mb, ranks in the bottom 12% of genome sizes for the Phylum Mollusca. The biologic and genomic resources available for the Pacific oyster are unparalleled by resources for any other bivalve mollusc or marine invertebrate. Inbred lines have been developed for experimental crosses and genetics research. Use of DNA from inbred lines is proposed as a strategy for reducing the high nucleotide polymorphism, which can interfere with shotgun sequencing approaches. We have moderately dense linkage maps and various genomic and expressed DNA libraries. The value of these existing resources for a broad range of evolutionary and environmental sciences will be greatly leveraged by having a draft genome sequence.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1099/mic.0.27469-0",
+    "openalex_id": "https://openalex.org/W2163778952",
+    "pmid": null,
+    "title": "Characterization of the flexible genome complement of the commensal Escherichia coli strain A0 34/86 (O83 : K24 : H31)",
+    "year": 2005,
+    "abstract": "Colonization by the commensal Escherichia coli strain A0 34/86 (O83 : K24 : H31) has proved to be safe and efficient in the prophylaxis and treatment of nosocomial infections and diarrhoea of preterm and newborn infants in Czech paediatric clinics over the past three decades. In searching for traits contributing to this beneficial effect related to the gut colonization capacity of the strain, the authors have analysed its genome by DNA-DNA hybridization to E. coli K-12 (MG1655) genomic DNA arrays and to 'Pathoarrays', as well as by multiplex PCR, bacterial artificial chromosome (BAC) library cloning and shotgun sequencing. Four hundred and ten E. coli K-12 ORFs were absent from A0 34/86, while 72 out of 456 genes associated with pathogenicity islands of E. coli and Shigella were also detected in E. coli A0 34/86. Furthermore, extraintestinal pathogenic E. coli-related genes involved in iron uptake and adhesion were detected by multiplex PCR, and genes encoding the HlyA and cytotoxic necrotizing factor toxins, together with 21 genes of the uropathogenic E. coli 536 pathogenicity island II, were identified by analysis of 2304 shotgun and 1344 BAC clone sequences of A0 34/86 DNA. Multiple sequence comparisons identified 31 kb of DNA specific for E. coli A0 34/86; some of the genes carried by this DNA may prove to be implicated in the colonization capacity of the strain, enabling it to outcompete pathogens. Among 100 examined BAC clones roughly covering the A0 34/86 genome, one reproducibly conferred on the laboratory strain DH10B an enhanced capacity to persist in the intestine of newborn piglets. Sequencing revealed that this BAC clone carried gene clusters encoding gluconate and mannonate metabolism, adhesion (fim), invasion (ibe) and restriction/modification functions. Hence, the genome of this clinically safe and highly efficient colonizer strain appears to harbour many 'virulence-associated' genes. These results highlight the thin line between bacterial 'virulence' and 'fitness' or 'colonization' factors, and question the definition of enterobacterial virulence factors.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1007/s00253-016-7666-6",
+    "openalex_id": "https://openalex.org/W27333909",
+    "pmid": null,
+    "title": "Internacjonalizacja a globalizacja we współczesnym szkolnictwie wyższym",
+    "year": 2005,
+    "abstract": "Bacterially produced biodegradable polyhydroxyalkanoates (PHAs) with versatile properties can be achieved using different PHA synthases (PhaCs). This work aims to expand the diversity of known PhaCs via functional metagenomics and demonstrates the use of these novel enzymes in PHA production. Complementation of a PHA synthesis-deficient Pseudomonas putida strain with a soil metagenomic cosmid library retrieved 27 clones expressing either class I, class II, or unclassified PHA synthases, and many did not have close sequence matches to known PhaCs. The composition of PHA produced by these clones was dependent on both the supplied growth substrates and the nature of the PHA synthase, with various combinations of short-chain-length (SCL) and medium-chain-length (MCL) PHA. These data demonstrate the ability to isolate diverse genes for PHA synthesis by functional metagenomics and their use for the production of a variety of PHA polymer and copolymer mixtures.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1038/sj.embor.7400553",
+    "openalex_id": "https://openalex.org/W1975304442",
+    "pmid": null,
+    "title": "Where the future went",
+    "year": 2005,
+    "abstract": "In response to market trends and patenting laws, genomics companies are adapting their strategies",
+    "source": "pubmed_api",
+    "screening_status": "included"
+  }
+]

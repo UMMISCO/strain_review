@@ -1,0 +1,42 @@
+[
+  {
+    "doi": "10.1128/aem.69.8.4927-4934.2003",
+    "openalex_id": "https://openalex.org/W2153695430",
+    "pmid": null,
+    "title": "Metagenomic Profiling: Microarray Analysis of an Environmental Genomic Library",
+    "year": 2003,
+    "abstract": "Genomic libraries derived from environmental DNA (metagenomic libraries) are useful for characterizing uncultured microorganisms. However, conventional library-screening techniques permit characterization of relatively few environmental clones. Here we describe a novel approach for characterization of a metagenomic library by hybridizing the library with DNA from a set of groundwater isolates, reference strains, and communities. A cosmid library derived from a microcosm of groundwater microorganisms was used to construct a microarray (COSMO) containing approximately 1-kb PCR products amplified from the inserts of 672 cosmids plus a set of 16S ribosomal DNA controls. COSMO was hybridized with Cy5-labeled genomic DNA from each bacterial strain, and the results were compared with the results for a common Cy3-labeled reference DNA sample consisting of a composite of genomic DNA from multiple species. The accuracy of the results was confirmed by the preferential hybridization of each strain to its corresponding rDNA probe. Cosmid clones were identified that hybridized specifically to each of 10 microcosm isolates, and other clones produced positive results with multiple related species, which is indicative of conserved genes. Many clones did not hybridize to any microcosm isolate; however, some of these clones hybridized to community genomic DNA, suggesting that they were derived from microbes that we failed to isolate in pure culture. Based on identification of genes by end sequencing of 17 such clones, DNA could be assigned to functions that have potential ecological importance, including hydrogen oxidation, nitrate reduction, and transposition. Metagenomic profiling offers an effective approach for rapidly characterizing many clones and identifying the clones corresponding to unidentified species of microorganisms.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1128/aem.69.3.1408-1416.2003",
+    "openalex_id": "https://openalex.org/W2074379048",
+    "pmid": null,
+    "title": "Construction and Screening of Metagenomic Libraries Derived from Enrichment Cultures: Generation of a Gene Bank for Genes Conferring Alcohol Oxidoreductase Activity on <i>Escherichia coli</i>",
+    "year": 2003,
+    "abstract": "Enrichment of microorganisms with special traits and the construction of metagenomic libraries by direct cloning of environmental DNA have great potential for identifying genes and gene products for biotechnological purposes. We have combined these techniques to isolate novel genes conferring oxidation of short-chain (C(2) to C(4)) polyols or reduction of the corresponding carbonyls. In order to favor the growth of microorganisms containing the targeted genes, samples collected from four different environments were incubated in the presence of glycerol and 1,2-propanediol. Subsequently, the DNA was extracted from the four samples and used to construct complex plasmid libraries. Approximately 100,000 Escherichia coli strains of each library per test substrate were screened for the production of carbonyls from polyols on indicator agar. Twenty-four positive E. coli clones were obtained during the initial screen. Sixteen of them contained a plasmid (pAK101 to pAK116) which conferred a stable carbonyl-forming phenotype. Eight of the positive clones exhibited NAD(H)-dependent alcohol oxidoreductase activity with polyols or carbonyls as the substrates in crude extracts. Sequencing revealed that the inserts of pAK101 to pAK116 encoded 36 complete and 17 incomplete presumptive protein-encoding genes. Fifty of these genes showed similarity to sequenced genes from a broad collection of different microorganisms. The genes responsible for the carbonyl formation of E. coli were identified for nine of the plasmids (pAK101, pAK102, pAK105, pAK107 to pAK110, pAK115, and pAK116). Analyses of the amino acid sequences deduced from these genes revealed that three (orf12, orf14, and orf22) encoded novel alcohol dehydrogenases of different types, four (orf5, sucB, fdhD, and yabF) encoded novel putative oxidoreductases belonging to groups distinct from alcohol dehydrogenases, one (glpK) encoded a putative glycerol kinase, and one (orf1) encoded a protein which showed no similarity to any other known gene product.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1159/000068724",
+    "openalex_id": "https://openalex.org/W2062454021",
+    "pmid": null,
+    "title": "Metagenomes of Complex Microbial Consortia Derived from Different Soils as Sources for Novel Genes Conferring Formation of Carbonyls from Short-Chain Polyols on &lt;i&gt;Escherichia coli&lt;/i&gt;",
+    "year": 2003,
+    "abstract": "Metagenomic DNA libraries from three different soil samples (meadow, sugar beet field, cropland) were constructed. The three unamplified libraries comprised approximately 1267000 independent clones and harbored approximately 4.05 Gbp of environmental DNA. Approximately 300000 recombinant Escherichia coli strains of each library per test substrate were screened for the production of carbonyls from short-chain (C2 to C4) polyols such as 1,2-ethanediol, 2,3-butanediol, and a mixture of glycerol and 1,2-propanediol on indicator agar. Twenty-four positive E. COLI clones were obtained during the initial screen. Fifteen of them contained recombinant plasmids, designated pAK201-215, which conferred a stable carbonyl-forming phenotype on E. coli Sequencing revealed that the inserts of pAK201-215 encoded 26 complete and 14 incomplete predicted protein-encoding genes. Most of these genes were similar to genes with unknown functions from other microorganisms or unrelated to any other known gene. The further analysis was focused on the 7 plasmids (pAK204, pAK206, pAK208, and pAK210-213) recovered from the positive clones, which exhibited an NAD(H)-dependent alcohol oxidoreductase activity with polyols or the correlating carbonyls as substrates in crude extracts. Three genes (ORF6, ORF24, and ORF25) conferring this activity were identified during subcloning of the inserts of pAK204, pAK211, and pAK212. The sequences of the three deduced gene products revealed no significant similarities to known alcohol oxidoreductases, but contained putative glycine-rich regions, which are characteristic for binding of nicotinamide cofactors.",
+    "source": "openalex",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1016/j.jbiosc.2013.03.002",
+    "openalex_id": "https://openalex.org/W23567153",
+    "pmid": null,
+    "title": "Carcinogenic and Genotoxic Effects of Tobacco Constituents",
+    "year": 2003,
+    "abstract": "Bacteria of the genus Rhodococcus (Actinomycetes) have the ability to catabolize various organic compounds and are therefore considered potential genetic resources for applications such as bioremediation. We investigated a next-generation sequencing-based procedure to rapidly identify candidate functional gene(s) from rhodococci on the basis of their frequent genome recombination. The Rhodococcus rhodochrous strain B-276 and its alkene monooxygenase (AMO) gene cluster were the focus of our investigation. Firstly, 2 types of cultures of the R. rhodochrous strain B-276 were prepared, one of which was supplied with propene, which requires AMO genes for its assimilation, whereas the other was supplied with glucose as the sole energy source. The latter culture was anticipated to have a lower gene frequency of AMO genes because of their deletion during cultivation. We then conducted whole genome shotgun sequencing of the genomic DNA extracted from both cultures. Next, all sequence data were pooled and assembled into contiguous sequences (contigs). Finally, the abundance of each contig was quantified in order to detect contigs that were highly biased between the 2 cultures. We identified contigs that were overrepresented by 2 orders of magnitude in the AMO-required culture and successfully identified an AMO gene cluster among these contigs. We propose this procedure as an efficient method for the rapid detection and sequencing of deleted region, which contributes to identification of functional genes in rhodococci.",
+    "source": "openalex",
+    "screening_status": "included"
+  }
+]
