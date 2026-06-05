@@ -2,6 +2,7 @@ reviewed papers/
 draft/sections/*.md
 # API key
 systematic_review/secret.txt
+systematic_review/results/doi_existence_cache.json
 
 __pycache__/
 
