@@ -21,6 +21,7 @@ Coverage checks against abstracts.json / abstracts_by_year/:
 
 Exits with code 0 if valid (warnings are printed but do not fail), 1 if any errors found.
 """
+from __future__ import annotations
 
 import json
 import sys

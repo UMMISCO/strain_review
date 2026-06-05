@@ -808,15 +808,5 @@
     "source": "manual_nbib",
     "openalex_id": null,
     "screening_status": "included"
-  },
-  {
-    "doi": "10.1038/s41592-023-02125-1",
-    "openalex_id": "https://openalex.org/W4390588182",
-    "pmid": null,
-    "title": "mEnrich-seq: methylation-guided enrichment sequencing of bacterial taxa of interest from microbiome",
-    "year": 2024,
-    "abstract": "Metagenomics has enabled the comprehensive study of microbiomes. However, many applications would benefit from a method that sequences specific bacterial taxa of interest, but not most background taxa. We developed mEnrich-seq (in which 'm' stands for methylation and seq for sequencing) for enriching taxa of interest from metagenomic DNA before sequencing. The core idea is to exploit the self versus nonself differentiation by natural bacterial DNA methylation and rationally choose methylation-sensitive restriction enzymes, individually or in combination, to deplete host and background taxa while enriching targeted taxa. This idea is integrated with library preparation procedures and applied in several applications to enrich (up to 117-fold) pathogenic or beneficial bacteria from human urine and fecal samples, including species that are hard to culture or of low abundance. We assessed 4,601 bacterial strains with mapped methylomes so far and showed broad applicability of mEnrich-seq. mEnrich-seq provides microbiome researchers with a versatile and cost-effective approach for selective sequencing of diverse taxa of interest.",
-    "source": "pubmed_api",
-    "screening_status": "included"
   }
 ]

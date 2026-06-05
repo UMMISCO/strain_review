@@ -1776,18 +1776,6 @@
     "exclusion_reason": "application_only"
   },
   {
-    "doi": "10.1016/j.enzmictec.2018.07.001",
-    "decision": "exclude",
-    "confidence": 0.88,
-    "reason": "16S rRNA library analysis of biomass-degrading microbial consortium; not shotgun metagenomics, no strain-level method development.",
-    "signals": {
-      "metagenomic": false,
-      "strain_level": false,
-      "method": false
-    },
-    "exclusion_reason": "not_metagenomic"
-  },
-  {
     "doi": "10.1038/s41587-018-0009-7",
     "decision": "include",
     "confidence": 0.88,
@@ -3250,18 +3238,6 @@
       "method": false
     },
     "exclusion_reason": "not_metagenomic"
-  },
-  {
-    "doi": "10.1007/s10123-020-00119-z",
-    "decision": "exclude",
-    "confidence": 0.9,
-    "reason": "Uses metagenomics to assess azide treatment effect on bacteria; application of existing tools, no strain-level analysis.",
-    "signals": {
-      "metagenomic": true,
-      "strain_level": false,
-      "method": false
-    },
-    "exclusion_reason": "application_only"
   },
   {
     "doi": "10.1016/j.scitotenv.2020.138865",
@@ -7320,18 +7296,6 @@
     "exclusion_reason": "no_strain_level"
   },
   {
-    "doi": "10.1038/s41592-023-02125-1",
-    "decision": "exclude",
-    "confidence": 0.85,
-    "reason": "mEnrich-seq uses methylation to enrich taxa of interest; enrichment technology, not strain-level metagenomics analysis.",
-    "signals": {
-      "metagenomic": true,
-      "strain_level": false,
-      "method": true
-    },
-    "exclusion_reason": "no_strain_level"
-  },
-  {
     "doi": "10.1016/j.fsigen.2025.103234",
     "decision": "exclude",
     "confidence": 0.95,
@@ -8640,18 +8604,6 @@
     "exclusion_reason": null
   },
   {
-    "doi": "10.1038/s41564-024-01887-4",
-    "decision": "include",
-    "confidence": 0.97,
-    "reason": "MIg-seq (metagenomic immunoglobulin sequencing) provides strain-level resolution of IgA-coated microbes in the gut; explicit strain-level method development.",
-    "signals": {
-      "metagenomic": true,
-      "strain_level": true,
-      "method": true
-    },
-    "exclusion_reason": null
-  },
-  {
     "doi": "10.1016/j.jmb.2025.169159",
     "decision": "exclude",
     "confidence": 0.85,
@@ -9600,18 +9552,6 @@
     "exclusion_reason": "not_metagenomic"
   },
   {
-    "doi": "10.1038/sj.embor.7400553",
-    "decision": "exclude",
-    "confidence": 0.97,
-    "reason": "Commentary/opinion article; not a method development paper.",
-    "signals": {
-      "metagenomic": false,
-      "strain_level": false,
-      "method": false
-    },
-    "exclusion_reason": "review_or_commentary"
-  },
-  {
     "doi": "10.1128/aem.72.5.3291-3301.2006",
     "decision": "exclude",
     "confidence": 0.88,
@@ -9730,18 +9670,6 @@
       "method": false
     },
     "exclusion_reason": "not_metagenomic"
-  },
-  {
-    "doi": "10.1016/j.anaerobe.2006.02.001",
-    "decision": "exclude",
-    "confidence": 0.9,
-    "reason": "Characterizes bacterial community in biofilm corrosion using 16S; community profiling without strain-level method development.",
-    "signals": {
-      "metagenomic": false,
-      "strain_level": false,
-      "method": false
-    },
-    "exclusion_reason": "no_strain_level"
   },
   {
     "doi": "10.1371/journal.pbio.0050310",
@@ -12706,5 +12634,89 @@
       "method": false
     },
     "exclusion_reason": "no_strain_level"
+  },
+  {
+    "doi": "10.1093/bioinformatics/btx106",
+    "decision": "include",
+    "confidence": 0.97,
+    "reason": "Develops pseudoalignment + EM method for rapid and accurate strain-level quantification in metagenomics and metatranscriptomics; explicitly addresses distinguishing similar strains from shotgun sequencing data.",
+    "signals": {
+      "metagenomic": true,
+      "strain_level": true,
+      "method": true
+    },
+    "exclusion_reason": null
+  },
+  {
+    "doi": "10.1007/s00253-014-6333-z",
+    "decision": "exclude",
+    "confidence": 0.97,
+    "reason": "Growth-based selection system for enzyme discovery; metagenomics is incidental (libraries only). No strain-level variation addressed.",
+    "signals": {
+      "metagenomic": false,
+      "strain_level": false,
+      "method": true
+    },
+    "exclusion_reason": "not_metagenomic"
+  },
+  {
+    "doi": "10.1007/s00792-007-0122-x",
+    "decision": "exclude",
+    "confidence": 0.97,
+    "reason": "Gene discovery (alkane hydroxylases) from a metagenomic library. No strain-level variation or profiling; purely functional genomics.",
+    "signals": {
+      "metagenomic": true,
+      "strain_level": false,
+      "method": false
+    },
+    "exclusion_reason": "no_strain_level"
+  },
+  {
+    "doi": "10.1007/s10482-015-0557-5",
+    "decision": "exclude",
+    "confidence": 0.95,
+    "reason": "Primer pair comparison for PCR-based detection of biosynthetic gene clusters in metagenomic libraries. No strain-level resolution.",
+    "signals": {
+      "metagenomic": true,
+      "strain_level": false,
+      "method": false
+    },
+    "exclusion_reason": "no_strain_level"
+  },
+  {
+    "doi": "10.1016/j.biortech.2025.133748",
+    "decision": "exclude",
+    "confidence": 0.9,
+    "reason": "Ecological study of ARG co-occurrence with xenobiotic degradation genes in activated sludge metagenomes. No strain-level computational method development.",
+    "signals": {
+      "metagenomic": true,
+      "strain_level": false,
+      "method": false
+    },
+    "exclusion_reason": "application_only"
+  },
+  {
+    "doi": "10.1016/j.ympev.2017.03.023",
+    "decision": "exclude",
+    "confidence": 0.9,
+    "reason": "Coral holobiont RADseq study of hybridization between Porites morphospecies. Not shotgun metagenomics of microbial communities; no strain-level metagenomics method.",
+    "signals": {
+      "metagenomic": false,
+      "strain_level": false,
+      "method": false
+    },
+    "exclusion_reason": "not_metagenomic"
+  },
+  {
+    "doi": "10.1016/s0076-6879(05)95002-7",
+    "decision": "exclude",
+    "confidence": 0.98,
+    "reason": "Wet-lab protocol chapter for nucleic acid isolation from aqueous environmental samples. No computational method development.",
+    "signals": {
+      "metagenomic": false,
+      "strain_level": false,
+      "method": false
+    },
+    "exclusion_reason": "no_method"
   }
 ]

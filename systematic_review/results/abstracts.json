@@ -11080,6 +11080,16 @@
     "screening_status": "included"
   },
   {
+    "pmid": "28334086",
+    "doi": "10.1093/bioinformatics/btx106",
+    "title": "Pseudoalignment for metagenomic read assignment.",
+    "year": 2017,
+    "abstract": "MOTIVATION: Read assignment is an important first step in many metagenomic analysis workflows, providing the basis for identification and quantification of species. However ambiguity among the sequences of many strains makes it difficult to assign reads at the lowest level of taxonomy, and reads are typically assigned to taxonomic levels where they are unambiguous. We explore connections between metagenomic read assignment and the quantification of transcripts from RNA-Seq data in order to develop novel methods for rapid and accurate quantification of metagenomic strains. RESULTS: We find that the recent idea of pseudoalignment introduced in the RNA-Seq context is highly applicable in the metagenomics setting. When coupled with the Expectation-Maximization (EM) algorithm, reads can be assigned far more accurately and quickly than is currently possible with state of the art software, making it possible and practical for the first time to analyze abundances of individual genomes in metagenomics projects. AVAILABILITY AND IMPLEMENTATION: Pipeline and analysis code can be downloaded from http://github.com/pachterlab/metakallisto. CONTACT: lpachter@math.berkeley.edu.",
+    "source": "manual_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
     "doi": "10.1016/j.ajhg.2013.10.002",
     "openalex_id": "https://openalex.org/W2122374533",
     "pmid": null,
@@ -11135,9 +11145,9 @@
     "pmid": null,
     "title": "Characterization of bacterial community associated to biofilms of corroded oil pipelines from the southeast of Mexico",
     "year": 2006,
-    "abstract": "Microbial communities associated to biofilms promote corrosion of oil pipelines. The community structure of bacteria in the biofilm formed in oil pipelines is the basic knowledge to understand the complexity and mechanisms of metal corrosion. To assess bacterial diversity, biofilm samples were obtained from X52 steel coupons corroded after 40 days of exposure to normal operation and flow conditions. The biofilm samples were directly used to extract metagenomic DNA, which was used as template to amplify 16S ribosomal gene by PCR. The PCR products of 16S ribosomal gene were also employed as template for sulfate-reducing bacteria (SRB) specific nested-PCR and both PCR products were utilized for the construction of gene libraries. The V3 region of the 16S rRNA gene was also amplified to analyse the bacterial diversity by analysis of denaturing gradient gel electrophoresis (DGGE). Ribosomal library and DGGE profiles exhibited limited bacterial diversity, basically including Citrobacter spp., Enterobacter spp. and Halanaerobium spp. while Desulfovibrio alaskensis and a novel clade within the genus Desulfonatronovibrio were detected from the nested PCR library. The biofilm samples were also taken for the isolation of SRB. Desulfovibrio alaskensis and Desulfovibrio capillatus, as well as some strains related to Citrobacter were isolated. SRB consists in a very small proportion of the community and Desulfovibrio spp. were the relatively abundant groups among the SRB. This is the first study directly exploring bacterial diversity in corrosive biofilms associated to steel pipelines subjected to normal operation conditions.",
-    "source": "pubmed_api",
-    "screening_status": "included"
+    "abstract": "",
+    "source": "missing",
+    "screening_status": "excl_no_abstr"
   },
   {
     "doi": "10.1016/j.ympev.2017.03.023",
@@ -11145,9 +11155,9 @@
     "pmid": null,
     "title": "Coral hybridization or phenotypic variation? Genomic data reveal gene flow between Porites lobata and P. Compressa",
     "year": 2017,
-    "abstract": "",
-    "source": "missing",
-    "screening_status": "excl_no_abstr"
+    "abstract": "Major gaps remain in our understanding of the ecology, evolution, biodiversity, biogeography, extinction risk, and adaptive potential of reef building corals. One of the central challenges remains that there are few informative genetic markers for studying boundaries between species, and variation within species. Reduced representation sequencing approaches, such as RADseq (Restriction site Associated DNA sequencing) have great potential for resolving such relationships. However, it is necessary to identify loci in order to make inferences for endosymbiotic organisms such as corals. Here, we examined twenty-one coral holobiont ezRAD libraries from Hawai'i, focusing on P. lobata and P. compressa, two species with contrasting morphology and habitat preference that previous studies have not resolved. We used a combination of de novo assembly and reference mapping approaches to identify and compare loci: we used reference mapping to extract and compare nearly complete mitochondrial genomes, ribosomal arrays, and histone genes. We used de novo clustering and phylogenomic methods to compare the complete holobiont data set with coral and symbiont subsets that map to transcriptomic data. In addition, we used reference assemblies to examine genetic structure from SNPs (Single Nucleotide Polymorphisms). All approaches resolved outgroup taxa but failed to resolve P. lobata and P. compressa as distinct, with mito-nuclear discordance and shared mitochondrial haplotypes within the species complex. The holobiont and 'coral transcriptomic' datasets were highly concordant, revealing stronger genetic structure between sites than between coral morphospecies. These results suggest that either branching morphology is a polymorphic trait, or that these species frequently hybridize. This study provides examples of several approaches to acquire, identify, and compare loci across metagenomic samples such as the coral holobiont while providing insights into the nature of coral variability.",
+    "source": "pubmed_api",
+    "screening_status": "included"
   },
   {
     "doi": "10.1007/s00253-014-6322-2",
@@ -11215,9 +11225,9 @@
     "pmid": null,
     "title": "Isolation and characterization of alkane hydroxylases from a metagenomic library of Pacific deep-sea sediment",
     "year": 2007,
-    "abstract": "",
-    "source": "missing",
-    "screening_status": "excl_no_abstr"
+    "abstract": "Two clones 9E7 and 21G8 in a metagenomic library of the east Pacific deep-sea sediment were found to contain alkane hydroxylase genes (alkB). The whole insert sequences of the two cosmid clones were determined. The insert sequences of 9E7 and 21G8 are 40 and 35 kb, respectively. Besides alkB, several alcohol/aldehyde dehydrogenase genes were also determined. A homolog of rubredoxin 2 of Pseudomonas putida was identified on 9E7 immediately downstream the alkB gene, but was lacking on 21G8. Unlike previous reports, the alkB genes on 9E7 and 21G8 have opposite transcription directions to those of linked alcohol/aldehyde dehydrogenase genes. Phylogenetic analysis put these two deep-sea AlkBs into a unique branch of integral membrane hydroxylases. The two alkB genes (9E7-alkB and 21G8-alkB) were cloned into pCom8 and introduced into two alkB expression host systems P. fluorescens KOB2 Delta 1 and P. putida GPo12 (pGEc47 Delta B). The transformed strains can grow on the n-alkanes from C5 to C16, indicating that both 9E7-AlkB and 21G8-AlkB have a wide substrate range. The data further indicate that the deep sea would be a rich resource for exploring novel alkane-degrading strains and genes.",
+    "source": "pubmed_api",
+    "screening_status": "included"
   },
   {
     "doi": "10.1053/j.gastro.2019.01.022",
@@ -11235,9 +11245,9 @@
     "pmid": null,
     "title": "Characterization of an Anaerobic, Thermophilic, Alkaliphilic, High Lignocellulosic Biomass-Degrading Bacterial Community, ISHI-3, Isolated from Biocompost",
     "year": 2018,
-    "abstract": "The generation of a complex microbial consortium is a promising approach for efficient biomass decomposition. An anaerobic thermophilic alkaliphilic microbial consortium with efficient degradation ability was screened from bovine manure compost using non-pretreated milling corn stover (CS) and rice straw (RS). A stable microbial consortium ISHI-3 with high degradation ability for CS and RS was isolated by the roll tube technique. ISHI-3 comprised Herbivorax saccincola and bacteria belonging to the classes Pelotomaculum, Tepidanaerobacter, and Tepidimicrobium, as determined by DGGE of the PCR-generated 16S rRNA genes. Furthermore, metagenomics analysis using a 16S rRNA library was carried out to determine the bacterial distribution during degradation of CS and RS. H. saccincola and bacteria belonging to Pelotomaculum were relatively abundant in the beginning to middle periods of culture with CS and RS whereas bacteria belonging to Tepidanaerobacter and Tepidimicrobium gradually increased in the population during the later stages. To understand the role of non-cellulolytic bacteria in the consortium, novel strains ET1 and GL4, which were most closely related to Tepidimicrobium ferriphilum and Tepidanaerobacter acetatoxydans, were isolated from ISHI-3. Based on their carbon source usage, morphology, and phylogenetic analysis, we propose that strains ET1 and GL4 should be classified as a novel genus or species. Bacteria ET1 and GL4 can utilize different organic compounds as carbon and energy sources such as organic acids, alcohols, sugars, and amino acids, showing a preference for organic acids and alcohols rather than sugars such as glucose and cellobiose. These results indicated that ET1 and GL4 help to accelerate efficient lignocellulose degradation of H. saccincola.",
-    "source": "pubmed_api",
-    "screening_status": "included"
+    "abstract": "",
+    "source": "missing",
+    "screening_status": "excl_no_abstr"
   },
   {
     "doi": "10.1016/j.procbio.2024.09.015",
@@ -11275,9 +11285,9 @@
     "pmid": null,
     "title": "mEnrich-seq: methylation-guided enrichment sequencing of bacterial taxa of interest from microbiome",
     "year": 2024,
-    "abstract": "Metagenomics has enabled the comprehensive study of microbiomes. However, many applications would benefit from a method that sequences specific bacterial taxa of interest, but not most background taxa. We developed mEnrich-seq (in which 'm' stands for methylation and seq for sequencing) for enriching taxa of interest from metagenomic DNA before sequencing. The core idea is to exploit the self versus nonself differentiation by natural bacterial DNA methylation and rationally choose methylation-sensitive restriction enzymes, individually or in combination, to deplete host and background taxa while enriching targeted taxa. This idea is integrated with library preparation procedures and applied in several applications to enrich (up to 117-fold) pathogenic or beneficial bacteria from human urine and fecal samples, including species that are hard to culture or of low abundance. We assessed 4,601 bacterial strains with mapped methylomes so far and showed broad applicability of mEnrich-seq. mEnrich-seq provides microbiome researchers with a versatile and cost-effective approach for selective sequencing of diverse taxa of interest.",
-    "source": "pubmed_api",
-    "screening_status": "included"
+    "abstract": "",
+    "source": "missing",
+    "screening_status": "excl_no_abstr"
   },
   {
     "doi": "10.1007/978-1-0716-1390-0_8",
@@ -11315,9 +11325,9 @@
     "pmid": null,
     "title": "Metagenomic immunoglobulin sequencing reveals IgA coating of microbial strains in the healthy human gut",
     "year": 2025,
-    "abstract": "IgA, the primary human antibody secreted from the gut mucosa, shapes the intestinal microbiota. Methodological limitations have hindered defining which microbial strains are targeted by IgA and the implications of binding. Here we develop a technique, metagenomic immunoglobulin sequencing (MIg-seq), that provides strain-level resolution of microbes coated by IgA and use it to determine IgA coating levels for 3,520 gut microbiome strains in healthy human faeces. We find that both health and disease-associated bacteria are targeted by IgA. Microbial genes are highly predictive of IgA binding levels; in particular, mucus degradation genes are correlated with high binding, and replication rates are significantly reduced for microbes bound by IgA. We demonstrate that IgA binding is more correlated with host immune status than traditional relative abundance measures of microbial community composition. This study introduces a powerful technique for assessing strain-level IgA binding in human stool, paving the way for deeper understanding of IgA-based host-microbe interactions.",
-    "source": "pubmed_api",
-    "screening_status": "included"
+    "abstract": "",
+    "source": "missing",
+    "screening_status": "excl_no_abstr"
   },
   {
     "doi": "10.1016/j.syapm.2020.126128",
@@ -11385,9 +11395,9 @@
     "pmid": null,
     "title": "Metagenomic analyses uncover the differential effect of azide treatment on bacterial community structure by enriching a specific Cyanobacteria present in a saline-alkaline environmental sample",
     "year": 2020,
-    "abstract": "Treatment of environmental samples under field conditions may require the application of chemical preservatives, although their use sometimes produces changes in the microbial communities. Sodium azide, a commonly used preservative, is known to differentially affect the growth of bacteria. Application of azide and darkness incubation to Isabel soda lake water samples induced changes in the structure of the bacterial community, as assessed by partial 16S rRNA gene pyrosequencing. Untreated water samples (WU) were dominated by gammaproteobacterial sequences accounting for 86%, while in the azide-treated (WA) samples, this group was reduced to 33% abundance, and cyanobacteria-related sequences became dominant with 53%. Shotgun sequencing and genome recruitment analyses pointed to Halomonas campanensis strain LS21 (genome size 4.07 Mbp) and Synechococcus sp. RS9917 (2.58 Mbp) as the higher recruiting genomes from the sequence reads of WA and WU environmental libraries, respectively, covering nearly the complete genomes. Combined treatment of water samples with sodium azide and darkness has proven effective on the selective enrichment of a cyanobacterial group. This approach may allow the complete (or almost-complete) genome sequencing of Cyanobacteria from metagenomic DNA of different origins, and thus increasing the number of the underrepresented cyanobacterial genomes in the databases.",
-    "source": "pubmed_api",
-    "screening_status": "included"
+    "abstract": "",
+    "source": "missing",
+    "screening_status": "excl_no_abstr"
   },
   {
     "doi": "10.1016/j.procbio.2024.03.001",
@@ -11405,9 +11415,9 @@
     "pmid": null,
     "title": "Nucleic Acid Isolation from Environmental Aqueous Samples",
     "year": 2005,
-    "abstract": "",
-    "source": "missing",
-    "screening_status": "excl_no_abstr"
+    "abstract": "The application of molecular techniques has revolutionized freshwater and marine ecology, especially for plankton research. Methods, such as denatured gradient gel electrophoresis (DGGE), temperature gradient gel electrophoresis (TGGE), and single-strand conformation polymorphism (SSCP), together with environmental clone libraries, have unraveled an unexpected biodiversity of organisms in the water column. Molecular probes are just entering the field of commercialization for monitoring toxic algal blooms. Genomics and metagenomics were recently introduced into marine biology. At the basis of all molecular approaches is the isolation of nucleic acids from cultures, tissue, or environmental samples. Here, we summarize methods, quality controls, and hints for sample treatment to reliably isolate nucleic acids, both DNA and RNA, from environmental aqueous samples. This chapter not only is directed to researchers inexperienced with such methods but also is an aid to those already working in the field. It may be used as a step-by-step guide for nucleic acid isolation from field samples, and we make suggestions for subsequent use of the DNA/RNA.",
+    "source": "pubmed_api",
+    "screening_status": "included"
   },
   {
     "doi": "10.1016/j.fbio.2023.103550",
@@ -11505,9 +11515,9 @@
     "pmid": null,
     "title": "Development of a growth-dependent selection system for identification of l-threonine aldolases",
     "year": 2015,
-    "abstract": "",
-    "source": "missing",
-    "screening_status": "excl_no_abstr"
+    "abstract": "Threonine aldolases (TAs) are useful enzymes for the synthesis of β-hydroxy-α-amino acids due to their capability to catalyze asymmetric aldol reactions. Starting from two prochiral compounds, an aldehyde and glycine, two chiral stereocenters were formed in a single step via C-C bond formation. Owing to poor diastereoselectivity and low activity, the enzymatic synthesis of β-hydroxy-α-amino acids by TAs is still a challenge. For identification of new TAs, a growth-dependent selection system in Pseudomonas putida KT2440 has been developed. This bacterium is able to use aromatic compounds such as benzaldehyde, which is the cleavage product of the TA-mediated retro-aldol reaction of phenylserine, as sole carbon source via the β-ketoadipate pathway. With DL-threo-β-phenylserine as sole carbon source, this strain showed only slight growth in minimal medium. This growth deficiency can be restored by introducing and expressing genes encoding TAs. In order to develop a highly efficient selection system, the gene taPp of P. putida KT2440 encoding a TA was successfully deleted by replacement with an antibiotic resistance cassette. Different growth studies were carried out to prove the operability of the selection system. Genes encoding for L- and D-specific TAs (L-TA genes of Escherichia coli (ltaE) and Saccharomyces cerevisiae (gly1) and D-TA gene of Achromobacter xylosoxidans (dtaAX)) were introduced into the selection strain P. putida KT2440ΔtaPp, followed by cultivation on minimal medium supplemented with DL-threo-β-phenylserine. The results demonstrate that only the selection strains with plasmid-encoded L-TAs were able to grow on this racemic amino acid, whereas the corresponding strain harboring the gene coding for a D-specific TA showed no growth. In summary, it can be stated that a powerful screening tool was developed to identify easily by growth new L-specific threonine aldolases or other enzymes from genomic or metagenomic libraries liberating benzaldehyde.",
+    "source": "pubmed_api",
+    "screening_status": "included"
   },
   {
     "doi": "10.1007/bf02933064",
@@ -11645,9 +11655,9 @@
     "pmid": null,
     "title": "Comparative analysis of oligonucleotide primers for high-throughput screening of genes encoding adenylation domains of nonribosomal peptide synthetases in actinomycetes",
     "year": 2015,
-    "abstract": "",
-    "source": "missing",
-    "screening_status": "excl_no_abstr"
+    "abstract": "In the biosynthesis of diverse natural bioactive products the adenylation domains (ADs) of nonribosomal peptide synthetases select specific precursors from the cellular pool and activate them for further incorporation into the scaffold of the final compound. Therefore, the drug discovery programs employing PCR-based screening studies of microbial collections or metagenomic libraries often use AD-coding genes as markers of relevant biosynthetic gene clusters. However, due to significant sequence diversity of ADs, the conventional approach using only one primer pair in a single screening experiment could be insufficient for maximal coverage of AD abundance. In this study, the widely used primer pair A3F/A7R was compared with the newly designed aa194F/aa413R one by 454 pyrosequencing of two sets of actinomycete strains from highly dissimilar environments: subseafloor sediments and forest soil. Individually, none of the primer pairs was able to cover the overall diversity of ADs. However, due to slightly shifted specificity of the primer pairs, the total number and diversity of identified ADs were noticeably extended when both primer pairs were used in a single assay. Additionally, the efficiency of AD detection by different primer combinations was confirmed on the model of Salinispora tropica genomic DNA of known sequence.",
+    "source": "pubmed_api",
+    "screening_status": "included"
   },
   {
     "doi": "10.1007/s12038-019-9934-y",
@@ -11705,9 +11715,9 @@
     "pmid": null,
     "title": "Where the future went",
     "year": 2005,
-    "abstract": "In response to market trends and patenting laws, genomics companies are adapting their strategies",
-    "source": "pubmed_api",
-    "screening_status": "included"
+    "abstract": "",
+    "source": "missing",
+    "screening_status": "excl_no_abstr"
   },
   {
     "doi": "10.1038/jid.2014.171",
@@ -11865,9 +11875,9 @@
     "pmid": null,
     "title": "Xenobiotic degradation promotes enrichment but not dissemination of antibiotic resistance genes in activated sludge",
     "year": 2025,
-    "abstract": "",
-    "source": "missing",
-    "screening_status": "excl_no_abstr"
+    "abstract": "Activated sludge in wastewater treatment bioreactors plays a pivotal role in xenobiotic degradation but is also regarded as a hotspot for the dissemination of antibiotic resistance genes (ARGs). Yet, it remains unclear whether pollutant degradation itself also creates conditions that facilitate ARG spread. To address this, we developed a xenobiotic degradation gene (XDG) database covering 22 degradation pathways. Using this database, we analyzed over 30,000 complete bacterial genomes and identified widespread co-occurrence of ARGs and XDGs, particularly within Pseudomonadota and Campylobacterota. Metagenomic profiling of 119 activated sludge samples further revealed strong positive correlations (Pearson's r > 0.8) between XDG and intrinsic ARGs, especially, modules involved in aromatic ring cleavage showed the highest correlations with ARGs. However, only 30.9 % of ARG-HGT events were found in MAGs carrying XDGs, and genome-level proximity analysis indicated that such microorganisms did not exhibit higher horizontal transfer potential. Cultivation-based experiments revealed that Pseudomonas strains with high degradation capacity carried intrinsic but not mobile ARGs. Together, these results demonstrate that xenobiotic degradation promotes ARG enrichment primarily through shifts in community composition rather than by enhancing gene mobility.",
+    "source": "pubmed_api",
+    "screening_status": "included"
   },
   {
     "doi": "10.1016/j.jid.2018.06.100",

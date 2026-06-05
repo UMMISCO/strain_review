@@ -398,5 +398,25 @@
     "abstract": "Functional screening of a metagenomic library of termite hindgut identified an overlapping gene cluster encoding the phosphotransferase system (PTS) components, which consisted of a glucoside specific PTS enzyme II gene (glu1923) and a glycoside hydrolase gene (glu1392). Hydrolytic experiments revealed that the combined effect of Glu1923 and Glu1392 was responsible for the utilization of glucosidic substrates in recombinant Escherichia coli (E. coli) strains. Yeast two hybrid analysis suggested that there was an interaction between Glu1923 and Glu1392, and the domain EIIA of Glu1923 played an important role for the interaction. In addition, the hydrolase Glu1392 displayed hydrolysis ability toward cellobiose and maltose, and had a very high tolerance to glucose with a Ki value of 2.25M. These properties make Glu1392 an interesting candidate in biotechnology applications after further study.",
     "source": "pubmed_api",
     "screening_status": "included"
+  },
+  {
+    "doi": "10.1007/s00253-014-6333-z",
+    "openalex_id": "https://openalex.org/W2053236744",
+    "pmid": null,
+    "title": "Development of a growth-dependent selection system for identification of l-threonine aldolases",
+    "year": 2015,
+    "abstract": "Threonine aldolases (TAs) are useful enzymes for the synthesis of β-hydroxy-α-amino acids due to their capability to catalyze asymmetric aldol reactions. Starting from two prochiral compounds, an aldehyde and glycine, two chiral stereocenters were formed in a single step via C-C bond formation. Owing to poor diastereoselectivity and low activity, the enzymatic synthesis of β-hydroxy-α-amino acids by TAs is still a challenge. For identification of new TAs, a growth-dependent selection system in Pseudomonas putida KT2440 has been developed. This bacterium is able to use aromatic compounds such as benzaldehyde, which is the cleavage product of the TA-mediated retro-aldol reaction of phenylserine, as sole carbon source via the β-ketoadipate pathway. With DL-threo-β-phenylserine as sole carbon source, this strain showed only slight growth in minimal medium. This growth deficiency can be restored by introducing and expressing genes encoding TAs. In order to develop a highly efficient selection system, the gene taPp of P. putida KT2440 encoding a TA was successfully deleted by replacement with an antibiotic resistance cassette. Different growth studies were carried out to prove the operability of the selection system. Genes encoding for L- and D-specific TAs (L-TA genes of Escherichia coli (ltaE) and Saccharomyces cerevisiae (gly1) and D-TA gene of Achromobacter xylosoxidans (dtaAX)) were introduced into the selection strain P. putida KT2440ΔtaPp, followed by cultivation on minimal medium supplemented with DL-threo-β-phenylserine. The results demonstrate that only the selection strains with plasmid-encoded L-TAs were able to grow on this racemic amino acid, whereas the corresponding strain harboring the gene coding for a D-specific TA showed no growth. In summary, it can be stated that a powerful screening tool was developed to identify easily by growth new L-specific threonine aldolases or other enzymes from genomic or metagenomic libraries liberating benzaldehyde.",
+    "source": "pubmed_api",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1007/s10482-015-0557-5",
+    "openalex_id": "https://openalex.org/W1619573632",
+    "pmid": null,
+    "title": "Comparative analysis of oligonucleotide primers for high-throughput screening of genes encoding adenylation domains of nonribosomal peptide synthetases in actinomycetes",
+    "year": 2015,
+    "abstract": "In the biosynthesis of diverse natural bioactive products the adenylation domains (ADs) of nonribosomal peptide synthetases select specific precursors from the cellular pool and activate them for further incorporation into the scaffold of the final compound. Therefore, the drug discovery programs employing PCR-based screening studies of microbial collections or metagenomic libraries often use AD-coding genes as markers of relevant biosynthetic gene clusters. However, due to significant sequence diversity of ADs, the conventional approach using only one primer pair in a single screening experiment could be insufficient for maximal coverage of AD abundance. In this study, the widely used primer pair A3F/A7R was compared with the newly designed aa194F/aa413R one by 454 pyrosequencing of two sets of actinomycete strains from highly dissimilar environments: subseafloor sediments and forest soil. Individually, none of the primer pairs was able to cover the overall diversity of ADs. However, due to slightly shifted specificity of the primer pairs, the total number and diversity of identified ADs were noticeably extended when both primer pairs were used in a single assay. Additionally, the efficiency of AD detection by different primer combinations was confirmed on the model of Salinispora tropica genomic DNA of known sequence.",
+    "source": "pubmed_api",
+    "screening_status": "included"
   }
 ]

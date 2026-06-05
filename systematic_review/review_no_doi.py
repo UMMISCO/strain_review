@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+systematic_review/review_no_doi.py#!/usr/bin/env python3
 """
 Interactive CLI to review the ~80 records that were auto-excluded for lacking a DOI.
 
@@ -27,6 +27,7 @@ Usage:
 
 Requires: pip install rich requests
 """
+from __future__ import annotations
 
 import json
 import re
@@ -62,7 +63,7 @@ PROGRESS_PATH     = RESULTS_DIR / "no_doi_review.json"
 
 PUBMED_ESEARCH = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
 PUBMED_EFETCH  = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
-EMAIL          = "add a mail"
+EMAIL          = "baptiste.hennecart@ird.fr"
 DELAY          = 0.12
 
 ABSTRACT_PREVIEW_LEN = 600

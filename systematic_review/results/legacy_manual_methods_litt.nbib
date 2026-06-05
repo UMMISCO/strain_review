@@ -4431,3 +4431,85 @@ AID - 33869 [pii]
 AID - 10.1038/s41467-022-33869-7 [doi]
 PST - epublish
 SO  - Nat Commun. 2022 Oct 28;13(1):6430. doi: 10.1038/s41467-022-33869-7.
+
+PMID- 28334086
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20180503
+LR  - 20220318
+IS  - 1367-4811 (Electronic)
+IS  - 1367-4803 (Print)
+IS  - 1367-4803 (Linking)
+VI  - 33
+IP  - 14
+DP  - 2017 Jul 15
+TI  - Pseudoalignment for metagenomic read assignment.
+PG  - 2082-2088
+LID - 10.1093/bioinformatics/btx106 [doi]
+AB  - MOTIVATION: Read assignment is an important first step in many metagenomic 
+      analysis workflows, providing the basis for identification and quantification of 
+      species. However ambiguity among the sequences of many strains makes it difficult 
+      to assign reads at the lowest level of taxonomy, and reads are typically assigned 
+      to taxonomic levels where they are unambiguous. We explore connections between 
+      metagenomic read assignment and the quantification of transcripts from RNA-Seq 
+      data in order to develop novel methods for rapid and accurate quantification of 
+      metagenomic strains. RESULTS: We find that the recent idea of pseudoalignment 
+      introduced in the RNA-Seq context is highly applicable in the metagenomics 
+      setting. When coupled with the Expectation-Maximization (EM) algorithm, reads can 
+      be assigned far more accurately and quickly than is currently possible with state 
+      of the art software, making it possible and practical for the first time to 
+      analyze abundances of individual genomes in metagenomics projects. AVAILABILITY 
+      AND IMPLEMENTATION: Pipeline and analysis code can be downloaded from 
+      http://github.com/pachterlab/metakallisto. CONTACT: lpachter@math.berkeley.edu.
+CI  - © The Author (2017). Published by Oxford University Press. All rights reserved. 
+      For Permissions, please email: journals.permissions@oup.com
+FAU - Schaeffer, L
+AU  - Schaeffer L
+AD  - Department of Molecular and Cell Biology, UC Berkeley, Berkeley, CA, USA.
+FAU - Pimentel, H
+AU  - Pimentel H
+AD  - Department of Genetics, Stanford University, Stanford, CA, USA.
+FAU - Bray, N
+AU  - Bray N
+AD  - Department of Molecular and Cell Biology and Innovative Genomics Institute, UC 
+      Berkeley, Berkeley, CA, USA.
+FAU - Melsted, P
+AU  - Melsted P
+AD  - Faculty of Industrial Engineering, Mechanical Engineering and Computer Science, 
+      University of Iceland, Reykjavik, Iceland.
+FAU - Pachter, L
+AU  - Pachter L
+AD  - Department of Molecular and Cell Biology, UC Berkeley, Berkeley, CA, USA.
+AD  - Departments of Mathematics and Computer Science, UC Berkeley, Berkeley, CA, USA.
+LA  - eng
+GR  - R01 DK094699/DK/NIDDK NIH HHS/United States
+GR  - R01 HG006129/HG/NHGRI NIH HHS/United States
+PT  - Journal Article
+PL  - England
+TA  - Bioinformatics
+JT  - Bioinformatics (Oxford, England)
+JID - 9808944
+SB  - IM
+MH  - Algorithms
+MH  - Bacteria/*genetics/isolation & purification
+MH  - *Genome, Bacterial
+MH  - Metagenomics/*methods
+MH  - Sequence Analysis, DNA/*methods
+MH  - Sequence Analysis, RNA/methods
+MH  - *Software
+PMC - PMC5870846
+EDAT- 2017/03/24 06:00
+MHDA- 2018/05/04 06:00
+PMCR- 2018/07/15
+CRDT- 2017/03/24 06:00
+PHST- 2016/10/18 00:00 [received]
+PHST- 2017/02/17 00:00 [accepted]
+PHST- 2017/03/24 06:00 [pubmed]
+PHST- 2018/05/04 06:00 [medline]
+PHST- 2017/03/24 06:00 [entrez]
+PHST- 2018/07/15 00:00 [pmc-release]
+AID - 3038398 [pii]
+AID - btx106 [pii]
+AID - 10.1093/bioinformatics/btx106 [doi]
+PST - ppublish
+SO  - Bioinformatics. 2017 Jul 15;33(14):2082-2088. doi: 10.1093/bioinformatics/btx106.

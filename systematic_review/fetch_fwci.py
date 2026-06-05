@@ -1,10 +1,11 @@
 """
 Retrieves Field-Weighted Citation Impact (FWCI) from OpenAlex for all included studies.
-Output: results/fwci.csv  (columns: doi, openalex_id, fwci)
+Output: results/fwci.csv  (columns: doi, openalex_id, fwci, cited_by_count, subfield, publication_type)
 
 FWCI normalises citation counts by document type, subfield, and publication year,
 so values above 1.0 indicate above-average citation impact for the field.
 """
+from __future__ import annotations
 
 import csv
 import json
@@ -39,7 +40,7 @@ def normalize_doi(doi) -> str | None:
     return doi if doi.startswith('10.') else None
 
 
-SELECT_FIELDS = "id,doi,fwci,primary_topic,type"
+SELECT_FIELDS = "id,doi,fwci,cited_by_count,primary_topic,type"
 
 
 def fetch_fwci_batch(dois: list[str]) -> list[dict]:
@@ -65,6 +66,7 @@ def extract_fields(work: dict) -> dict:
     return {
         "openalex_id":       work.get("id"),
         "fwci":              work.get("fwci"),
+        "cited_by_count":    work.get("cited_by_count"),
         "subfield":          subfield,
         "publication_type":  work.get("type"),
     }
@@ -138,9 +140,10 @@ for r in included:
     doi = normalize_doi(r.get("doi"))
     entry = oa_by_doi.get(doi) if doi else None
     rows.append({
-        "doi":         doi or "",
-        "openalex_id": entry["openalex_id"] if entry else None,
-        "fwci":        entry["fwci"]        if entry else None,
+        "doi":              doi or "",
+        "openalex_id":      entry["openalex_id"]      if entry else None,
+        "fwci":             entry["fwci"]             if entry else None,
+        "cited_by_count":   entry["cited_by_count"]   if entry else None,
         "subfield":         entry["subfield"]         if entry else None,
         "publication_type": entry["publication_type"] if entry else None,
     })
@@ -148,7 +151,7 @@ for r in included:
 # ── Save ───────────────────────────────────────────────────────────────────────
 out_path = RESULTS_DIR / "fwci.csv"
 with open(out_path, "w", newline="", encoding="utf-8") as f:
-    writer = csv.DictWriter(f, fieldnames=["doi", "openalex_id", "fwci", "subfield", "publication_type"])
+    writer = csv.DictWriter(f, fieldnames=["doi", "openalex_id", "fwci", "cited_by_count", "subfield", "publication_type"])
     writer.writeheader()
     writer.writerows(rows)
 

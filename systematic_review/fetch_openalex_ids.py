@@ -2,6 +2,7 @@
   python fetch_openalex_ids.py --doi <doi>   → print OpenAlex WID
   python fetch_openalex_ids.py --wid <wid>   → print DOI
 """
+from __future__ import annotations
 
 import json, sys, urllib.request
 from pathlib import Path

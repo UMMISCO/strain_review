@@ -470,6 +470,26 @@
     "screening_status": "included"
   },
   {
+    "pmid": "28334086",
+    "doi": "10.1093/bioinformatics/btx106",
+    "title": "Pseudoalignment for metagenomic read assignment.",
+    "year": 2017,
+    "abstract": "MOTIVATION: Read assignment is an important first step in many metagenomic analysis workflows, providing the basis for identification and quantification of species. However ambiguity among the sequences of many strains makes it difficult to assign reads at the lowest level of taxonomy, and reads are typically assigned to taxonomic levels where they are unambiguous. We explore connections between metagenomic read assignment and the quantification of transcripts from RNA-Seq data in order to develop novel methods for rapid and accurate quantification of metagenomic strains. RESULTS: We find that the recent idea of pseudoalignment introduced in the RNA-Seq context is highly applicable in the metagenomics setting. When coupled with the Expectation-Maximization (EM) algorithm, reads can be assigned far more accurately and quickly than is currently possible with state of the art software, making it possible and practical for the first time to analyze abundances of individual genomes in metagenomics projects. AVAILABILITY AND IMPLEMENTATION: Pipeline and analysis code can be downloaded from http://github.com/pachterlab/metakallisto. CONTACT: lpachter@math.berkeley.edu.",
+    "source": "manual_nbib",
+    "openalex_id": null,
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1016/j.ympev.2017.03.023",
+    "openalex_id": "https://openalex.org/W2600623831",
+    "pmid": null,
+    "title": "Coral hybridization or phenotypic variation? Genomic data reveal gene flow between Porites lobata and P. Compressa",
+    "year": 2017,
+    "abstract": "Major gaps remain in our understanding of the ecology, evolution, biodiversity, biogeography, extinction risk, and adaptive potential of reef building corals. One of the central challenges remains that there are few informative genetic markers for studying boundaries between species, and variation within species. Reduced representation sequencing approaches, such as RADseq (Restriction site Associated DNA sequencing) have great potential for resolving such relationships. However, it is necessary to identify loci in order to make inferences for endosymbiotic organisms such as corals. Here, we examined twenty-one coral holobiont ezRAD libraries from Hawai'i, focusing on P. lobata and P. compressa, two species with contrasting morphology and habitat preference that previous studies have not resolved. We used a combination of de novo assembly and reference mapping approaches to identify and compare loci: we used reference mapping to extract and compare nearly complete mitochondrial genomes, ribosomal arrays, and histone genes. We used de novo clustering and phylogenomic methods to compare the complete holobiont data set with coral and symbiont subsets that map to transcriptomic data. In addition, we used reference assemblies to examine genetic structure from SNPs (Single Nucleotide Polymorphisms). All approaches resolved outgroup taxa but failed to resolve P. lobata and P. compressa as distinct, with mito-nuclear discordance and shared mitochondrial haplotypes within the species complex. The holobiont and 'coral transcriptomic' datasets were highly concordant, revealing stronger genetic structure between sites than between coral morphospecies. These results suggest that either branching morphology is a polymorphic trait, or that these species frequently hybridize. This study provides examples of several approaches to acquire, identify, and compare loci across metagenomic samples such as the coral holobiont while providing insights into the nature of coral variability.",
+    "source": "pubmed_api",
+    "screening_status": "included"
+  },
+  {
     "doi": "10.1007/978-1-4939-6750-6_13",
     "openalex_id": "https://openalex.org/W2582675977",
     "pmid": null,

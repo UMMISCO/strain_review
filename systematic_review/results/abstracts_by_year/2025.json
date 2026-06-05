@@ -1090,16 +1090,6 @@
     "screening_status": "included"
   },
   {
-    "doi": "10.1038/s41564-024-01887-4",
-    "openalex_id": "https://openalex.org/W4405995961",
-    "pmid": null,
-    "title": "Metagenomic immunoglobulin sequencing reveals IgA coating of microbial strains in the healthy human gut",
-    "year": 2025,
-    "abstract": "IgA, the primary human antibody secreted from the gut mucosa, shapes the intestinal microbiota. Methodological limitations have hindered defining which microbial strains are targeted by IgA and the implications of binding. Here we develop a technique, metagenomic immunoglobulin sequencing (MIg-seq), that provides strain-level resolution of microbes coated by IgA and use it to determine IgA coating levels for 3,520 gut microbiome strains in healthy human faeces. We find that both health and disease-associated bacteria are targeted by IgA. Microbial genes are highly predictive of IgA binding levels; in particular, mucus degradation genes are correlated with high binding, and replication rates are significantly reduced for microbes bound by IgA. We demonstrate that IgA binding is more correlated with host immune status than traditional relative abundance measures of microbial community composition. This study introduces a powerful technique for assessing strain-level IgA binding in human stool, paving the way for deeper understanding of IgA-based host-microbe interactions.",
-    "source": "pubmed_api",
-    "screening_status": "included"
-  },
-  {
     "doi": "10.1016/j.jmb.2025.169159",
     "openalex_id": "https://openalex.org/W4409627748",
     "pmid": null,
@@ -1126,6 +1116,16 @@
     "title": "Functional metaproteomics for enzyme discovery",
     "year": 2025,
     "abstract": "Discovery of microbial biocatalysts traditionally relied on activity screening of isolated bacterial strains. However, since most microorganisms cannot be cultivated in the lab, such an approach leaves the majority of the microbial enzyme diversity untapped. Metagenomic approaches, in which the DNA from a microbial community is directly isolated and then used either for the creation of an expression library or for sequencing and metagenome annotation have alleviated this shortcoming to an extent, but have their own limitations: the generation of large expression libraries is time-consuming and their screening is costly, while metagenome annotation can infer biocatalytic function only from prior knowledge. We have thus developed a functional metaproteomic approach, which combines the immediacy of traditional activity screening with the comprehensiveness of a meta-omics approach. Briefly, the whole metaproteome of an environmental sample is separated on a 2-D gel, biocatalytically active proteins are visualized in-gel through zymography, and those candidate biocatalysts are then identified through mass spectrometry, searching against a metagenome-derived database obtained from the very same environmental sample. Here we explain the process in detail, with a focus on esterases, and give guidelines on how to develop a functional metaproteomic workflow for enzyme discovery.",
+    "source": "pubmed_api",
+    "screening_status": "included"
+  },
+  {
+    "doi": "10.1016/j.biortech.2025.133748",
+    "openalex_id": "https://openalex.org/W4416822342",
+    "pmid": null,
+    "title": "Xenobiotic degradation promotes enrichment but not dissemination of antibiotic resistance genes in activated sludge",
+    "year": 2025,
+    "abstract": "Activated sludge in wastewater treatment bioreactors plays a pivotal role in xenobiotic degradation but is also regarded as a hotspot for the dissemination of antibiotic resistance genes (ARGs). Yet, it remains unclear whether pollutant degradation itself also creates conditions that facilitate ARG spread. To address this, we developed a xenobiotic degradation gene (XDG) database covering 22 degradation pathways. Using this database, we analyzed over 30,000 complete bacterial genomes and identified widespread co-occurrence of ARGs and XDGs, particularly within Pseudomonadota and Campylobacterota. Metagenomic profiling of 119 activated sludge samples further revealed strong positive correlations (Pearson's r > 0.8) between XDG and intrinsic ARGs, especially, modules involved in aromatic ring cleavage showed the highest correlations with ARGs. However, only 30.9 % of ARG-HGT events were found in MAGs carrying XDGs, and genome-level proximity analysis indicated that such microorganisms did not exhibit higher horizontal transfer potential. Cultivation-based experiments revealed that Pseudomonas strains with high degradation capacity carried intrinsic but not mobile ARGs. Together, these results demonstrate that xenobiotic degradation promotes ARG enrichment primarily through shifts in community composition rather than by enhancing gene mobility.",
     "source": "pubmed_api",
     "screening_status": "included"
   }

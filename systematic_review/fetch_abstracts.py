@@ -38,6 +38,7 @@ Record schema
     "screening_status": "included" | "excl_no_doi" | "excl_no_abstr"
   }
 """
+from __future__ import annotations
 
 import json
 import re
@@ -51,7 +52,7 @@ import requests
 RESULTS_DIR    = Path(__file__).parent / "results"
 PUBMED_ESEARCH = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
 PUBMED_EFETCH  = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
-EMAIL          = "ADD MAIL"  # 10 req/s instead of 3
+EMAIL          = "baptiste.hennecart@ird.fr"  # 10 req/s instead of 3
 DELAY          = 0.11                         # ~9 req/s
 
 
@@ -267,14 +268,45 @@ def fetch_missing_abstracts(all_records: list[dict],
                             api_candidates: list[dict]) -> list[dict]:
     """
     For OpenAlex records without an abstract, attempt PubMed API retrieval.
+    Skips any DOI that already has an abstract in the existing abstracts.json
+    (idempotent: re-running never changes a previously resolved record).
     Appends results to all_records and returns the complete list.
     """
+    # Load all previously attempted DOIs from abstracts.json to ensure
+    # idempotency: re-running never changes a previously resolved record,
+    # including ones that returned no abstract ("missing").
+    existing_abstract: dict[str, str] = {}
+    existing_source:   dict[str, str] = {}
+    previously_tried:  set[str]       = set()
+    _abs_path = RESULTS_DIR / "abstracts.json"
+    if _abs_path.exists():
+        import json as _json
+        for r in _json.loads(_abs_path.read_text()):
+            d = r.get("doi")
+            if not d:
+                continue
+            src = r.get("source", "")
+            if src in ("pubmed_api", "missing"):
+                previously_tried.add(d)
+            if r.get("abstract"):
+                existing_abstract[d] = r["abstract"]
+                existing_source[d]   = src
+
+    n_cached  = sum(1 for rec in api_candidates if rec.get("doi") in previously_tried)
+    n_fetch   = len(api_candidates) - n_cached
     print(f"\n[Screening] Step 2 — fetching abstracts via PubMed API "
-          f"for {len(api_candidates)} records with DOI but no abstract ...")
+          f"for {n_fetch} records ({n_cached} reused from previous run) ...")
 
     for i, rec in enumerate(api_candidates, 1):
         doi = rec["doi"]
-        if doi:
+        if doi and doi in previously_tried:
+            if doi in existing_abstract:
+                rec["abstract"] = existing_abstract[doi]
+                rec["source"]   = existing_source.get(doi, "pubmed_api")
+            else:
+                rec["source"] = "missing"
+            print(f"  [{i}/{len(api_candidates)}] {doi} ... cached ({rec['source']})")
+        elif doi:
             print(f"  [{i}/{len(api_candidates)}] {doi}", end=" ... ", flush=True)
             abstract = pubmed_abstract_by_doi(doi)
             time.sleep(DELAY)
