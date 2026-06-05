@@ -1,4 +1,4 @@
-systematic_review/review_no_doi.py#!/usr/bin/env python3
+#!/usr/bin/env python3
 """
 Interactive CLI to review the ~80 records that were auto-excluded for lacking a DOI.
 
@@ -63,8 +63,15 @@ PROGRESS_PATH     = RESULTS_DIR / "no_doi_review.json"
 
 PUBMED_ESEARCH = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
 PUBMED_EFETCH  = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
-EMAIL          = "baptiste.hennecart@ird.fr"
 DELAY          = 0.12
+
+_secret = Path(__file__).parent / "secret.txt"
+EMAIL: str = ""
+if _secret.exists():
+    for _line in _secret.read_text().splitlines():
+        if _line.startswith("EMAIL="):
+            EMAIL = _line.split("=", 1)[1].strip()
+            break
 
 ABSTRACT_PREVIEW_LEN = 600
 

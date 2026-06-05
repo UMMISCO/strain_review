@@ -52,8 +52,15 @@ import requests
 RESULTS_DIR    = Path(__file__).parent / "results"
 PUBMED_ESEARCH = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
 PUBMED_EFETCH  = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
-EMAIL          = "baptiste.hennecart@ird.fr"  # 10 req/s instead of 3
 DELAY          = 0.11                         # ~9 req/s
+
+_secret = Path(__file__).parent / "secret.txt"
+EMAIL: str = ""
+if _secret.exists():
+    for _line in _secret.read_text().splitlines():
+        if _line.startswith("EMAIL="):
+            EMAIL = _line.split("=", 1)[1].strip()
+            break
 
 
 # ══════════════════════════════════════════════════════════════════════════════
