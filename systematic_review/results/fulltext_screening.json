@@ -861,7 +861,7 @@
     "characteristics": {
       "tool_name": "Floria",
       "year": 2024,
-      "method_category": "de_novo_long",
+      "method_category": "haplotype_reconstruction",
       "approach": "hybrid",
       "input_type": [
         "short_reads",
@@ -889,8 +889,8 @@
     "characteristics": {
       "tool_name": "iGDA",
       "year": 2021,
-      "method_category": "de_novo_long",
-      "approach": "de_novo",
+      "method_category": "snv_profiling",
+      "approach": "reference_based",
       "input_type": [
         "long_reads"
       ],
@@ -1172,8 +1172,8 @@
     "characteristics": {
       "tool_name": "devider",
       "year": 2025,
-      "method_category": "de_novo_long",
-      "approach": "de_novo",
+      "method_category": "haplotype_reconstruction",
+      "approach": "reference_based",
       "input_type": [
         "long_reads"
       ],
@@ -1470,7 +1470,7 @@
     "screening_date": "2026-05-15",
     "characteristics": {
       "tool_name": "BIB",
-      "year": 2018,
+      "year": 2016,
       "method_category": "abundance_estimation",
       "approach": "reference_based",
       "input_type": [
@@ -1489,7 +1489,7 @@
         "ERP000596",
         "Méric et al. 2015/Dryad)"
       ],
-      "notes": "Bowtie2 alignment + Bayesian variational inference (BitSeqVB) for strain cluster abundance estimation. MAE 0.014 vs PathOScope 0.11; detects strains down to 3% abundance; ~10 min/sample"
+      "notes": "Bowtie2 alignment + Bayesian variational inference (BitSeqVB) for strain cluster abundance estimation. MAE 0.014 vs PathOScope 0.11; detects strains down to 3% abundance; ~10 min/sample. Originally published in Sankar et al. (2016) Microbial Genomics (10.1099/mgen.0.000075); the included reference (10.1007/978-1-4939-8561-6_1) is a 2018 protocol chapter describing the same method."
     }
   },
   {
@@ -1502,7 +1502,7 @@
     "characteristics": {
       "tool_name": "mBin",
       "year": 2018,
-      "method_category": "de_novo_long",
+      "method_category": "other",
       "approach": "de_novo",
       "input_type": [
         "long_reads"
