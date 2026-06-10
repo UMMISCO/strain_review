@@ -29,7 +29,7 @@ if pubmed_nbib.exists():
 else:
     n_pubmed = 0
 
-# Auto-load manual search count from NBIB file
+# Auto-load expert corpus count from NBIB file
 manual_nbib = results_dir / "legacy_manual_methods_litt.nbib"
 if manual_nbib.exists():
     _txt_m = manual_nbib.read_text(encoding="utf-8")
@@ -90,7 +90,7 @@ COUNTS = {
     # Identification
     "openalex_retrieved":  n_openalex,    # from openalex_litt_search.py
     "pubmed_retrieved":    n_pubmed,      # from PubMed NBIB export
-    "manually_added":      n_manual_nbib, # from legacy_manual_methods_litt.nbib
+    "expert_corpus":       n_manual_nbib, # from legacy_manual_methods_litt.nbib
     "duplicates_removed":  n_duplicates,  # across all three sources
 
     # Screening — auto-loaded from results/screening_counts.json if available
@@ -217,7 +217,7 @@ with g.subgraph(name="cluster_ident") as s:
         src.node("pubmed", **src_node(
             f"Records from PubMed\n(title & abstract search)\nn = {fmt(COUNTS['pubmed_retrieved'])}"))
         src.node("manual", **src_node(
-            f"Manual search\nn = {fmt(COUNTS['manually_added'])}",
+            f"Expert corpus\nn = {fmt(COUNTS['expert_corpus'])}",
             color="#e8dff5"))
     # Invisible ordering edges between sources
     g.edge("openalex", "pubmed", style="invis")
