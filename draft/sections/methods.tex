@@ -1,0 +1,65 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Literature Search Methodology}
+\label{sec:methods}
+
+This review was conducted following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 guidelines \cite{page_prisma_2021}; the completed PRISMA 2020 checklist is provided as Supplementary Material. The review was not registered and no review protocol was prepared. The search, screening, and selection process is summarised in Figure~\ref{fig:prisma_flow}.
+
+\subsection{Search strategy and information sources}
+
+Three complementary sources were combined to identify published computational methods for strain-level analysis in metagenomics: two bibliographic database searches, OpenAlex and PubMed, both conducted on 6 May 2026, and a curated expert corpus assembled through prior domain knowledge (detailed below).
+
+\textbf{OpenAlex (automated).} The OpenAlex literature database \cite{priem_openalex_2022} was queried programmatically via its filter API. The Boolean query (Supplementary~Note~\ref{note:queries}) combined four conceptual blocks connected by \texttt{AND}: (i) intraspecific variation terminology (\textit{strain}, \textit{SNV}, \textit{SNP}, \textit{polymorph*}, \textit{within-species}, \textit{metagenotyp*}, \textit{intraspecific}); (ii) analytical actions (\textit{detect*}, \textit{infer*}, \textit{reconstruct*}, \textit{deconvol*}, \textit{genotyp*}, \textit{haplotyp*}, and related terms); (iii) a metagenomics context indicator (\textit{metagenomic*}, \textit{metagenome*}, \textit{shotgun sequencing}); and (iv) a method-development signal (\textit{we present}, \textit{we developed}, \textit{novel method}, \textit{pipeline}, \textit{toolkit}, etc.) to enrich for primary methods papers over application studies. Searches were run independently against the \texttt{title.search} and \texttt{abstract.search} fields; results were merged and deduplicated by OpenAlex identifier before downstream processing. Work type was restricted to \textit{article}. This search returned \textbf{924 records}.
+
+\textbf{PubMed (manual export).} An equivalent query translated into PubMed field-tagged syntax (\texttt{[Title/Abstract]}, \texttt{[MeSH]}, \texttt{[Publication Type]}) was executed on the NCBI PubMed interface and exported in NBIB format. The query mirrored the OpenAlex Boolean logic but additionally leveraged the MeSH term \texttt{Metagenomics} and excluded review publication types at retrieval time. This search returned \textbf{618 records}.
+
+\textbf{Expert corpus.} A curated set of 43 records assembled through prior domain knowledge was included as a supplementary retrieval source. Of these, 36 were also recovered by the OpenAlex or PubMed queries; the remaining 7 were not retrieved by either automated search and represent the unique additive contribution of the expert corpus to the final corpus.
+
+All three sources were merged and deduplicated by DOI (lower-cased; URL prefixes stripped). When the same DOI appeared in multiple sources, the OpenAlex record was retained as the primary entry, followed by the PubMed record, then the expert corpus record. Records lacking a DOI were retained as separate entries and handled manually (see below). After deduplication, the combined corpus comprised \textbf{1{,}199 unique records} (386 duplicates removed).
+
+Figure~\ref{fig:query_heatmap} shows the OpenAlex Boolean query annotated by term frequency in the 100 studies that were ultimately selected after the full screening and eligibility assessment process described in the remainder of this section. This annotation illustrates which query terms were most productive in capturing the final included corpus. An equivalent figure for the full set of 924 OpenAlex-retrieved records is provided in Supplementary Figure~\ref{fig:query_heatmap_all}. Pairwise co-occurrence of query terms across the included corpus, measured by Jaccard similarity, is shown in Supplementary Figure~\ref{fig:cooccurrence_heatmap}.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{figures/query_heatmap_included.pdf}
+  \caption{OpenAlex Boolean query annotated by term frequency in the \textbf{final included corpus} ($n = 100$ studies selected after the full screening and eligibility assessment described in the remainder of this section). Each keyword token is highlighted with a color proportional to the number of included studies whose title or abstract contains that term (color scale shown below the query). Logical operators (\texttt{AND}, \texttt{NOT}), \texttt{OR} connectors, and parentheses are rendered in gray. Terms absent from any included paper appear uncolored. An equivalent figure for all 924 OpenAlex-retrieved records is shown in Supplementary Figure~\ref{fig:query_heatmap_all}.}
+  \label{fig:query_heatmap}
+\end{figure}
+
+\subsection{Eligibility criteria}
+
+\textbf{Inclusion criteria.} Records were eligible if they satisfied all three of the following:
+\begin{enumerate}
+  \item The study involved metagenomic or shotgun sequencing data (explicitly stated or unambiguously implied by the experimental design).
+  \item The study addressed strain-level, intraspecific, or fine-scale microbial variation, including single-nucleotide variants (SNVs/SNPs), haplotypes, microdiversity, or accessory gene content differences.
+  \item The study introduced, developed, or substantially modified a computational method, tool, algorithm, or pipeline; pure application studies, biological characterisations, and clinical studies without a computational contribution were not eligible.
+\end{enumerate}
+
+\textbf{Exclusion criteria.} Any of the following was sufficient for exclusion: no metagenomic data (e.g., analyses restricted to isolate genomes); no strain-level or equivalent resolution; no method development (application-only study); review, opinion, or perspective article; or pure biological, ecological, or clinical study without a computational contribution. Records with ambiguous method-development status were classified as \textit{unsure} rather than excluded, to allow human review.
+
+\subsection{Screening process}
+
+\textbf{Pre-screening (automatic).} Two sequential automatic filters were applied to the 1{,}199 deduplicated records before title/abstract screening. First, 80 records with no DOI were excluded: records lacking a DOI cannot be reliably deduplicated across sources, and DOI-less records are disproportionately grey literature (theses, technical reports, and conference material) rather than peer-reviewed computational methods papers. Second, abstract retrieval was attempted for all remaining records, in priority order: from the OpenAlex API response, from the PubMed NBIB export, and from the PubMed E-utilities API \cite{sayers_database_2022} as a final fallback; 59 records for which no abstract could be obtained from any source were excluded. After these two steps, \textbf{1{,}060 records} advanced to title/abstract screening.
+
+\textbf{Title/abstract screening (agent + human review).} Screening was conducted in two sequential stages. In the first stage, a large-language-model (LLM) agent (Claude Sonnet 4.6, Anthropic) screened all 1{,}060 records based solely on title and abstract, following a structured protocol specifying the inclusion and exclusion criteria and borderline rules (Supplementary~Note~\ref{note:screening}). For each record the agent produced a structured decision (include / exclude / unsure), a confidence score (0--1), a one- to two-sentence justification, and boolean signal flags (metagenomic / strain\_level / method). Records with genuine ambiguity were marked \textit{unsure} rather than excluded, deliberately biasing towards sensitivity over specificity at this stage. The agent screened records by year with a resume mechanism to avoid double-screening across sessions. The agent produced \textit{include} decisions for 192 records, \textit{unsure} for 11, and \textit{exclude} for 857.
+
+In the second stage, all 203 records marked \textit{include} or \textit{unsure} by the agent were reviewed by a human using an interactive CLI that displayed the title, abstract, the agent decision, and its rationale. The reviewer could confirm or override the agent decision and, for exclusions, assign a reason from the same controlled vocabulary.
+
+Reasons for exclusion at the combined title/abstract stage were: no metagenomic data (not\_metagenomic), no strain-level resolution (no\_strain\_level), application-only study (application\_only), no method development (no\_method), review or commentary (review\_or\_commentary), non-microbial system, or other.
+
+Across the two stages, 137 records passed title/abstract screening. A search-sensitivity check against the expert corpus (Supplementary~Note~\ref{note:sensitivity}) identified five method papers that met all inclusion criteria but had been incorrectly excluded by the automated screener; these were reinstated via human override, bringing the total to \textbf{142 records advancing to full-text eligibility assessment}.
+
+\textbf{Full-text eligibility assessment.} Full texts of the 142 candidate records were assessed against the full eligibility criteria by a human reviewer. Three records could not be retrieved (conference abstracts or paywalled proceedings for which no full text was accessible) and are reported separately in the PRISMA flow diagram (PRISMA 2020, item 17). Of the remaining 139 records assessed, 39 were excluded: application-only study without a computational contribution (n\,=\,14), no metagenomic data (n\,=\,9), no strain-level resolution confirmed at full text (n\,=\,6), review or commentary (n\,=\,4), and other reasons including preprints without a peer-reviewed publication record and conference abstracts whose full paper was captured under a separate DOI (n\,=\,6). A total of \textbf{100 studies} were included in the review (Figure~\ref{fig:prisma_flow}). For each included study, tool characteristics (method category, approach, input type, primary output, implementation language, license, and benchmark datasets) were extracted into a structured record that forms the basis of the comparative overview in Section~\ref{sec:computational_methods}.
+
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{../systematic_review/results/prisma_flow.pdf}
+  \caption{PRISMA flow diagram summarising the literature search, deduplication, pre-screening, title/abstract screening, and full-text eligibility assessment, following PRISMA 2020 guidelines \cite{page_prisma_2021}. Five records incorrectly excluded by the automated screener were reinstated via human review prior to full-text assessment. A total of 100 studies met all inclusion criteria and are included in the review.}
+  \label{fig:prisma_flow}
+\end{figure}
+
+\subsection{Bibliometric characteristics of the included corpus}
+
+Supplementary Figure~\ref{fig:fwci_year} shows the Field-Weighted Citation Impact (FWCI) of each included study by publication year, and Supplementary Figure~\ref{fig:citations_year} shows the corresponding raw citation counts. FWCI normalizes raw citation counts by the expected number of citations for papers in the same field, year, and document type, so that FWCI$\,=\,1$ indicates average field performance and values above 1 indicate above-average impact. FWCI scores and raw citation counts were retrieved from OpenAlex \cite{priem_openalex_2022} on 3 June 2026. Papers without an FWCI score in OpenAlex (typically very recent publications) are excluded from Supplementary Figure~\ref{fig:fwci_year}. The underlying values for all 100 included studies are reported in Table~\ref{tab:biblio}.
+
+\input{sections/table_biblio}
