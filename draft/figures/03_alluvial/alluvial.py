@@ -12,6 +12,8 @@ from matplotlib.patches import PathPatch
 from matplotlib.path import Path
 from collections import defaultdict
 
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from review_data import (
     CAT_ORDER, CAT_COLORS,
     APPROACH_ORDER, APPROACH_COLORS,
@@ -19,6 +21,8 @@ from review_data import (
     FIGURES_DIR,
     load_included,
 )
+import pathlib
+FIGURES_DIR = pathlib.Path(__file__).resolve().parent  # write outputs into this figure's own subfolder
 
 # ── Load & aggregate ──────────────────────────────────────────────────────────
 records = load_included()
