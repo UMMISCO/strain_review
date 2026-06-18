@@ -66,7 +66,17 @@ NODE_L = [x - NODE_W / 2 for x in COL_X]
 NODE_R = [x + NODE_W / 2 for x in COL_X]
 
 
+# Every column spans the same total height: the inter-node gap is sized per column
+# so that (sum of node heights) + (gaps) == 1.0 regardless of the number of nodes.
+# Node heights stay comparable across columns (all use the same UNIT); only the
+# spacing between blocks differs, so e.g. the 3-block Approach column is no longer
+# shorter than the 18-block Year column.
+GAP_BUDGET = N_MAX_GAPS * GAP   # total inter-node space (== 1.0 - TOTAL * UNIT)
+
+
 def stack(order, counts):
+    n_nodes = sum(1 for k in order if counts.get(k, 0))
+    gap = GAP_BUDGET / (n_nodes - 1) if n_nodes > 1 else 0.0
     pos, y = {}, 0.0
     for node in order:
         cnt = counts.get(node, 0)
@@ -74,7 +84,7 @@ def stack(order, counts):
             continue
         h = cnt * UNIT
         pos[node] = (y, y + h)
-        y += h + GAP
+        y += h + gap
     return pos
 
 
@@ -110,7 +120,7 @@ def ribbon(ax, x0, x1, y0b, y0t, y1b, y1t, color, alpha=0.38):
                            alpha=alpha, zorder=2))
 
 # ── Figure ────────────────────────────────────────────────────────────────────
-fig, ax = plt.subplots(figsize=(22, 12))
+fig, ax = plt.subplots(figsize=(15, 14.5))
 fig.patch.set_facecolor("white")
 
 for ap in APPROACH_ORDER:
@@ -149,7 +159,7 @@ for yr, (yb, yt) in year_pos.items():
         facecolor=YEAR_COLOR, edgecolor="white", lw=0.8, zorder=4))
     ax.text(NODE_L[0] - 0.07, (yb + yt) / 2,
             f"{yr} (n = {year_cnt[yr]})",
-            ha="right", va="center", fontsize=8, color="#222222")
+            ha="right", va="center", fontsize=17, color="#222222")
 
 for ap, (yb, yt) in ap_pos.items():
     ax.add_patch(plt.Rectangle(
@@ -157,7 +167,7 @@ for ap, (yb, yt) in ap_pos.items():
         facecolor=APPROACH_COLORS[ap], edgecolor="white", lw=0.8, zorder=4))
     ax.text(NODE_L[1] - 0.07, (yb + yt) / 2,
             f"{ap}\n(n = {ap_cnt[ap]})",
-            ha="right", va="center", fontsize=10.5, color="#222222")
+            ha="right", va="center", fontsize=20, color="#222222")
 
 for cat, (yb, yt) in cat_pos.items():
     ax.add_patch(plt.Rectangle(
@@ -165,7 +175,7 @@ for cat, (yb, yt) in cat_pos.items():
         facecolor=CAT_COLORS[cat], edgecolor="white", lw=0.8, zorder=4))
     ax.text(NODE_R[2] + 0.07, (yb + yt) / 2,
             f"{cat}\n(n = {cat_cnt[cat]})",
-            ha="left", va="center", fontsize=9, color="#222222")
+            ha="left", va="center", fontsize=18, color="#222222")
 
 for inp, (yb, yt) in inp_pos.items():
     ax.add_patch(plt.Rectangle(
@@ -173,11 +183,11 @@ for inp, (yb, yt) in inp_pos.items():
         facecolor=INPUT_COLORS[inp], edgecolor="white", lw=0.8, zorder=4))
     ax.text(NODE_R[3] + 0.07, (yb + yt) / 2,
             f"{inp}\n(n = {inp_cnt[inp]})",
-            ha="left", va="center", fontsize=10.5, color="#222222")
+            ha="left", va="center", fontsize=20, color="#222222")
 
 for label, x in zip(["Year", "Approach", "Method category", "Input type"], COL_X):
     ax.text(x, 1.07, label, ha="center", va="bottom",
-            fontsize=13, fontweight="bold", color="#333333")
+            fontsize=24, fontweight="bold", color="#333333")
 
 ax.set_xlim(-0.15, 6.5)
 ax.set_ylim(-0.03, 1.12)
