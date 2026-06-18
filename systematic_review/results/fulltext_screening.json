@@ -2378,7 +2378,7 @@
   {
     "doi": "10.1016/j.cell.2021.03.024",
     "decision": "exclude",
-    "exclusion_reason": "review_or_commentary",
+    "exclusion_reason": "application_only",
     "exclusion_notes": "Large-scale epidemiological study (338 individuals, 4-year follow-up, Lifelines-DEEP cohort) applying existing SNP haplotype profiling and structural variant (dSV/vSV) methods to characterize longitudinal gut microbiome stability. The microbial fingerprinting approach (stepwise feature selection classifier) uses existing strain-level data types with standard ML. No new computational method introduced.",
     "screened_by": "human",
     "screening_date": "2026-05-17",
