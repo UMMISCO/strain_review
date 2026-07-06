@@ -27,7 +27,7 @@ COLORS      = CAT_COLORS
 
 # Broad method group brackets drawn on the right
 GROUPS = [
-    ("Reference-based",  ["SNV profiling", "Strain tracking",
+    ("Reference-based",  ["SNV profiling", "Population genetics", "Strain tracking",
                           "Abundance / deconvolution", "Pangenome-based"]),
     ("De novo",          ["SR assembly", "LR assembly / phasing",
                           "Hybrid assembly"]),

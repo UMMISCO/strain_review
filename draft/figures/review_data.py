@@ -33,6 +33,7 @@ GROUP_COLORS = {
 # ── Method category ────────────────────────────────────────────────────────────
 CAT_MAP = {
     "snv_profiling":            "SNV profiling",
+    "population_genetics":      "Population genetics",
     "strain_tracking":          "Strain tracking",
     "abundance_estimation":     "Abundance / deconvolution",
     "pangenome_based":          "Pangenome-based",
@@ -41,12 +42,12 @@ CAT_MAP = {
     "hybrid_assembly":          "Hybrid assembly",
     "downstream_analysis":      "Downstream analysis",
     "haplotype_reconstruction": "SR assembly",
-    "population_genetics":      "SNV profiling",
     "other":                    "Other",
 }
 
 CAT_ORDER = [
     "SNV profiling",
+    "Population genetics",
     "Strain tracking",
     "Abundance / deconvolution",
     "Pangenome-based",
@@ -59,6 +60,7 @@ CAT_ORDER = [
 
 CAT_COLORS = {
     "SNV profiling":             "#4E79A7",
+    "Population genetics":       "#9C755F",
     "Strain tracking":           "#F28E2B",
     "Abundance / deconvolution": "#E15759",
     "Pangenome-based":           "#76B7B2",
