@@ -155,7 +155,7 @@
         "snvs",
         "population_diversity"
       ],
-      "multi_sample": "no",
+      "multi_sample": "beneficial",
       "language": null,
       "availability": null,
       "license": null,
@@ -182,7 +182,7 @@
       "primary_output": [
         "strain_tracking"
       ],
-      "multi_sample": "no",
+      "multi_sample": "beneficial",
       "language": null,
       "availability": null,
       "license": null,
@@ -210,7 +210,7 @@
         "snvs",
         "strain_tracking"
       ],
-      "multi_sample": "no",
+      "multi_sample": "beneficial",
       "language": null,
       "availability": null,
       "license": null,
@@ -237,7 +237,7 @@
       "primary_output": [
         "strain_tracking"
       ],
-      "multi_sample": "no",
+      "multi_sample": "required",
       "language": null,
       "availability": null,
       "license": null,
@@ -563,7 +563,7 @@
       "primary_output": [
         "strain_proportions"
       ],
-      "multi_sample": "required",
+      "multi_sample": "no",
       "language": null,
       "availability": null,
       "license": null,
@@ -764,7 +764,7 @@
       "license": null,
       "real_data_benchmark": null,
       "benchmark_datasets": [],
-      "notes": "Overlap graph assembly; recovers ≥90% of strain-specific sequence content in benchmarks."
+      "notes": "Overlap-graph (OG) based strain-aware metagenome assembler; reconstructs on average 26.75% more strain-specific sequence than state-of-the-art (genome fraction up to ~89-91% at sufficient coverage, lower at low coverage/short reads); scales to >1000 strains."
     }
   },
   {
@@ -1519,7 +1519,7 @@
         "Synthetic 8-species community (PRJNA404082",
         "PacBio SMRT)"
       ],
-      "notes": "Uses N6-methyladenine (6mA) motifs from SMRT sequencing as endogenous epigenetic barcodes; t-SNE clustering of methylation profiles; can resolve strains sharing >99% ANI; works with or without de novo assembly (read-level binning); requires reads ≥10-15 kb; also links plasmids/MGEs to host chromosome"
+      "notes": "Uses N6-methyladenine (6mA) motifs from SMRT sequencing as endogenous epigenetic barcodes; t-SNE clustering of methylation profiles; resolves co-occurring same-species strains (demonstrated on two Bacteroides dorei strains) that composition/coverage cannot; works with or without de novo assembly (read-level binning); requires reads ≥10-15 kb; also links plasmids/MGEs to host chromosome"
     }
   },
   {
@@ -1679,7 +1679,7 @@
       "primary_output": [
         "snvs"
       ],
-      "multi_sample": "no",
+      "multi_sample": "beneficial",
       "language": "Perl",
       "availability": "https://github.com/IID-DTH/GPA-package",
       "license": null,
@@ -1815,7 +1815,7 @@
         "6 strains spiked",
         "Illumina + PacBio + ONT + SLR; ENA PRJEB29139) + HMP staggered mock (Illumina + PacBio) + 28 clinical gut metagenomes from antibiotic-treated patients (Illumina + ONT; PRJEB29152)"
       ],
-      "notes": "Hybrid assembler: short reads → contigs (MEGAHIT) → long-read assembly graph → Bayesian hierarchical clustering (BIC) → Mash-based species assignment → subspecies-level strain clustering (kernel density + negative binomial CIs) → OPERA-LG scaffolding. Achieves NGA50 >100 kbp with 5× long-read coverage; ~120× contiguity improvement over short-read assemblers; assembled >80 circular sequences (plasmids/phages) including a 263 kbp jumbo phage; enables plasmid-host strain association via coverage correlation"
+      "notes": "Hybrid assembler: short reads → contigs (MEGAHIT) → long-read assembly graph → Bayesian hierarchical clustering (BIC) → Mash-based species assignment → subspecies-level strain clustering (kernel density + negative binomial CIs) → OPERA-LG scaffolding. Achieves NGA50 >100 kbp with 5× long-read coverage; 200× contiguity improvement over short-read assemblers; assembled >80 circular sequences (plasmids/phages) including a 263 kbp jumbo phage; enables plasmid-host strain association via coverage correlation"
     }
   },
   {
@@ -2723,6 +2723,7 @@
       "method_category": "strain_tracking",
       "approach": "de_novo",
       "input_type": [
+        "short_reads",
         "long_reads"
       ],
       "primary_output": [
