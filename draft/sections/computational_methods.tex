@@ -1,14 +1,24 @@
 \section{Computational Methods for Strain-Level Analysis}
 \label{sec:computational_methods}
 
-\begingroup
 % Widen the text block for this landscape page only: in landscape the (portrait)
 % \textwidth becomes the vertical extent, so this gives the figure more height.
+% Three things below are load-bearing:
+%   \clearpage           ships the preceding page before the margins change;
+%                        otherwise its body is shifted 4.6 cm into the margin.
+%   \fancyheadoffset[L]  mdpi.cls sets this to \extralength; with the widened
+%                        \textwidth the running head then overruns the rotated
+%                        page and is clipped mid-word.
+%   [H]                  keeps the float on the landscape page; if it migrates
+%                        past \end{landscape} it is dropped from the PDF.
+\clearpage
+\begingroup
+\fancyheadoffset[L]{0pt}%
 \setlength{\textwidth}{18.5cm}%
 \setlength{\oddsidemargin}{-1.29cm}%
 \setlength{\evensidemargin}{-1.29cm}%
 \begin{landscape}
-\begin{figure}
+\begin{figure}[H]
   \centering
   \includegraphics[width=\linewidth,height=\dimexpr\textheight-1.5cm\relax,keepaspectratio]{figures/02_timeline/timeline.pdf}
   \caption{Timeline of the 100 strain-level metagenomics tools reviewed in this article, organised by method category (rows) and year of first publication (horizontal axis). Each point aggregates the tools of one method category published in a given year; point area is proportional to the number of tools represented, and the index beside each point maps to the numbered tool key below the plot. Broad method classes (reference-based, de novo, downstream) are indicated by brackets on the right.}
