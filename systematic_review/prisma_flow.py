@@ -287,7 +287,7 @@ with g.subgraph(name="cluster_elig") as s:
 with g.subgraph(name="cluster_incl") as s:
     s.attr(label="Included", fontsize="11", fontcolor="#555555",
            style="filled", fillcolor="#f5f5f5", color="#cccccc",
-           fontname="Helvetica Bold")
+           fontname="Helvetica Bold", labeljust="l")
     s.node("included", **main_node(
         f"Studies included\nn = {fmt(COUNTS['included'])}", color="#d5ecd5"))
 
