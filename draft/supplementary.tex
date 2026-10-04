@@ -21,6 +21,12 @@
 \usepackage{xr}
 \externaldocument{draft}
 
+% --- Revision marking -------------------------------------------------
+% \rev{...} shows revised text in red. To produce a clean final version,
+% replace the definition below with: \newcommand{\rev}[1]{#1}
+\newcommand{\rev}[1]{\textcolor{red}{#1}}
+% ----------------------------------------------------------------------
+
 % Referenceable supplementary notes (numbered S1, S2, ...). \suppnotehead steps a
 % dedicated counter so that a following \label can be resolved with \ref.
 \newcounter{suppnote}
@@ -167,7 +173,7 @@ The complete, unmodified screening prompt is available in the project repository
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \suppnotehead{Search Sensitivity and False-Negative Recovery}\label{note:sensitivity}
 
-To assess the sensitivity of the search and screening pipeline, the 43 expert corpus papers (compiled through prior domain knowledge) were used as a benchmark of known-relevant studies and traced through the pipeline. Of these, 36/43 (84\%) were independently retrieved by the OpenAlex or PubMed searches and carried through to inclusion. The remaining 7 were retrieved exclusively through the expert corpus; 6 of these had been excluded by the automated (LLM) screener at the title/abstract stage. Manual inspection confirmed that one was a correct exclusion (an experimental study with no computational method contribution), while the other 5 were strain-level method papers meeting all inclusion criteria that had been incorrectly excluded (agent false negatives). These 5 records were reinstated via human override prior to full-text assessment, bringing the total to 142 records advancing to full-text eligibility assessment.
+To assess the sensitivity of the search and screening pipeline, the 43 expert corpus papers (compiled through prior domain knowledge) were used as a benchmark of known-relevant studies and traced through the pipeline. Of these, 36/43 (84\%) were independently retrieved by the OpenAlex or PubMed searches; \rev{the remaining 7 were retrieved exclusively through the expert corpus. The automated (LLM) screener excluded 6 of the 43 benchmark papers at the title/abstract stage, 3 of which were among the 7 expert-only records and 3 among the 36 also retrieved by the automated searches.} Manual inspection confirmed that one was a correct exclusion (an experimental study with no computational method contribution), while the other 5 were strain-level method papers meeting all inclusion criteria that had been incorrectly excluded (agent false negatives). These 5 records were reinstated via human override prior to full-text assessment, bringing the total to 142 records advancing to full-text eligibility assessment. \rev{Overall, 42 of the 43 benchmark papers met all inclusion criteria; of these the screener correctly retained 37, corresponding to a sensitivity of 37/42 (88.1\%) and a false-negative rate of 5/42 (11.9\%) on this benchmark. Because the benchmark was assembled from prior domain knowledge, it is enriched for prominent, well-described tools and this figure should therefore be read as an upper bound on screener sensitivity.}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection*{Table S1: Complete List of Included Studies}
