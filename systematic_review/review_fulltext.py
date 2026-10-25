@@ -53,6 +53,8 @@ EXCLUSION_REASONS = [
     ("review_or_commentary","Review, opinion, or perspective article"),
     ("non_microbial",      "Non-microbial system (viral, plant, etc.)"),
     ("tool_unavailable",   "Tool described but not released or accessible"),
+    ("preprint",           "Preprint without a peer-reviewed version by the search cut-off"),
+    ("duplicate",          "Preprint or abstract of an included peer-reviewed study"),
     ("other",              "Other reason (explain in notes)"),
 ]
 

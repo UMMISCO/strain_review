@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Co-occurrence heatmap of OpenAlex query terms across the 100 included studies.
+Co-occurrence heatmap of OpenAlex query terms across the included studies.
 
 Reads precomputed Jaccard similarity matrix from
   systematic_review/results/query_cooccurrence.csv     (wide matrix, NaN diagonal)
@@ -23,7 +23,7 @@ from scipy.spatial.distance import squareform
 
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from review_data import FIGURES_DIR, RESULTS_DIR, GROUP_COLORS
+from review_data import FIGURES_DIR, RESULTS_DIR, GROUP_COLORS, load_included
 import pathlib
 FIGURES_DIR = pathlib.Path(__file__).resolve().parent  # write outputs into this figure's own subfolder
 
@@ -112,7 +112,7 @@ g.ax_heatmap.legend(
 
 n_terms = len(labels)
 g.figure.suptitle(
-    f"Query term co-occurrence: included studies ($n = 100$, {n_terms} terms, Jaccard similarity)",
+    f"Query term co-occurrence: included studies ($n = {len(load_included())}$, {n_terms} terms, Jaccard similarity)",
     y=1.01, fontsize=11,
 )
 

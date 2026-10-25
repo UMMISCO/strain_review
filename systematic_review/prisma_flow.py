@@ -159,6 +159,8 @@ REASON_LABELS = {
     "review_or_commentary": "Review / commentary",
     "non_microbial":        "Non-microbial system",
     "tool_unavailable":     "Tool unavailable",
+    "preprint":             "Preprint",
+    "duplicate":            "Duplicate of included study",
     "other":                "Other",
 }
 

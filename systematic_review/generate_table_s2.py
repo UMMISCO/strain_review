@@ -29,6 +29,8 @@ REASON_ORDER = [
     "non_microbial",
     "no_method",
     "tool_unavailable",
+    "preprint",
+    "duplicate",
     "other",
     "not_retrieved",
 ]
@@ -40,6 +42,8 @@ REASON_LABELS = {
     "non_microbial":        "Non-microbial system",
     "no_method":            "No computational method contribution at full text",
     "tool_unavailable":     "Tool described but not released or accessible",
+    "preprint":             "Preprint without a peer-reviewed version by the search cut-off",
+    "duplicate":            "Preprint or conference abstract of an included peer-reviewed study",
     "other":                "Other (see notes)",
     "not_retrieved":        "Full text could not be retrieved",
 }
@@ -59,7 +63,7 @@ def study_row(rec: dict, title_map: dict, doi_map: dict) -> str:
     yr = str(year) if year else "--"
     notes = rec.get("exclusion_notes")
     note_str = ""
-    if rec.get("exclusion_reason") == "other" and notes:
+    if rec.get("exclusion_reason") in ("other", "duplicate") and notes:
         note_str = rf" \newline \textit{{{tex_escape(notes)}}}"
     # When the record is in the reference list, the citation already carries the
     # DOI; show the inline DOI link only as a fallback for uncited records.

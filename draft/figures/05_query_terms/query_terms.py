@@ -19,13 +19,13 @@ import numpy as np
 
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from review_data import FIGURES_DIR, RESULTS_DIR, GROUP_COLORS as _GROUP_COLORS
+from review_data import FIGURES_DIR, RESULTS_DIR, GROUP_COLORS as _GROUP_COLORS, load_included
 import pathlib
 FIGURES_DIR = pathlib.Path(__file__).resolve().parent  # write outputs into this figure's own subfolder
 
 # ── Data ──────────────────────────────────────────────────────────────────────
 N_ALL      = 924
-N_INCLUDED = 100
+N_INCLUDED = len(load_included())
 
 rows = []
 with open(RESULTS_DIR / "query_term_analysis.csv") as f:

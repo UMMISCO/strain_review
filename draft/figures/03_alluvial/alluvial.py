@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Alluvial (Sankey) diagram: Year → Approach → Method category → Input type
-for the 100 studies included in the systematic review.
+for the studies included in the systematic review.
 Saves draft/figures/alluvial.pdf and alluvial.png.
 """
 

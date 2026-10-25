@@ -2,7 +2,7 @@
 For each term in query_openalex.txt, count how many articles contain it
 in their title or abstract (mirroring OpenAlex: title.search + abstract.search):
   - n_all      : all 924 OpenAlex-retrieved articles
-  - n_included : the 100 final included articles (any source)
+  - n_included : the final included articles (any source)
   - n_unique   : included articles where this term is the *only* match
                  in its query group (= unique recovery contribution)
 

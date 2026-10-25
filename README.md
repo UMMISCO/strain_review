@@ -2,7 +2,7 @@
 
 A systematic review (PRISMA 2020) of computational tools for **strain-level analysis in
 metagenomics**. Combined searches of OpenAlex and PubMed, plus an expert corpus, were screened
-down to **100 included tools**, surveyed by approach class (reference-based, de novo, hybrid) and
+down to **99 included tools**, surveyed by approach class (reference-based, de novo, hybrid) and
 the genomic signal they exploit.
 
 This repository contains both the **manuscript** and the **review pipeline**.
@@ -31,13 +31,15 @@ Selection funnel (see PRISMA diagram, `systematic_review/results/prisma_flow.pdf
   → pre-screen: drop 80 without DOI, 59 without retrievable abstract  → 1,060
   → title/abstract screening (LLM agent then human review)            → 137
   → + 5 agent false-negatives reinstated via expert-corpus check      → 142
-  → full-text eligibility (3 not retrieved, 39 excluded with reason)  → 100 included
+  → full-text eligibility (3 not retrieved, 40 excluded with reason)  → 99 included
 ```
 
 Title/abstract screening used a large-language-model agent (Claude Sonnet 4.6) for sensitivity,
 followed by single-reviewer human verification. A study was eligible only if it (1) used
-metagenomic/shotgun data, (2) addressed strain-level/intraspecific variation, and (3) introduced
-or substantially modified a computational method. For each included tool, characteristics
+metagenomic/shotgun data, (2) addressed strain-level/intraspecific variation, (3) introduced
+or substantially modified a computational method, and (4) was published in peer-reviewed form by the
+search cut-off (preprints excluded; a preprint or abstract duplicating an included article is
+recorded as a duplicate). For each included tool, characteristics
 (method category, approach, input, output, language, license, benchmarks) were extracted into
 `systematic_review/results/fulltext_screening.json`.
 

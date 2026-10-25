@@ -160,7 +160,7 @@ def main():
     body = "\n".join(body_lines)
 
     table = rf"""\begin{{longtable}}{{p{{3.2cm}}p{{0.9cm}}p{{2.5cm}}p{{1.8cm}}p{{2.5cm}}}}
-\caption{{Bibliometric characteristics of the 100 included studies, grouped by method
+\caption{{Bibliometric characteristics of the {len(included)} included studies, grouped by method
 category and sorted by publication year within each group.
 FWCI (field-weighted citation impact) is normalised so that FWCI\,=\,1 corresponds
 to the field average; tools published in 2025--2026 may lack a score in OpenAlex

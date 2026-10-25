@@ -547,30 +547,11 @@
   },
   {
     "doi": "10.1101/2025.10.10.681738",
-    "decision": "include",
-    "exclusion_reason": null,
-    "exclusion_notes": null,
+    "decision": "exclude",
+    "exclusion_reason": "preprint",
+    "exclusion_notes": "No peer-reviewed version published by the 6 May 2026 search cut-off.",
     "screened_by": "human",
-    "screening_date": "2026-05-13",
-    "characteristics": {
-      "tool_name": "Strainify",
-      "year": 2025,
-      "method_category": "abundance_estimation",
-      "approach": "reference_based",
-      "input_type": [
-        "short_reads"
-      ],
-      "primary_output": [
-        "strain_proportions"
-      ],
-      "multi_sample": "no",
-      "language": null,
-      "availability": null,
-      "license": null,
-      "real_data_benchmark": null,
-      "benchmark_datasets": [],
-      "notes": "Maximum-likelihood SNV abundance; deconvolution of up to 30 strains at below 1× mean coverage."
-    }
+    "screening_date": "2026-10-25"
   },
   {
     "doi": "10.3389/fbinf.2022.867386",
@@ -2598,20 +2579,18 @@
   {
     "doi": "10.1101/2024.08.08.607172",
     "decision": "exclude",
-    "exclusion_reason": "other",
-    "exclusion_notes": "preprint",
+    "exclusion_reason": "duplicate",
+    "exclusion_notes": "Preprint of StrainR2; peer-reviewed version (10.1093/bioinformatics/btaf440) is included",
     "screened_by": "human",
-    "screening_date": "2026-05-17",
-    "characteristics": null
+    "screening_date": "2026-05-17"
   },
   {
     "doi": "10.1101/2023.01.25.525531",
     "decision": "exclude",
-    "exclusion_reason": "other",
-    "exclusion_notes": "preprint",
+    "exclusion_reason": "duplicate",
+    "exclusion_notes": "Preprint of ChronoStrain; peer-reviewed version (10.1038/s41564-025-01983-z) is included",
     "screened_by": "human",
-    "screening_date": "2026-05-17",
-    "characteristics": null
+    "screening_date": "2026-05-17"
   },
   {
     "doi": "10.1186/s40168-025-02249-w",
@@ -2695,20 +2674,18 @@
   {
     "doi": "10.64898/2025.12.01.691549",
     "decision": "exclude",
-    "exclusion_reason": "other",
-    "exclusion_notes": "preprint",
+    "exclusion_reason": "preprint",
+    "exclusion_notes": "No peer-reviewed version published by the 6 May 2026 search cut-off.",
     "screened_by": "human",
-    "screening_date": "2026-05-17",
-    "characteristics": null
+    "screening_date": "2026-05-17"
   },
   {
     "doi": "10.1158/1538-7445.am2025-6299",
     "decision": "exclude",
-    "exclusion_reason": "other",
-    "exclusion_notes": "abstract",
+    "exclusion_reason": "duplicate",
+    "exclusion_notes": "Conference abstract for Strainy; full paper (10.1038/s41592-024-02424-1) is included",
     "screened_by": "human",
-    "screening_date": "2026-05-17",
-    "characteristics": null
+    "screening_date": "2026-05-17"
   },
   {
     "doi": "10.1038/s41564-025-02164-8",
@@ -2752,20 +2729,18 @@
   {
     "doi": "10.1101/2025.01.06.631550",
     "decision": "exclude",
-    "exclusion_reason": "other",
-    "exclusion_notes": "preprint",
+    "exclusion_reason": "preprint",
+    "exclusion_notes": "No peer-reviewed version published by the 6 May 2026 search cut-off",
     "screened_by": "human",
-    "screening_date": "2026-05-17",
-    "characteristics": null
+    "screening_date": "2026-05-17"
   },
   {
     "doi": "10.1101/2025.09.04.674052",
     "decision": "exclude",
-    "exclusion_reason": "other",
-    "exclusion_notes": "preprint",
+    "exclusion_reason": "preprint",
+    "exclusion_notes": "No peer-reviewed version published by the 6 May 2026 search cut-off",
     "screened_by": "human",
-    "screening_date": "2026-05-17",
-    "characteristics": null
+    "screening_date": "2026-05-17"
   },
   {
     "doi": "10.1093/bioinformatics/btx106",

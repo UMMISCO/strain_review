@@ -4,7 +4,7 @@ from __future__ import annotations
 Heatmap visualization of the OpenAlex query text.
 Each keyword is highlighted with a color proportional to the number of
 articles containing the term — generated for two populations:
-  - "included" : 99 final included articles  → query_heatmap_included.pdf/png
+  - "included" : final included articles  → query_heatmap_included.pdf/png
   - "all"      : 924 OpenAlex retrieved articles → query_heatmap_all.pdf/png
 
 Operators, parentheses and logical connectors are rendered in gray.
@@ -21,7 +21,7 @@ import matplotlib.colors as mcolors
 
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from review_data import FIGURES_DIR, RESULTS_DIR
+from review_data import FIGURES_DIR, RESULTS_DIR, load_included
 import pathlib
 FIGURES_DIR = pathlib.Path(__file__).resolve().parent  # write outputs into this figure's own subfolder
 
@@ -226,5 +226,5 @@ def make_figure(counts: dict[str, int], cbar_label: str, suffix: str):
     print(f"Saved query_heatmap_{suffix}.pdf and query_heatmap_{suffix}.png")
 
 
-make_figure(counts_included, "Included articles containing term (out of 100)", "included")
+make_figure(counts_included, f"Included articles containing term (out of {len(load_included())})", "included")
 make_figure(counts_all,      "Retrieved articles containing term (out of 924)", "all")

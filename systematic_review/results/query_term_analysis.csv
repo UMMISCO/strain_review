@@ -1,5 +1,5 @@
 group,label,n_all,n_included,n_unique
-Strain/variation,strain,381,76,58
+Strain/variation,strain,381,75,57
 Strain/variation,SNV,11,5,1
 Strain/variation,SNP,52,9,1
 Strain/variation,polymorph*,123,15,1
@@ -7,25 +7,25 @@ Strain/variation,within-species,8,3,0
 Strain/variation,subspecies,21,5,1
 Strain/variation,metagenotyp*,3,2,1
 Strain/variation,intraspecific,9,2,0
-Action / output,estim*,74,27,0
+Action / output,estim*,74,26,0
 Action / output,assign*,52,9,0
 Action / output,detect*,241,42,0
 Action / output,infer*,59,16,0
 Action / output,reconstruct*,68,17,0
 Action / output,deconvol*,7,4,0
-Action / output,profil*,146,29,0
-Action / output,identif*,449,55,0
+Action / output,profil*,146,28,0
+Action / output,identif*,449,54,0
 Action / output,quantif*,81,27,0
-Action / output,genotyp*,64,12,0
+Action / output,genotyp*,64,11,0
 Action / output,haplotyp*,27,8,0
 Action / output,classif*,101,13,0
 Action / output,predict*,134,12,0
 Action / output,assembl*,239,35,1
-Action / output,composition,124,19,0
-Action / output,abundance,132,26,0
-Action / output,analysis,423,42,1
+Action / output,composition,124,18,0
+Action / output,abundance,132,25,0
+Action / output,analysis,423,41,1
 Action / output,approach,230,30,0
-Metagenomics domain,metagenomic*,611,90,64
+Metagenomics domain,metagenomic*,611,89,63
 Metagenomics domain,shotgun sequencing,127,4,1
 Metagenomics domain,metagenome,202,29,5
 Novelty / tool,we describe,73,4,4
@@ -33,7 +33,7 @@ Novelty / tool,we implement,5,1,0
 Novelty / tool,we implemented,4,0,0
 Novelty / tool,we introduce,61,25,18
 Novelty / tool,we introduced,5,1,0
-Novelty / tool,we present,196,43,38
+Novelty / tool,we present,196,42,37
 Novelty / tool,we developed,90,13,11
 Novelty / tool,we propose,85,6,1
 Novelty / tool,novel method,15,4,2
