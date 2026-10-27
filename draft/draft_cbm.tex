@@ -39,6 +39,12 @@
 % in mdpi.cls (fancyhdr) but not here; make it a no-op.
 \providecommand{\fancyheadoffset}[2][]{}
 
+\makeatletter
+% Read the same abstract file as the MDPI build, neutralising its
+% \abstract{...} wrapper, so the text has a single source.
+\newcommand{\UseAbstractBody}{\begingroup\let\abstract\@firstofone\input{sections/abstract}\endgroup}
+\makeatother
+
 \journal{Computers in Biology and Medicine}
 
 \begin{document}
@@ -62,7 +68,7 @@
 \affiliation[gmt]{organization={GMT Science}, city={Paris}, country={France}}
 
 \begin{abstract}
-\input{sections/abstract_body}
+\UseAbstractBody
 \end{abstract}
 
 \begin{keyword}
