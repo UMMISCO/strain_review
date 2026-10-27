@@ -347,3 +347,8 @@ draft/cbm/*.bbl
 draft/cbm/*.blg
 draft/cbm/*.log
 draft/cbm/*.out
+
+# cover letter build artefacts
+submission/**/*.aux
+submission/**/*.log
+submission/**/*.out

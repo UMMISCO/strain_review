@@ -1,0 +1,77 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1.95cm]{geometry}
+\linespread{0.98}
+\usepackage{parskip}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,urlcolor=blue}
+\pagestyle{empty}
+\begin{document}
+
+\noindent
+Edi Prifti, PhD \\
+Directeur de recherche, IRD \\
+UMMISCO, IRD, Sorbonne Universit\'e, Paris, France \\
+Sorbonne Universit\'e, INSERM, NutriOmics, Paris, France \\
+\href{mailto:edi.prifti@ird.fr}{edi.prifti@ird.fr}
+
+\vspace{1em}
+\noindent The Editors \\
+\textit{Computers in Biology and Medicine} \\
+Elsevier
+
+\vspace{1em}
+\noindent Dear Editors,
+
+We are pleased to submit our manuscript \textbf{``Strain-Level Analysis in Metagenomics:
+Methods, Challenges, and Perspectives''} for consideration as a Review in \textit{Computers in
+Biology and Medicine}.
+
+Resolving bacterial strains directly from mixed community sequencing is a computational
+problem before it is a biological one. The same sample yields different answers depending on
+whether a method reads single-nucleotide variants, accessory gene content, synteny or $k$-mer
+composition, and on the threshold it applies to call two sequences the same strain. These choices are rarely explicit, and they propagate into every downstream inference.
+
+The methods addressing this problem have proliferated, and the existing reviews of the area are
+narrative: none reports how its tools were selected, so their coverage cannot be assessed. We
+therefore conducted a systematic review under PRISMA 2020. Searches of OpenAlex and PubMed,
+supplemented by a curated expert corpus, yielded 1{,}199 unique records; screening against
+pre-specified criteria left 100 studies, and we extracted the same characteristics from each.
+
+Three findings have practical consequences for anyone selecting a method. First, 76 of the 100
+tools are reference-based and work mainly from single-nucleotide variants, so variation
+introduced by horizontal gene transfer is largely invisible to them, and most invisible in the
+species with the largest accessory genomes. Second, no agreed threshold for strain delineation
+exists, so the operative definition is set by the tool rather than by the biology; methods
+benchmarked against a common ground truth may therefore be estimating different quantities.
+Third, while CAMI has established community benchmarks for assembly, binning and taxonomic
+profiling, no comparable evaluation covers the strain trackers, deconvolution algorithms and
+haplotype phasers in everyday use.
+
+The contribution is methodological rather than biological: it characterises a family of
+computational approaches, the signals they exploit, their assumptions, and the conditions under
+which their outputs can be compared. It is intended to help readers match a method to their
+data and question, and to interpret what a given tool actually measures.
+
+In keeping with the journal's endorsement of reporting guidelines, the completed PRISMA 2020
+checklist and flow diagram are provided as supplementary material. The full evidence base is
+open: the search queries, the record corpus, every screening decision with its reason, the
+extracted data and the analysis code are available at
+\url{https://github.com/UMMISCO/strain_review}, so any reader can verify or extend our
+conclusions.
+
+The manuscript is about 8{,}000 words of main text, with four figures, three comparative tables
+and 224 references. Its scope is restricted to bacterial communities.
+
+The manuscript is not under consideration elsewhere, all authors have approved the submission,
+and we declare no competing interests.
+
+\vspace{0.6em}
+\noindent Yours sincerely,
+
+\vspace{0.9em}
+\noindent Edi Prifti \\
+\textit{on behalf of the authors}
+
+\end{document}
