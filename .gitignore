@@ -336,3 +336,14 @@ TSWLatexianTemp*
 # option is specified. Footnotes are the stored in a file with suffix Notes.bib.
 # Uncomment the next line to have this generated file ignored.
 #*Notes.bib
+# LaTeX build artefacts in the per-journal build folders
+draft/mdpi/*.aux
+draft/mdpi/*.bbl
+draft/mdpi/*.blg
+draft/mdpi/*.log
+draft/mdpi/*.out
+draft/cbm/*.aux
+draft/cbm/*.bbl
+draft/cbm/*.blg
+draft/cbm/*.log
+draft/cbm/*.out

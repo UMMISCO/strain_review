@@ -2,6 +2,7 @@
 
 %=================================================================
 \documentclass[microorganisms,article,submit,pdftex,moreauthors]{Definitions/mdpi}
+\graphicspath{{../}}
 
 %=================================================================
 % MDPI internal commands - do not modify
@@ -51,7 +52,7 @@ $^{3}$ \quad GMT Science, Paris, France}
 
 %\simplesumm{}
 
-\input{sections/abstract}
+\input{../sections/abstract}
 
 \keyword{metagenomics; strain-level analysis; intraspecific diversity; single-nucleotide variants; pangenome; horizontal gene transfer; microbial ecology}
 
@@ -59,24 +60,24 @@ $^{3}$ \quad GMT Science, Paris, France}
 \begin{document}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\input{sections/introduction}
+\input{../sections/introduction}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\input{sections/methods}
+\input{../sections/methods}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\input{sections/defining_strain_in_a_metagenomic_context}
+\input{../sections/defining_strain_in_a_metagenomic_context}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\input{sections/computational_methods}
+\input{../sections/computational_methods}
 
-\input{sections/table_computational_tools}
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\input{sections/limitations_outlook_and_future_directions}
+\input{../sections/table_computational_tools}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\input{sections/conclusion}
+\input{../sections/limitations_outlook_and_future_directions}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\input{../sections/conclusion}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \vspace{6pt}
@@ -99,7 +100,7 @@ $^{3}$ \quad GMT Science, Paris, France}
 
 \reftitle{References}
 
-\bibliography{../biblio}
+\bibliography{../../biblio}
 
 \end{adjustwidth}
 \end{document}
