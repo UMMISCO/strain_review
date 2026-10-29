@@ -98,10 +98,12 @@ COUNTS = {
     "excluded_no_abstract": None,
     "screened":             None,
     "excluded_screening":   None,  # agent + human title/abstract exclusions
+    "reinstated":           None,  # agent exclusions overturned by the sensitivity check
 
     # Eligibility
-    "full_text_assessed":       None,  # = human-included records advancing to full-text
+    "full_text_sought":         None,  # = human-included records advancing to full-text
     "full_text_not_retrieved":  None,  # full text inaccessible (PRISMA 2020 mandatory)
+    "full_text_assessed":       None,  # = sought - not retrieved
     "excluded_full_text":       None,  # excluded at full-text for scientific reasons
 
     # Included
@@ -127,7 +129,9 @@ if _hs_path.exists() and _pre_path.exists():
     _human_excluded = sum(1 for r in _hs if r.get("human_decision") == "exclude")
     _human_included = sum(1 for r in _hs if r.get("human_decision") == "include")
     COUNTS["excluded_screening"] = _agent_excluded + _human_excluded
-    COUNTS["full_text_assessed"] = _human_included
+    COUNTS["reinstated"] = sum(1 for r in _hs if r.get("agent_decision") == "exclude"
+                               and r.get("human_decision") == "include")
+    COUNTS["full_text_sought"] = _human_included
 
 # Auto-load full-text screening results
 _ft_path = results_dir / "fulltext_screening.json"
@@ -143,6 +147,8 @@ if _ft_path.exists():
             k = r["exclusion_reason"]
             _ft_excl_reasons[k] = _ft_excl_reasons.get(k, 0) + 1
     COUNTS["full_text_not_retrieved"] = _ft_not_retrieved
+    if COUNTS["full_text_sought"] is not None:
+        COUNTS["full_text_assessed"] = COUNTS["full_text_sought"] - _ft_not_retrieved
     COUNTS["excluded_full_text"]      = _ft_excluded
     COUNTS["included"]                = _ft_included
 else:
@@ -238,25 +244,36 @@ with g.subgraph(name="cluster_screen") as s:
            fontname="Helvetica Bold")
     s.node("pre_screen", **main_node(
         f"Records after deduplication\nn = {fmt(n_total)}"))
-    s.node("excl_no_doi", **side_node(
-        f"Excluded: no DOI\nn = {fmt(COUNTS['excluded_no_doi'])}"))
+    s.node("excl_pre", **side_node(
+        f"Excluded before screening\nno DOI: n = {fmt(COUNTS['excluded_no_doi'])}\n"
+        f"no abstract: n = {fmt(COUNTS['excluded_no_abstract'])}"))
     s.node("screened", **main_node(
         f"Records screened\n(title & abstract)\nn = {fmt(COUNTS['screened'])}"))
-    s.node("excl_no_abstr", **side_node(
-        f"Excluded: no abstract\nn = {fmt(COUNTS['excluded_no_abstract'])}"))
     s.node("excl_screen", **side_node(
         f"Excluded at title/abstract\nscreening (agent + human)\nn = {fmt(COUNTS['excluded_screening'])}"))
+    s.node("reinstated", **side_node(
+        f"Reinstated after sensitivity\ncheck (expert corpus)\nn = {fmt(COUNTS['reinstated'])}",
+        color="#e8dff5"))
+    # Reinstated box sits left of "Records screened" so its arrow to
+    # "Reports sought" does not cross the exclusion arrow on the right
+    with s.subgraph() as row:
+        row.attr(rank="same")
+        row.node("reinstated")
+        row.node("screened")
+    g.edge("reinstated", "screened", style="invis")
 
 # Eligibility
 with g.subgraph(name="cluster_elig") as s:
     s.attr(label="Eligibility", fontsize="11", fontcolor="#555555",
            style="filled", fillcolor="#f5f5f5", color="#cccccc",
            fontname="Helvetica Bold")
-    s.node("fulltext", **main_node(
-        f"Full-text articles assessed\nfor eligibility\nn = {fmt(COUNTS['full_text_assessed'])}"))
+    s.node("sought", **main_node(
+        f"Reports sought for retrieval\nn = {fmt(COUNTS['full_text_sought'])}"))
     s.node("excl_not_retrieved", **side_node(
-        f"Full text sought but unavailable\nn = {fmt(COUNTS['full_text_not_retrieved'])}",
+        f"Reports not retrieved\nn = {fmt(COUNTS['full_text_not_retrieved'])}",
         color="#f5e8f5"))
+    s.node("fulltext", **main_node(
+        f"Reports assessed for eligibility\nn = {fmt(COUNTS['full_text_assessed'])}"))
     # Build exclusion reasons label (HTML label for mixed font sizes)
     if _ft_excl_reasons:
         _total_excl = sum(_ft_excl_reasons.values())
@@ -305,17 +322,17 @@ g.edge("dedup",    "dup_removed", color="#888888", arrowsize="0.7",
 
 # Main flow
 g.edge("dedup",      "pre_screen")
-g.edge("pre_screen", "excl_no_doi",  color="#888888", arrowsize="0.7",
+g.edge("pre_screen", "excl_pre",  color="#888888", arrowsize="0.7",
        style="dashed", constraint="false")
 g.edge("pre_screen", "screened")
-g.edge("screened",   "excl_no_abstr", color="#888888", arrowsize="0.7",
-       style="dashed", constraint="false")
 g.edge("screened",   "excl_screen",   color="#888888", arrowsize="0.7",
        style="dashed", constraint="false")
 
-g.edge("screened",  "fulltext")
-g.edge("fulltext",  "excl_not_retrieved", color="#888888", arrowsize="0.7",
+g.edge("screened",   "sought")
+g.edge("reinstated", "sought", color="#888888", arrowsize="0.7")
+g.edge("sought",     "excl_not_retrieved", color="#888888", arrowsize="0.7",
        style="dashed", constraint="false")
+g.edge("sought",     "fulltext")
 g.edge("fulltext",  "excl_full", color="#888888", arrowsize="0.7",
        style="dashed", constraint="false")
 
