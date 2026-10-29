@@ -168,7 +168,7 @@ to the field average; tools published in 2025--2026 may lack a score in OpenAlex
 The mean\,\textpm\,SD row at the bottom of each category is computed over tools
 with available values; $n$ indicates the number of tools used when fewer than the
 category total have an FWCI score.
-Citation counts and FWCI retrieved from OpenAlex on 3~June~2026.}}
+Citation counts and FWCI retrieved from OpenAlex on 29~October~2026.}}
 \label{{tab:biblio}}\\
 {HEADER}
 \endfirsthead

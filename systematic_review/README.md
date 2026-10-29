@@ -19,7 +19,7 @@ python validate_prescreen.py       #    schema/coverage check of the agent outpu
 python review_prescreen.py         # 5. CLI: human review of agent include/unsure → human_screening.json
 python recover_false_negatives.py  # 6. reinstate the 5 agent false negatives found with the expert corpus
 python review_fulltext.py          # 7. CLI: full-text eligibility + data extraction → fulltext_screening.json
-python fetch_fwci.py               # 8. FWCI and citation counts from OpenAlex (3 June 2026) → fwci.csv
+python fetch_fwci.py               # 8. FWCI and citation counts from OpenAlex (29 October 2026) → fwci.csv
 
 python prisma_flow.py              # 9. PRISMA diagram → prisma_flow.pdf/png
 python generate_table_s1.py        #    Table S1 (included), S2 (excluded), bibliometric table

@@ -94,9 +94,29 @@ for r in included:
 print(f"  With DOI:    {len(doi_to_record)}")
 print(f"  Without DOI: {len(no_doi_records)}")
 
+# OpenAlex W-IDs recorded at search time; OpenAlex sometimes returns several
+# works for one DOI (e.g. a misattributed record), so these break the tie
+expected_wid: dict[str, str] = {}
+for r in json.loads((RESULTS_DIR / "abstracts.json").read_text()):
+    doi = normalize_doi(r.get("doi"))
+    if doi and r.get("openalex_id"):
+        expected_wid[doi] = r["openalex_id"].split("/")[-1]
+
 # ── Query OpenAlex in batches ──────────────────────────────────────────────────
 doi_list = list(doi_to_record.keys())
 oa_by_doi: dict[str, dict] = {}   # normalized_doi → {openalex_id, fwci}
+
+
+def keep(doi: str, fields: dict) -> bool:
+    """True if this work should replace the one already stored for doi."""
+    old = oa_by_doi.get(doi)
+    if old is None:
+        return True
+    print(f"  [WARN] Several OpenAlex works for {doi}: {old['openalex_id']}, {fields['openalex_id']}")
+    want = expected_wid.get(doi)
+    if want:
+        return fields["openalex_id"].endswith("/" + want)
+    return (fields["cited_by_count"] or 0) > (old["cited_by_count"] or 0)
 
 for i in range(0, len(doi_list), BATCH_SIZE):
     batch = doi_list[i : i + BATCH_SIZE]
@@ -107,7 +127,9 @@ for i in range(0, len(doi_list), BATCH_SIZE):
     for work in works:
         doi = normalize_doi(work.get("doi"))
         if doi:
-            oa_by_doi[doi] = extract_fields(work)
+            fields = extract_fields(work)
+            if keep(doi, fields):
+                oa_by_doi[doi] = fields
     if i + BATCH_SIZE < len(doi_list):
         time.sleep(0.15)   # stay within rate limits
 
