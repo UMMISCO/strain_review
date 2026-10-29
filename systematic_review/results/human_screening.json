@@ -3582,7 +3582,7 @@
     "agent_exclusion_reason": "no_strain_level",
     "human_decision": "include",
     "human_exclusion_reason": null,
-    "human_override_reason": "Agent false negative: StrainPhlAn4 / MetaPhlAn4 update; extends marker-gene SNV profiling — clearly a method paper. Included in draft.",
+    "human_override_reason": "Agent false negative: StrainPhlAn4 / MetaPhlAn4 update; extends marker-gene SNV profiling — clearly a method paper.",
     "reviewed_at": "2026-05-14T20:41:58.371982+00:00",
     "screened_by": "human_override"
   },
@@ -3605,7 +3605,7 @@
     "agent_exclusion_reason": "no_strain_level",
     "human_decision": "include",
     "human_exclusion_reason": null,
-    "human_override_reason": "Agent false negative: YACHT introduces a statistical k-mer test for strain-level detection from metagenomes. Included in draft.",
+    "human_override_reason": "Agent false negative: YACHT introduces a statistical k-mer test for strain-level detection from metagenomes.",
     "reviewed_at": "2026-05-14T20:41:58.372334+00:00",
     "screened_by": "human_override"
   },
@@ -3628,7 +3628,7 @@
     "agent_exclusion_reason": "no_strain_level",
     "human_decision": "include",
     "human_exclusion_reason": null,
-    "human_override_reason": "Agent false negative: Mora is a computational post-processing tool for correcting abundance estimates in metagenomic strain profiling. Included in draft.",
+    "human_override_reason": "Agent false negative: Mora is a computational post-processing tool for correcting abundance estimates in metagenomic strain profiling.",
     "reviewed_at": "2026-05-14T20:41:58.372344+00:00",
     "screened_by": "human_override"
   },
@@ -3651,7 +3651,7 @@
     "agent_exclusion_reason": "no_strain_level",
     "human_decision": "include",
     "human_exclusion_reason": null,
-    "human_override_reason": "Agent false negative: myloasm introduces a SNPmer-based string-graph assembler for strain-resolved metagenome assembly. Included in draft.",
+    "human_override_reason": "Agent false negative: myloasm introduces a SNPmer-based string-graph assembler for strain-resolved metagenome assembly.",
     "reviewed_at": "2026-05-14T20:41:58.372351+00:00",
     "screened_by": "human_override"
   },
@@ -3674,7 +3674,7 @@
     "agent_exclusion_reason": "not_metagenomic",
     "human_decision": "include",
     "human_exclusion_reason": null,
-    "human_override_reason": "Agent false negative: devider introduces a positional de Bruijn graph approach for haplotype-level reconstruction from long reads. Included in draft.",
+    "human_override_reason": "Agent false negative: devider introduces a positional de Bruijn graph approach for haplotype-level reconstruction from long reads.",
     "reviewed_at": "2026-05-14T20:41:58.372358+00:00",
     "screened_by": "human_override"
   },
