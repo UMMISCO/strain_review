@@ -115,7 +115,7 @@ cgMSI \cite{zhu_cgmsi_2023}
   & Tolerates Nanopore error rates; targeted clinical pathogen strain identification \\
 mStrain \cite{qian_mstrain_2023}
   & Canonical phylogenetic SNPs (canoSNPs)
-  & SR+LR & No
+  & \rev{SR} & No
   & Strain- and lineage-level identification of \textit{Yersinia pestis} from metagenomes \\
 MetaMLST \cite{zolfo_metamlst_2017}
   & MLST loci consensus reconstruction from reads (Bowtie2)
@@ -189,7 +189,7 @@ StrainIQ \cite{pandey_strainiq_2023}
   & Body-site-specific profiling; robust to incomplete reference databases \\
 Mora \cite{zheng_mora_2024}
   & Constrained non-linear read re-assignment
-  & SR & No
+  & \rev{SR+LR} & No
   & Post-processing step correcting over-assignment bias for multi-mapping reads \\
 MADRe \cite{lipovac_madre_2026}
   & Assembly-guided database reduction + probabilistic assignment
@@ -226,7 +226,7 @@ DiTASiC \cite{fischer_abundance_2017}
 GSMer \cite{tu_strainspecies_2014}
   & Genome-specific 50-mer markers (pre-computed from 5390 genomes; no assembly)
   & SR & No
-  & 50 GSMs/strain sufficient for $\sim$90\% detection at $\geq$0.25$\times$ coverage; direct from raw reads \\
+  & \rev{50 GSMs/strain detect nearly all strains at 0.25$\times$ coverage ($\sim$90\% at 0.1$\times$)}; direct from raw reads \\
 MG-MLST \cite{bangayan_mg-mlst_2020}
   & MLST allele frequency profiling (Bowtie2) + STRUCTURE Bayesian admixture
   & SR & No
@@ -290,7 +290,7 @@ TAEC \cite{sohn_accurate_2014}
 dBG deconv.\ \cite{wang_bruijn_2012}
   & A-Bruijn graph collapse of shared genomic regions; Poisson redundant-reads MLE
   & SR & No
-  & Reduces reference size 57--68\%; $R^2 > 0.94$ for \textit{T.~denticola} strain proportions in HMP oral data \\
+  & Reduces reference size 57--68\%; \rev{distinguishes the two \textit{T.~denticola} strains in HMP oral samples} \\
 mSWEEP \cite{maklin_high-resolution_2021}
   & Pseudoalignment (kallisto) to grouped reference sequences + beta-binomial mixture EM
   & SR & No
@@ -409,7 +409,7 @@ myloasm \cite{shaw_high-resolution_2026}
 Strainberry \cite{vicedomini_strainberry_2021}
   & Iterative diploid phasing + re-assembly
   & LR & No
-  & Strain-aware assembly from a single long-read sample ($\geq$10$\times$ per strain) \\
+  & Strain-aware assembly from a single long-read sample (\rev{strains separated above 10$\times$; near-complete from 20$\times$}) \\
 Strainy \cite{kazantseva_strainy_2024}
   & Graph-based haplotype phasing
   & LR & No
@@ -462,7 +462,7 @@ UltraStrain \cite{yang_ultrastrain_2019}
 UniSeq \cite{panyukov_unique_2020}
   & Phylogroup-specific cumulative 22-mer barcodes unique to \textit{E.~coli} phylogroups
   & SR & No
-  & Rapid phylogroup assignment from shotgun reads without assembly; UniTestExpress improves sensitivity for low-abundance strains \\
+  & Rapid phylogroup assignment from shotgun reads without assembly; \rev{UniTestExpress detects all phylogroups in small read libraries despite the low prevalence of \textit{E.~coli}} \\
 WEVOTEstrain \cite{rasic_taxonomic_2019}
   & WEVOTE ensemble species-level classification + strain k-mer database (Jellyfish \cite{Marais2011})
   & SR & No

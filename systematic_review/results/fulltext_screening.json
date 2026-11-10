@@ -314,8 +314,7 @@
       "method_category": "strain_tracking",
       "approach": "reference_based",
       "input_type": [
-        "short_reads",
-        "long_reads"
+        "short_reads"
       ],
       "primary_output": [
         "strain_tracking"
@@ -1101,7 +1100,8 @@
       "method_category": "abundance_estimation",
       "approach": "reference_based",
       "input_type": [
-        "short_reads"
+        "short_reads",
+        "long_reads"
       ],
       "primary_output": [
         "strain_proportions"
