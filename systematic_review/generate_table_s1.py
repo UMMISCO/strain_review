@@ -35,7 +35,7 @@ CAT_LABELS = {
 APPROACH_LABELS = {
     "reference_based": "ref-based",
     "de_novo":         "de~novo",
-    "hybrid":          "hybrid",
+    "mixed":           "mixed",
 }
 INPUT_LABELS = {
     "short_reads":  "SR",

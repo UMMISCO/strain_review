@@ -842,7 +842,7 @@
       "tool_name": "Floria",
       "year": 2024,
       "method_category": "haplotype_reconstruction",
-      "approach": "hybrid",
+      "approach": "mixed",
       "input_type": [
         "short_reads",
         "long_reads"
@@ -898,7 +898,7 @@
       "tool_name": "HyLight",
       "year": 2024,
       "method_category": "hybrid_assembly",
-      "approach": "hybrid",
+      "approach": "de_novo",
       "input_type": [
         "short_reads",
         "long_reads"
@@ -3331,7 +3331,7 @@
       "tool_name": "Nanoscope + Lens",
       "year": 2015,
       "method_category": "hybrid_assembly",
-      "approach": "hybrid",
+      "approach": "de_novo",
       "input_type": [
         "short_reads",
         "long_reads"

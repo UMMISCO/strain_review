@@ -20,7 +20,7 @@ FIGURES_DIR = pathlib.Path(__file__).resolve().parent  # write outputs into this
 
 # ── Tool data (derived from the systematic review JSON) ───────────────────────
 # Category (row) reflects the tool's functional objective; color reflects its
-# approach (reference-based / de novo / hybrid). These two axes are not fully
+# approach (reference-based / de novo / mixed). These two axes are not fully
 # aligned in the underlying data -- a handful of tools solve a "reference-based
 # flavoured" problem (e.g. SNV profiling) without a reference, or vice versa --
 # so approach is encoded per point rather than assumed from the row.
@@ -33,7 +33,7 @@ CATEGORIES = CAT_ORDER
 # points of different approaches sharing the same (category, year) don't fully
 # overlap. Categories dominated by one approach show a single, tidy sub-row;
 # categories with mixed approaches visibly split into sub-rows.
-APPROACH_OFFSET = {"Reference-based": -0.15, "De novo": 0.0, "Hybrid": 0.15}
+APPROACH_OFFSET = {"Reference-based": -0.15, "De novo": 0.0, "Mixed": 0.15}
 
 # ── Layout helpers ─────────────────────────────────────────────────────────────
 

@@ -75,7 +75,7 @@ METHOD_CATEGORIES = [
 APPROACHES = [
     ("reference_based", "Reference-based"),
     ("de_novo",         "De-novo"),
-    ("hybrid",          "Hybrid (reference + de-novo)"),
+    ("mixed",           "Mixed (reference + de-novo)"),
 ]
 
 INPUT_TYPES = [

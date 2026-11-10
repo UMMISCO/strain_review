@@ -75,15 +75,15 @@ CAT_COLORS = {
 APPROACH_MAP = {
     "reference_based": "Reference-based",
     "de_novo":         "De novo",
-    "hybrid":          "Hybrid",
+    "mixed":           "Mixed",
 }
 
-APPROACH_ORDER = ["Reference-based", "De novo", "Hybrid"]
+APPROACH_ORDER = ["Reference-based", "De novo", "Mixed"]
 
 APPROACH_COLORS = {
     "Reference-based": "#6baed6",
     "De novo":         "#fd8d3c",
-    "Hybrid":          "#74c476",
+    "Mixed":           "#74c476",
 }
 
 # ── Input type ─────────────────────────────────────────────────────────────────
