@@ -40,7 +40,9 @@ The source of truth for the review: one object per record assessed at full text.
   details in `exclusion_notes`
 - `screened_by`: `human`, or `human_override` for the reinstated false negatives
 - `characteristics` (included records only): `tool_name`, `year`, `method_category`, `approach`
-  (`reference_based` / `de_novo` / `hybrid`), `input_type`, `primary_output`, `multi_sample`
+  (`reference_based` / `de_novo` / `hybrid`), `input_type`,
+  `input_combined` (`true` when short and long reads are both required, absent when either
+  suffices), `primary_output`, `multi_sample`
   (`no` / `beneficial` / `required`), `language`, `availability`, `license`,
   `real_data_benchmark`, `benchmark_datasets`, `notes`
 

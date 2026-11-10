@@ -2,7 +2,7 @@
 \begin{longtable}{p{\dimexpr 0.31\textwidth-2\tabcolsep\relax}p{\dimexpr 0.08\textwidth-2\tabcolsep\relax}p{\dimexpr 0.18\textwidth-2\tabcolsep\relax}p{\dimexpr 0.13\textwidth-2\tabcolsep\relax}p{\dimexpr 0.30\textwidth-2\tabcolsep\relax}}
 \caption{Complete list of the 99 computational tools included in this review, grouped by
 method category and sorted by publication year within each group.
-SR\,=\,short reads; LR\,=\,long reads.}
+SR\,=\,short reads; LR\,=\,long reads; SR/LR\,=\,either; SR+LR\,=\,both combined.}
 \label{tab:included_studies} \\
 \toprule
 \textbf{Tool} & \textbf{Year} & \textbf{Approach} & \textbf{Input} & \textbf{Primary output} \\
@@ -57,7 +57,7 @@ mStrain~\cite{qian_mstrain_2023} & 2023 & ref-based & SR & strain tracking \\
 SynTracker~\cite{enav_strain_2024} & 2024 & ref-based & SR & strain tracking \\
 PathoTracker~\cite{wang_pathotracker_2024} & 2024 & ref-based & LR & strain tracking \\
 MAGEnTa~\cite{hoops_metagenomic_2025} & 2025 & de~novo & SR & strain tracking \\
-LongTrack~\cite{fan_long-read_2025} & 2025 & de~novo & SR/LR & strain tracking \\
+LongTrack~\cite{fan_long-read_2025} & 2025 & de~novo & SR+LR & strain tracking \\
 \midrule
 \multicolumn{5}{l}{\textbf{Abundance estimation}} \\
 \midrule
@@ -131,10 +131,10 @@ myloasm~\cite{shaw_high-resolution_2026} & 2026 & de~novo & LR & haplotypes, ass
 \midrule
 \multicolumn{5}{l}{\textbf{Hybrid assembly}} \\
 \midrule
-Nanoscope + Lens~\cite{kuleshov_synthetic_2016} & 2015 & hybrid & SR/LR & haplotypes, assemblies \\
+Nanoscope + Lens~\cite{kuleshov_synthetic_2016} & 2015 & hybrid & SR+LR & haplotypes, assemblies \\
 Athena~\cite{bishara_high-quality_2018} & 2018 & de~novo & linked reads & assemblies \\
-OPERA-MS~\cite{bertrand_hybrid_2019} & 2019 & de~novo & SR/LR & assemblies \\
-HyLight~\cite{kang_hylight_2024} & 2024 & hybrid & SR/LR & assemblies \\
+OPERA-MS~\cite{bertrand_hybrid_2019} & 2019 & de~novo & SR+LR & assemblies \\
+HyLight~\cite{kang_hylight_2024} & 2024 & hybrid & SR+LR & assemblies \\
 \midrule
 \multicolumn{5}{l}{\textbf{Other specialised approaches}} \\
 \midrule

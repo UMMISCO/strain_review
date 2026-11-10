@@ -903,6 +903,7 @@
         "short_reads",
         "long_reads"
       ],
+      "input_combined": true,
       "primary_output": [
         "assembled_genomes"
       ],
@@ -1783,6 +1784,7 @@
         "short_reads",
         "long_reads"
       ],
+      "input_combined": true,
       "primary_output": [
         "assembled_genomes"
       ],
@@ -2703,6 +2705,7 @@
         "short_reads",
         "long_reads"
       ],
+      "input_combined": true,
       "primary_output": [
         "strain_tracking"
       ],
@@ -3333,6 +3336,7 @@
         "short_reads",
         "long_reads"
       ],
+      "input_combined": true,
       "primary_output": [
         "haplotypes",
         "assembled_genomes"

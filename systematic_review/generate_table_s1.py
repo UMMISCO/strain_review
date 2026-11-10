@@ -52,13 +52,13 @@ OUTPUT_LABELS = {
     "population_diversity": "diversity",
     "gene_content":       "gene content",
 }
-def fmt_input(types: list[str]) -> str:
+def fmt_input(types: list[str], combined: bool = False) -> str:
     if not types:
         return "--"
     labels = [INPUT_LABELS.get(t, t) for t in types]
-    # Normalise SR/LR ordering
+    # SR/LR: either read type; SR+LR: both required together
     if "SR" in labels and "LR" in labels:
-        return "SR/LR"
+        return "SR+LR" if combined else "SR/LR"
     return "/".join(labels)
 
 
@@ -75,7 +75,7 @@ def tool_row(m: dict, doi_map: dict) -> str:
     cite_str = f"{cite_key},{extra}" if extra else cite_key
     year     = str(m["year"]) if m["year"] != 9999 else "--"
     approach = APPROACH_LABELS.get(m["approach"], m["approach"])
-    inp      = fmt_input(m["input_type"])
+    inp      = fmt_input(m["input_type"], m["input_combined"])
     out      = fmt_output(m["primary_output"])
     return f"{name}~\\cite{{{cite_str}}} & {year} & {approach} & {inp} & {out} \\\\"
 
@@ -95,6 +95,7 @@ def main():
             "category":      c.get("method_category", ""),
             "approach":      c.get("approach", ""),
             "input_type":    c.get("input_type") or [],
+            "input_combined": c.get("input_combined", False),
             "primary_output": c.get("primary_output") or [],
         })
 
@@ -131,7 +132,7 @@ def main():
 \begin{{longtable}}{{p{{\dimexpr 0.31\textwidth-2\tabcolsep\relax}}p{{\dimexpr 0.08\textwidth-2\tabcolsep\relax}}p{{\dimexpr 0.18\textwidth-2\tabcolsep\relax}}p{{\dimexpr 0.13\textwidth-2\tabcolsep\relax}}p{{\dimexpr 0.30\textwidth-2\tabcolsep\relax}}}}
 \caption{{Complete list of the {len(included)} computational tools included in this review, grouped by
 method category and sorted by publication year within each group.
-SR\,=\,short reads; LR\,=\,long reads.}}
+SR\,=\,short reads; LR\,=\,long reads; SR/LR\,=\,either; SR+LR\,=\,both combined.}}
 \label{{tab:included_studies}} \\
 {HEADER}
 \endfirsthead
