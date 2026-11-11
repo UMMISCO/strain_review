@@ -55,7 +55,7 @@ GPA \cite{li_gpa_2019}
   & Bayesian negative binomial model for CNV; GATK \cite{McKenna2010} SNV calling
   & SR & Beneficial
   & Joint CNV and SNV calling in pooled bacterial samples; corrects allele frequencies using ploidy estimates; optional two-sample population comparison \\
-LueVari \cite{alipanahi_metagenome_2021}
+LUEVARI \cite{alipanahi_metagenome_2021}
   & Read-colored de Bruijn graphs (reference-free)
   & SR & No
   & Reference-free SNP calling in AMR genes and chromosomal DNA; 91--99\% sensitivity without a reference \\
@@ -66,7 +66,7 @@ RefSNPer \cite{grutzke_direct_2021}
 Meteor2 \cite{ghozlane_accurate_2025}
   & MSP signature genes; FreeBayes \cite{Garrison2012} SNV calling; GTR phylogeny
   & SR & Required
-  & Unified TFSP pipeline (taxonomic, functional, and strain-level profiling pipeline); captures 9.8\% more strain pairs than StrainPhlAn4 on human gut data \\
+  & Unified TFSP pipeline (taxonomic, functional, and strain-level profiling pipeline); captures 9.8\% more strain pairs than StrainPhlAn\,4 on human gut data \\
 iGDA \cite{feng_detecting_2021}
   & Probabilistic multi-locus Random Subspace Maximization framework; error-model minor SNV detection + local haplotype phasing
   & LR & No
@@ -260,7 +260,7 @@ MicrobeGPS \cite{lindner_metagenomic_2015}
   & SR & No
   & GDV detects missing reference genomes rather than forcing incorrect strain identifications \\
 PStrain \cite{wang_pstrain_2021}
-  & MetaPhlAn2 markers + second-order SNV co-occurrence (adjacent read-pair SNV pairs)
+  & MetaPhlAn\,2 markers + second-order SNV co-occurrence (adjacent read-pair SNV pairs)
   & SR & No
   & Read-pair spanning adjacent SNV pairs improves haplotype phasing; elbow-method for automatic strain count \\
 PathoScope~2.0 \cite{hong_pathoscope_2014}
@@ -452,7 +452,7 @@ LEMON \cite{li_lemon_2019}
   & SR & No
   & Reconstructs local strains containing inserted donor segments; validated via gene-fusion detection at HGT breakpoints \\
 TAGMA \cite{klimina_employing_2019}
-  & Toxin-antitoxin system (TAS) gene polymorphisms as discriminating markers; BowTie2 + discernibility matrix
+  & Toxin-antitoxin system (TAS) gene polymorphisms as discriminating markers; Bowtie2 + discernibility matrix
   & SR & No
   & Species and strain profiling of \textit{Lactobacillus} and \textit{Bifidobacterium} using compact functional marker set; faster than PhymmBL \\
 UltraStrain \cite{yang_ultrastrain_2019}
