@@ -24,7 +24,7 @@ Tables~\ref{tab:tools_refbased_a}--\ref{tab:tools_denovo} summarize the computat
 \multicolumn{5}{l}{\textit{SNV profiling and whole-genome genotyping}} \\
 \midrule
 MIDAS / MIDAS\,v3 \cite{nayfach_integrated_2016,zhao_midas2_2023,smith_accurate_2025}
-  & Whole-genome SNVs; pangenome gene content (v3)
+  & Whole-genome SNVs; pangenome gene content
   & SR & Beneficial
   & Population-scale SNV profiling with pangenome characterization via StrainPGC \cite{smith_accurate_2025} \\
 GT-Pro \cite{shi_fast_2022}
@@ -34,7 +34,7 @@ GT-Pro \cite{shi_fast_2022}
 metaSNV \cite{costea_metasnv_2017}
   & Whole-genome SNVs (multi-sample simultaneous)
   & SR & Required
-  & Multi-sample SNV calling with filtering against multi-mapping false positives \\
+  & Multi-sample SNV calling with \rev{coverage filters against spurious mapping to conserved regions} \\
 StrainPhlAn \cite{truong_microbial_2017,beghini_integrating_2021,blanco-miguez_extending_2023}
   & Marker-gene consensus SNVs
   & SR & Beneficial
@@ -66,7 +66,7 @@ RefSNPer \cite{grutzke_direct_2021}
 Meteor2 \cite{ghozlane_accurate_2025}
   & MSP signature genes; FreeBayes \cite{Garrison2012} SNV calling; GTR phylogeny
   & SR & Required
-  & Unified TFSP pipeline (taxonomic, functional, and strain-level profiling pipeline); captures 9.8\% more strain pairs than StrainPhlAn\,4 on human gut data \\
+  & Unified TFSP pipeline (taxonomic, functional, and strain-level profiling pipeline); captures 9.8\% more strain pairs than StrainPhlAn\,4 on \rev{simulated} human gut data \\
 iGDA \cite{feng_detecting_2021}
   & Probabilistic multi-locus Random Subspace Maximization framework; error-model minor SNV detection + local haplotype phasing
   & LR & No
@@ -77,7 +77,7 @@ iGDA \cite{feng_detecting_2021}
 PIIM \cite{johnson_inference_2006}
   & Site-frequency spectrum; composite likelihood integrating Phred quality scores
   & SR & No
-  & First method for inferring population genetic parameters ($\hat{\theta}$, $\hat{R}$) from metagenomic assemblies \\
+  & \rev{Infers} population genetic parameters ($\hat{\theta}$, $\hat{R}$) from metagenomic assemblies\rev{, correcting for base-call errors} \\
 inStrain \cite{olm_instrain_2021}
   & Whole-genome SNVs + microdiversity ($\pi$, LD)
   & SR & Beneficial
@@ -85,7 +85,7 @@ inStrain \cite{olm_instrain_2021}
 QP framework \cite{garud_evolutionary_2019}
   & Quasi-phaseable (QP) sample selection; SNV panels + LD statistics across cohorts
   & SR & Required
-  & Quantifies evolutionary dynamics (clonal sweeps, substitution rates, recombination) in gut metagenomes \\
+  & Quantifies \rev{within-host} evolutionary dynamics (\rev{sweeps, strain replacement}, recombination) in gut metagenomes \\
 metaVaR \cite{laso-jadart_metavar_2020}
   & Reference-free variant calling (DiscoSNP++ \cite{Uricaru2014}) + MDBSCAN-WMIN co-abundance clustering
   & SR & Required
@@ -96,15 +96,15 @@ metaVaR \cite{laso-jadart_metavar_2020}
 SameStr \cite{podlesny_metagenomic_2022}
   & Marker-gene SNV profiles (\rev{maximum variant profile similarity})
   & SR & Beneficial
-  & Detects shared dominant and subdominant strains via \rev{a 99.9\% maximum variant profile similarity} threshold \\
+  & \rev{Identifies strains shared between samples, subdominant ones included, using a 99.9\% maximum variant profile similarity threshold} \\
 StrainGE \cite{van_dijk_strainge_2022}
   & Whole-genome SNVs + k-mers (StrainGST + StrainGR)
   & SR & Beneficial
-  & Sensitive tracking from 0.1$\times$ coverage; targets rare clinical strains \\
+  & \rev{Strain identification from 0.1$\times$ and nucleotide-level tracking from 0.5$\times$ coverage}; targets rare clinical strains \\
 SynTracker \cite{enav_strain_2024}
   & Genome synteny (block order)
   & SR & Required
-  & Detects structural variation and recombination events invisible to SNV tools \\
+  & Detects structural variation and recombination events \rev{largely missed by} SNV tools \\
 mGEMS \cite{maklin_mgems_2021}
   & Probabilistic lineage proportions (mSWEEP)
   & SR & No
@@ -132,7 +132,7 @@ Strainer (2021)\cite{aggarwala_precise_2021}
 PathoTracker \cite{wang_pathotracker_2024}
   & Multilevel pan-genome database with gene-isolate-cluster index
   & LR & Beneficial
-  & \textit{K.~pneumoniae} ST/KL typing, AMR and virulence genes from Nanopore CMg within 1\,h of sequencing \\
+  & \textit{K.~pneumoniae} ST/KL typing, AMR and virulence genes \rev{from 1\,h of Nanopore CMg sequencing data} \\
 MAGEnTa \cite{hoops_metagenomic_2025}
   & De novo MAG assembly (metaSPAdes \cite{Nurk2017}); Bayesian read-source disambiguation
   & SR & Required
@@ -140,7 +140,7 @@ MAGEnTa \cite{hoops_metagenomic_2025}
 LongTrack \cite{fan_long-read_2025}
   & Long-read de novo MAGs + strain-unique k-mer filtering (vs.\ 100k reference genomes)
   & SR+LR & Required
-  & Higher precision and specificity than short-read approaches when co-existing strains share genomic regions \\
+  & \rev{Outperforms short-read tracking in precision and specificity, notably when several strains of a species co-occur} \\
 \end{longtable}
 
 %%% TABLE 1b — Reference-based: Abundance estimation + Pangenome-based
@@ -170,7 +170,7 @@ StrainScan \cite{liao_high-resolution_2023}
 StrainR2 \cite{heber_strainr2_2025}
   & Unique k-mers (FUKM normalization)
   & SR & No
-  & Corrects multi-mapping bias; two orders of magnitude lower Jensen-Shannon divergence \\
+  & Corrects multi-mapping bias; \rev{Jensen-Shannon divergence two orders of magnitude lower than NinjaMap and FPKM} \\
 YACHT \cite{koslicki_yacht_2024}
   & Exclusive k-mers (hypothesis testing)
   & SR & No
@@ -186,7 +186,7 @@ CAMMiQ \cite{zhu_strain_2022}
 StrainIQ \cite{pandey_strainiq_2023}
   & Weighted $n$-gram scoring (body-site DSEMs)
   & SR & No
-  & Body-site-specific profiling; robust to incomplete reference databases \\
+  & Body-site-specific profiling; robust to incomplete \rev{(draft) reference genomes} \\
 Mora \cite{zheng_mora_2024}
   & Constrained non-linear read re-assignment
   & \rev{SR/LR} & No
@@ -200,7 +200,7 @@ mixtureS \cite{li_mixtures_2021}
   & SR & No
   & Single-sample deconvolution with automatic strain count estimation (BIC) \\
 ChronoStrain \cite{kim_longitudinal_2025}
-  & Bayesian SNV + temporal structure
+  & \rev{Quality-aware Bayesian model of reads on marker sequences} + temporal structure
   & SR & Required (longitudinal)
   & Uncertainty-aware strain dynamics with improved rare-strain detection over time \\
 StrainFacts \cite{smith_scalable_2022}
@@ -218,9 +218,9 @@ BIB \cite{sankar_bayesian_2016,mamitsuka_identifying_2018}
 DUDes \cite{piro_dudes_2016}
   & Top-down deepest-uncommon-descendent (DUD) tree traversal on mapped reads
   & SR & No
-  & Avoids LCA backtracking; identifies low-abundant TGs with high precision down to strain level \\
+  & \rev{Top-down alternative to LCA; precise detection of low-abundance taxa, with optional strain-level candidates} \\
 DiTASiC \cite{fischer_abundance_2017}
-  & GLM abundance estimation on reference-mapped reads + differential abundance testing
+  & GLM abundance estimation on \rev{pseudo-aligned reads (kallisto)} + differential abundance testing
   & SR & Beneficial
   & Integrates abundance variance into significance testing; strain-level differential abundance across conditions \\
 GSMer \cite{tu_strainspecies_2014}
@@ -242,35 +242,35 @@ MegaPath-Nano \cite{lui_megapath-nano_2020}
 MetaID \cite{srinivasan_metaid_2013}
   & Alignment-free 12-gram scoring (weighted unique + common n-grams)
   & SR & No
-  & 99.7\% strain-level accuracy across 2031 reference genomes without assembly \\
+  & \rev{99.2--99.7\%} strain-level accuracy across 2031 reference genomes without assembly \\
 MetaMaps \cite{dilthey_strain-level_2019}
   & Minimizer-based approximate mapping to RefSeq; EM read assignment + composition estimation
   & LR & No
   & Memory-efficient simultaneous strain identification and abundance estimation; enables per-read functional analysis \\
 MetaPalette \cite{koslicki_metapalette_2016}
-  & k-mer sketches + hypothetical organism columns to model novel strain variation
+  & \rev{Counts of all shared k-mers at several $k$} + hypothetical organism columns to model novel strain variation
   & SR & No
   & Quantifies strain variation absent from the database via hypothetical organism columns in the k-mer matrix \\
 binstrain \cite{joseph_single-species_2016}
   & SNP matrix (102{,}057 positions across 40 \textit{S.~aureus} subtypes); ancestral reference genome (SA\_ASR)
   & SR & No
-  & \textit{S.~aureus}-specific; estimates strain proportions from SNP frequencies; validated on HMP nasal and metaSUB metagenomes \\
+  & \textit{S.~aureus}-specific; estimates strain proportions from SNP frequencies; \rev{applied to HMP and metaSUB metagenomes} \\
 MicrobeGPS \cite{lindner_metagenomic_2015}
   & Genome-Dataset Validity (GDV) score; greedy clustering by shared core reads
   & SR & No
   & GDV detects missing reference genomes rather than forcing incorrect strain identifications \\
 PStrain \cite{wang_pstrain_2021}
-  & MetaPhlAn\,2 markers + second-order SNV co-occurrence (adjacent read-pair SNV pairs)
+  & MetaPhlAn\,2 markers + second-order SNV co-occurrence (\rev{reads covering adjacent SNV loci})
   & SR & No
-  & Read-pair spanning adjacent SNV pairs improves haplotype phasing; elbow-method for automatic strain count \\
+  & \rev{Reads covering adjacent SNV loci improve} haplotype phasing; elbow-method for automatic strain count \\
 PathoScope~2.0 \cite{hong_pathoscope_2014}
   & Penalized weighted EM (bit-score + genome length + priors + multi-mapping penalty)
   & SR & No
-  & 6-module pipeline; 25/25 simulated strains and 40/40 clinical STEC samples correctly identified \\
+  & 6-module pipeline; \rev{correct proportions for 25/25 single-strain simulated samples; correct STEC genome detected in 40/40 clinical samples} \\
 Qmatey \cite{adams_qmatey_2023}
   & Exact matching of $\geq$32\,bp strain-specific diagnostic reads (MegaBLAST + cross-rank validation)
   & SR & No
-  & Reference-free assembly; supports WGS, 16S amplicon, and reduced representation sequencing \\
+  & \rev{No assembly or MAGs needed; aligns reads to NCBI nt or RefSeq}; supports WGS, 16S amplicon, and reduced representation sequencing \\
 QuantTB \cite{anyansi_quanttb_2020}
   & Iterative SNP-based strain selection; removes identified SNPs after each iteration
   & SR & No
@@ -286,13 +286,13 @@ StrainFLAIR \cite{da_silva_strainflair_2021}
 TAEC \cite{sohn_accurate_2014}
   & Iterative false-positive genome elimination + linear-system cross-mapping correction
   & SR & No
-  & Corrects cross-mapping artifacts via genomic similarity matrix; demonstrated for \textit{P.~gingivalis} in oral metagenomes \\
+  & Corrects cross-mapping artifacts via genomic similarity matrix; \rev{applied to oral cavity and Crohn's disease metagenomes} \\
 dBG deconv.\ \cite{wang_bruijn_2012}
   & A-Bruijn graph collapse of shared genomic regions; Poisson redundant-reads MLE
   & SR & No
-  & Reduces reference size 57--68\%; \rev{distinguishes the two \textit{T.~denticola} strains in HMP oral samples} \\
+  & Reduces reference size \rev{by 57--68\% for related \textit{E.~coli} genomes}; \rev{distinguishes the two \textit{T.~denticola} strains in HMP oral samples} \\
 mSWEEP \cite{maklin_high-resolution_2021}
-  & Pseudoalignment (kallisto) to grouped reference sequences + beta-binomial mixture EM
+  & Pseudoalignment (kallisto) to grouped reference sequences + beta-binomial mixture \rev{model fitted by variational inference}
   & SR & No
   & Fast lineage-abundance estimation with resampling-based false-positive control; applicable to mixed clinical samples \\
 metakallisto \cite{schaeffer_pseudoalignment_2017}
@@ -309,7 +309,7 @@ metaBEETL \cite{ander_metabeetl_2013}
 StrainPanDA \cite{hu_strainpanda_2022}
   & Pangenome coverage matrix (NMF)
   & SR & Required
-  & Jointly infers strain proportions and accessory genome content; HGT-aware \\
+  & Jointly infers strain proportions and accessory genome content \\
 StrainPGC \cite{smith_accurate_2025}
   & SNV haplotypes + pangenome gene content
   & SR & Required
@@ -317,7 +317,7 @@ StrainPGC \cite{smith_accurate_2025}
 PanTax \cite{zhang_strain-level_2026}
   & Pangenome variation graph alignment
   & \rev{SR/LR} & No
-  & Graph-based index reduces reference bias for species with large accessory genomes \\
+  & \rev{Pangenome graph reference captures strain-level variation, reducing ambiguous read assignment between closely related strains} \\
 CNV pipeline \cite{greenblum_extensive_2015}
   & BWA \cite{Li2009_bwa} coverage per KO gene; MAD-based variable gene detection; NLS deconvolution
   & SR & Required
@@ -462,7 +462,7 @@ UltraStrain \cite{yang_ultrastrain_2019}
 UniSeq \cite{panyukov_unique_2020}
   & Phylogroup-specific cumulative 22-mer barcodes unique to \textit{E.~coli} phylogroups
   & SR & No
-  & Rapid phylogroup assignment from shotgun reads without assembly; \rev{UniTestExpress detects all phylogroups in small read libraries despite the low prevalence of \textit{E.~coli}} \\
+  & Rapid phylogroup assignment from shotgun reads without assembly; \rev{UniTestExpress finds every phylogroup in small read libraries even where \textit{E.~coli} is rare} \\
 WEVOTEstrain \cite{rasic_taxonomic_2019}
   & WEVOTE ensemble species-level classification + strain k-mer database (Jellyfish \cite{Marais2011})
   & SR & No
