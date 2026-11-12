@@ -347,7 +347,7 @@ CNV pipeline \cite{greenblum_extensive_2015}
 STRONG / BayesPaths \cite{quince_strong_2021}
   & Assembly graph + SCG haplotypes (Bayesian)
   & SR & Required
-  & Strain-resolved MAGs from co-assembly graph without reference genomes \\
+  & \rev{Strain haplotypes on single-copy core genes of MAGs, from the co-assembly graph} without reference genomes \\
 StrainXpress \cite{kang_strainxpress_2022}
   & Overlap graph assembly
   & SR & No
@@ -359,7 +359,7 @@ MAGinator \cite{zachariasen_maginator_2024}
 LSA \cite{cleary_detection_2015}
   & Hyperplane-hashed 33-mer matrix + streaming SVD eigendecomposition; partition-then-assemble
   & SR & Required
-  & Terabyte-scale pre-assembly partitioning; $\sim$99.5\% ANI strain-level separation demonstrated on \textit{Salmonella} \\
+  & Terabyte-scale pre-assembly partitioning; \rev{separated \textit{Salmonella} strains below $\sim$99.5\% ANI (spike-in into 50 HMP gut samples)} \\
 MaryGold \cite{nijkamp_exploring_2013}
   & SPQR-tree bi/triconnected component decomposition on contig graph; bubble detection
   & SR & Beneficial
@@ -367,11 +367,11 @@ MaryGold \cite{nijkamp_exploring_2013}
 Meta-IDBA \cite{peng_meta-idba_2011}
   & de Bruijn graph partitioned into intraspecies components (cr-branch removal); multiple alignment consensus
   & SR & No
-  & Resolves subspecies branches; N50 $>$5$\times$ longer contigs than Velvet/Abyss on five \textit{E.~coli} subspecies \\
+  & \rev{Merges subspecies variants into a per-species consensus; N50 $\sim$7$\times$ longer than Velvet, Abyss and SOAPdenovo} on five \textit{E.~coli} subspecies \\
 MetaBMF \cite{ma_metabmf_2020}
   & Stratified angle regression (SAR) on contig $\times$ sample read-count matrix ($X = \Lambda BP$)
   & SR & Required
-  & Linear-time reference-free binning; accuracy comparable to CLARK on 150 species; 35$\times$ faster than MetaBAT \\
+  & Linear-time reference-free binning; accuracy comparable to \rev{the reference-based classifier CLARK, and better at 150 species}; 35$\times$ faster than MetaBAT \\
 MetaCarvel \cite{ghurye_metacarvel_2019}
   & Scaffold graph (contigs + paired reads) with variant motif detection (4-node bubbles, 3-node indels)
   & SR & No
@@ -380,7 +380,7 @@ MetaCarvel \cite{ghurye_metacarvel_2019}
 \multicolumn{5}{l}{\textit{Haplotype reconstruction}} \\
 \midrule
 DESMAN \cite{quince_desman_2017}
-  & Dirichlet multinomial mixture model on multi-sample SNV frequency profiles; NMF initialization
+  & \rev{Bayesian model (multinomial likelihood, Dirichlet priors, Gibbs sampling) on multi-sample SNV frequencies}; NMF initialization
   & SR & Required
   & Resolves co-occurring \textit{E.~coli} strains from assembled bins (incl.\ the STEC O104:H4 outbreak strain); infers core haplotypes + per-strain accessory content \\
 SMS \cite{wang_sms_2023}
@@ -388,9 +388,9 @@ SMS \cite{wang_sms_2023}
   & SR & Required
   & Correctly identifies strain number in 697/702 simulated datasets; abundance within 97.31\% of true value \\
 Strainer (2007) \cite{eppley_strainer_2007}
-  & Read-alignment variant enumeration; links reads by overlapping identical flanking sequences
+  & Read-alignment variant enumeration; links reads \rev{whose overlapping sequences are identical}
   & SR & No
-  & Pioneered SNP-linkage haplotype phasing in metagenomics; interactive GUI for visualizing coexisting strain haplotypes \\
+  & \rev{Earliest phasing tool in our corpus}; interactive GUI for visualizing coexisting strain haplotypes \\
 Floria \cite{shaw_floria_2024}
   & MEC read clustering + network flow phasing
   & \rev{SR/LR} & No
