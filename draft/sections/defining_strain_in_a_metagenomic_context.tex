@@ -4,23 +4,23 @@
 \subsection{From culture-based to metagenomic definitions}
 
 The concept of a bacterial strain has its roots in classical microbiology. 
-In bacteriology, a strain is defined as the descendants of a single isolation in pure culture, usually through a succession of cultures and often derived from a single colony; importantly, the number of cells that gave rise to the original colony may be unknown \cite{Oren2026}.
+In bacteriology, a strain is \rev{``made up of the descendants of a single isolation in pure culture''} \cite{Oren2026}\rev{, in practice a line of cultures traced back to one colony, founded by a number of cells that is usually not recorded}.
 This culture-centric entity, referred to as a taxonomic strain, serves as the backbone of microbial nomenclature and type-strain collections. 
-In epidemiological usage, a complementary notion of the “natural strain” refers to conspecific isolates sharing distinctive genotypic and/or phenotypic characteristics that are considered to exist as a natural entity \cite{van_rossum_diversity_2020,yan_strain-level_2020}. 
+In epidemiological usage, a complementary notion of the “natural strain” refers to conspecific isolates sharing distinctive genotypic and/or phenotypic characteristics that are considered to exist as a natural entity \cite{van_rossum_diversity_2020}. 
 Under this distinction, a taxonomic strain represents the cultured isolate through which a natural strain is sampled \cite{van_rossum_diversity_2020}. 
 In practice, the boundaries of these two definitions do not coincide: a taxonomic strain may become phenotypically heterogeneous after as few as three mutations while retaining its designation, whereas some epidemiological definitions require fewer than three SNV differences between isolates to assign them to the same natural strain \cite{van_rossum_diversity_2020}.
 
 The transfer of these definitions to culture-independent, metagenomic settings is far from straightforward. 
 Under cultivation-based microbiology, strain identity is tied to the history of isolation and propagation of a culture, rather than to a naturally occurring population \cite{van_rossum_diversity_2020}. 
-This operational definition cannot be transferred directly to culture-free approaches, and a widely accepted, biologically meaningful definition of strain in the metagenomic context remains elusive \cite{van_rossum_diversity_2020,yan_strain-level_2020,ghazi_strain_2022,Pinto2024}. 
+\rev{It therefore carries over poorly to culture-free data, where no definition that is both consensual and biologically grounded has yet emerged \cite{van_rossum_diversity_2020,yan_strain-level_2020,ghazi_strain_2022,Pinto2024,enav_strain_2024,ruan_toward_2022}.} 
 In practice, what counts as a strain is often operationalized through the choice of analytical criterion: for example, a normalized genetic-distance threshold of 0.1 has historically been used with StrainPhlAn to consider closely related profiles as belonging to the same strain, although subsequent work has advocated species-specific thresholds \cite{valles-colomer_person--person_2023}. 
-By contrast, \citet{ghazi_strain_2022} adopt a broader operational definition of a strain as ``a collection of cells or genomes within a relatively small range of phylogenetic variation'', noting that this may correspond to >99\% or even >99.9\% whole-genome nucleotide identity depending on the measurement and application context.
-\citet{ma_statistical_2023} propose that metagenomic strains are best interpreted as lineages derived from a recent common ancestor that have not experienced too many recombination events and can be retrieved with culture-independent techniques. 
-STRONG \cite{quince_strong_2021} defines a metagenome strain as a clonal subpopulation with sufficiently low levels of recombination that it can be genetically distinguished from other strains, which closely corresponds to the population-genetic concept of a lineage.
-These multiple operational definitions are not interchangeable across tools or studies, complicating cross-study comparisons.
+By contrast, \citet{ghazi_strain_2022} adopt \rev{the broader operational definition of \citet{yan_strain-level_2020}, under which a strain is} ``a collection of cells or genomes within a relatively small range of phylogenetic variation'', noting that this may correspond to >99\% or even >99.9\% whole-genome nucleotide identity depending on the measurement and application context.
+\citet{ma_statistical_2023} \rev{read a metagenomic strain as a lineage whose members share a recent ancestor, remain little affected by recombination, and can be recovered without culturing.} 
+\rev{In STRONG, \citet{quince_strong_2021} speak of a ``metagenome strain'': a subpopulation in which recombination with other strains is rare enough for it to remain genetically separable from them, equivalent to a lineage in population-genetic terms.}
+These multiple operational definitions are not interchangeable across tools or studies, complicating cross-study comparisons \rev{\cite{enav_strain_2024,olm_instrain_2021}}.
 
 The most stringent interpretation of strain identity, as a clonal lineage derived from a single cell \cite{quince_strong_2021}, is most directly accessible through isolate or single-cell sequencing.
-Such approaches, however, are neither representative of nor readily scalable to complex metagenomic communities.
+Such approaches, however, are neither representative of nor readily scalable to complex metagenomic communities \rev{\cite{anyansi_computational_2020}}.
 
 This distinction is particularly important because strain-level analyses address at least two fundamentally different tasks. 
 In a classification setting, the objective is to determine whether a predefined strain is present in a sample. 
