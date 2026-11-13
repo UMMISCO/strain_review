@@ -1,5 +1,5 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection{Comparative Overview of Tools}
+\subsection{Comparative overview of tools}
 
 Tables~\ref{tab:tools_refbased_a}--\ref{tab:tools_denovo} summarize the computational tools reviewed in this section, organized by method class and primary use case. The \textit{Multi-sample} column indicates whether a tool operates on a single sample (\textit{No}), benefits from but does not require multiple samples (\textit{Beneficial}), or requires multiple samples as a fundamental algorithmic input (\textit{Required}). \rev{Successive versions of the same tool share a single row, so the 99 included studies appear as 96 entries.}
 
@@ -23,7 +23,7 @@ Tables~\ref{tab:tools_refbased_a}--\ref{tab:tools_denovo} summarize the computat
 \endlastfoot
 \multicolumn{5}{l}{\textit{SNV profiling and whole-genome genotyping}} \\
 \midrule
-MIDAS / MIDAS\,v3 \cite{nayfach_integrated_2016,zhao_midas2_2023,smith_accurate_2025}
+MIDAS / MIDAS2 / MIDAS\,v3 \cite{nayfach_integrated_2016,zhao_midas2_2023,smith_accurate_2025}
   & Whole-genome SNVs; pangenome gene content
   & SR & Beneficial
   & Population-scale SNV profiling with pangenome characterization via StrainPGC \cite{smith_accurate_2025} \\
@@ -125,12 +125,12 @@ MGmapper \cite{petersen_mgmapper_2017}
   & Reference-based mapping with post-processing filters (S\_Abundance, unique-read fraction)
   & SR & No
   & Achieves 100\% correct species-level and 75\% strain-level taxonomy with post-processing thresholds \\
-Strainer (2021)\cite{aggarwala_precise_2021}
+Strainer (Aggarwala et al.) \cite{aggarwala_precise_2021}
   & Informative k-mers unique to cultured isolates from matched samples
   & SR & Required
   & Quantifies FMT engraftment (PEDS metric); classifies FMT clinical outcomes (relapse/success) at 100\% precision and 95\% recall \\
 PathoTracker \cite{wang_pathotracker_2024}
-  & Multilevel pan-genome database with gene-isolate-cluster index
+  & Multilevel pangenome database with gene-isolate-cluster index
   & LR & Beneficial
   & \textit{K.~pneumoniae} ST/KL typing, AMR and virulence genes \rev{from 1\,h of Nanopore CMg sequencing data} \\
 MAGEnTa \cite{hoops_metagenomic_2025}
@@ -224,7 +224,7 @@ DiTASiC \cite{fischer_abundance_2017}
   & SR & Beneficial
   & Integrates abundance variance into significance testing; strain-level differential abundance across conditions \\
 GSMer \cite{tu_strainspecies_2014}
-  & Genome-specific 50-mer markers (pre-computed from 5390 genomes; no assembly)
+  & Genome-specific 50-mer markers (pre-computed from 5{,}390 genomes; no assembly)
   & SR & No
   & \rev{50 GSMs/strain detect nearly all strains at 0.25$\times$ coverage ($\sim$90\% at 0.1$\times$)}; direct from raw reads \\
 MG-MLST \cite{bangayan_mg-mlst_2020}
@@ -327,7 +327,7 @@ CNV pipeline \cite{greenblum_extensive_2015}
 %%% TABLE 2 — De novo and downstream tools
 \footnotesize
 \begin{longtable}{p{2.0cm}p{2.8cm}p{1.05cm}p{1.6cm}p{4.25cm}}
-\caption{Strain-level tools for de novo assembly, haplotype reconstruction, downstream analysis, and other specialised approaches. SR: short reads; LR: long reads; \rev{SR/LR: either; SR+LR: both combined}.} \label{tab:tools_denovo}\\
+\caption{Strain-level tools for de novo assembly, haplotype reconstruction, downstream analysis, and other specialized approaches. SR: short reads; LR: long reads; \rev{SR/LR: either; SR+LR: both combined}.} \label{tab:tools_denovo}\\
 \toprule
 \textbf{Tool} & \textbf{Signal / Approach} & \textbf{Reads} & \textbf{Multi-sample} & \textbf{Key strength} \\
 \midrule
@@ -387,7 +387,7 @@ SMS \cite{wang_sms_2023}
   & Zero-inflated Poisson (ZIP) SNP coverage model; iterative strain reassignment + likelihood test
   & SR & Required
   & Correctly identifies strain number in 697/702 simulated datasets; abundance within 97.31\% of true value \\
-Strainer (2007) \cite{eppley_strainer_2007}
+Strainer (Eppley et al.) \cite{eppley_strainer_2007}
   & Read-alignment variant enumeration; links reads \rev{whose overlapping sequences are identical}
   & SR & No
   & \rev{Earliest phasing tool in our corpus}; interactive GUI for visualizing coexisting strain haplotypes \\
@@ -445,7 +445,7 @@ MetaQuad \cite{xu_metaquad_2024}
   & SR & Required
   & Identifies population-level shared informative variants across multi-sample cohorts \\
 \midrule
-\multicolumn{5}{l}{\textit{Other specialised approaches}} \\
+\multicolumn{5}{l}{\textit{Other specialized approaches}} \\
 \midrule
 LEMON \cite{li_lemon_2019}
   & DBSCAN clustering \cite{dbscan} of junction reads; ILP Eulerian circuit for local strain reconstruction at HGT sites

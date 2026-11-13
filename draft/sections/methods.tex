@@ -2,7 +2,7 @@
 \section{Literature Search Methodology}
 \label{sec:methods}
 
-This review was conducted following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 guidelines \cite{page_prisma_2021}; the completed PRISMA 2020 checklist is provided as Supplementary Material. The review was not registered and no review protocol was prepared. The search, screening, and selection process is summarised in Figure~\ref{fig:prisma_flow}.
+This review was conducted following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 guidelines \cite{page_prisma_2021}; the completed PRISMA 2020 checklist is provided as Supplementary Material. The review was not registered and no review protocol was prepared. The search, screening, and selection process is summarized in Figure~\ref{fig:prisma_flow}.
 
 \subsection{Search strategy and information sources}
 
@@ -16,7 +16,7 @@ Three complementary sources were combined to identify published computational me
 
 All three sources were merged and deduplicated by DOI (lower-cased; URL prefixes stripped). When the same DOI appeared in multiple sources, the OpenAlex record was retained as the primary entry, followed by the PubMed record, then the expert corpus record. Records lacking a DOI were retained as separate entries and handled manually (see below). After deduplication, the combined corpus comprised \textbf{1{,}199 unique records} (386 duplicates removed); the overlap between the three sources among DOI-bearing records is shown in Supplementary Figure~\ref{fig:venn_sources}.
 
-Figure~\ref{fig:query_heatmap} shows the OpenAlex Boolean query annotated by term frequency in the \rev{99} studies that were ultimately selected after the full screening and eligibility assessment process described in the remainder of this section. This annotation illustrates which query terms were most productive in capturing the final included corpus. An equivalent figure for the full set of 924 OpenAlex-retrieved records is provided in Supplementary Figure~\ref{fig:query_heatmap_all}. The retrieval contribution of each individual query term, across both the retrieved and the included corpora, is summarised in Supplementary Figure~\ref{fig:query_terms}. Pairwise co-occurrence of query terms across the included corpus, measured by Jaccard similarity, is shown in Supplementary Figure~\ref{fig:cooccurrence_heatmap}.
+Figure~\ref{fig:query_heatmap} shows the OpenAlex Boolean query annotated by term frequency in the \rev{99} studies that were ultimately selected after the full screening and eligibility assessment process described in the remainder of this section. This annotation illustrates which query terms were most productive in capturing the final included corpus. An equivalent figure for the full set of 924 OpenAlex-retrieved records is provided in Supplementary Figure~\ref{fig:query_heatmap_all}. The retrieval contribution of each individual query term, across both the retrieved and the included corpora, is summarized in Supplementary Figure~\ref{fig:query_terms}. Pairwise co-occurrence of query terms across the included corpus, measured by Jaccard similarity, is shown in Supplementary Figure~\ref{fig:cooccurrence_heatmap}.
 
 \begin{figure}[H]
   \centering
@@ -31,7 +31,7 @@ Figure~\ref{fig:query_heatmap} shows the OpenAlex Boolean query annotated by ter
 \begin{enumerate}
   \item The study involved metagenomic or shotgun sequencing data (explicitly stated or unambiguously implied by the experimental design).
   \item The study addressed strain-level, intraspecific, or fine-scale microbial variation, including single-nucleotide variants (SNVs/SNPs), haplotypes, microdiversity, or accessory gene content differences.
-  \item The study introduced, developed, or substantially modified a computational method, tool, algorithm, or pipeline; pure application studies, biological characterisations, and clinical studies without a computational contribution were not eligible.
+  \item The study introduced, developed, or substantially modified a computational method, tool, algorithm, or pipeline; pure application studies, biological characterizations, and clinical studies without a computational contribution were not eligible.
   \item \rev{The study had been published in a peer-reviewed journal or peer-reviewed conference proceedings by the search cut-off (6 May 2026). Preprints without a peer-reviewed version by that date were not eligible, and when a preprint or conference abstract and the corresponding peer-reviewed article were both retrieved, only the peer-reviewed article was retained. This criterion was assessed at the full-text stage.}
 \end{enumerate}
 
@@ -55,7 +55,7 @@ Across the two stages, 137 records passed title/abstract screening. A search-sen
 \begin{figure}[H]
   \centering
   \includegraphics[width=\linewidth]{../systematic_review/results/prisma_flow.pdf}
-  \caption{PRISMA flow diagram summarising the literature search, deduplication, pre-screening, title/abstract screening, and full-text eligibility assessment, following PRISMA 2020 guidelines \cite{page_prisma_2021}. Five records incorrectly excluded by the automated screener were reinstated via human review prior to full-text assessment. A total of \rev{99} studies met all inclusion criteria and are included in the review.}
+  \caption{PRISMA flow diagram summarizing the literature search, deduplication, pre-screening, title/abstract screening, and full-text eligibility assessment, following PRISMA 2020 guidelines \cite{page_prisma_2021}. Five records incorrectly excluded by the automated screener were reinstated via human review prior to full-text assessment. A total of \rev{99} studies met all inclusion criteria and are included in the review.}
   \label{fig:prisma_flow}
 \end{figure}
 
