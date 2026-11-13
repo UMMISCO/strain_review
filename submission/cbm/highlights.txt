@@ -1,0 +1,7 @@
+Highlights
+
+Systematic PRISMA review of 99 computational tools for strain-level metagenomics.
+The corpus spans 75 reference-based tools, 23 de novo assemblers, and one hybrid.
+Eleven method categories are surveyed, strain abundance estimation is the largest.
+The lack of a universal strain definition makes results and benchmarks incomparable.
+Long reads, pangenome graphs, and shared benchmarks will shape the next generation.
