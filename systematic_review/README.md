@@ -38,7 +38,8 @@ The source of truth for the review: one object per record assessed at full text.
   `review_or_commentary`, `non_microbial`, `tool_unavailable`, `preprint` (no peer-reviewed
   version by 6 May 2026), `duplicate` (preprint/abstract of an included article), `other`;
   details in `exclusion_notes`
-- `screened_by`: `human`, or `human_override` for the reinstated false negatives
+- `screened_by`: always `human` at this stage; the five false negatives reinstated at step 6 are
+  flagged `human_override` in `human_screening.json`
 - `characteristics` (included records only): `tool_name`, `year`, `method_category`, `approach`
   (`reference_based` / `de_novo` / `mixed`, the last combining a reference step with de novo
   reconstruction), `input_type`,
