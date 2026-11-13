@@ -32,23 +32,23 @@ These tasks need not share the same operational definition of strain and may the
 Understanding what drives variation within species is essential context for interpreting strain-level metagenomic data. Intraspecific diversity arises from the interplay of several processes, including mutation, recombination, and gene flow via horizontal gene transfer (HGT) \cite{van_rossum_diversity_2020}.
 
 Mutations, including nucleotide substitutions and small insertions or deletions, arise continuously from replication errors, mutagen exposure, or imperfect DNA repair \cite{van_rossum_diversity_2020}. 
-Although the typical bacterial mutation rate is approximately one change per $10^{9}$ nucleotides per replication, rates vary by orders of magnitude across and within species \cite{van_rossum_diversity_2020}. 
+Although the typical mutation rate \rev{for double-stranded DNA organisms} is approximately one change per $10^{9}$ nucleotides per replication, rates vary by orders of magnitude across and within species \cite{van_rossum_diversity_2020}. 
 Critically, mutation accumulation rates are higher in accessory genes than in core genes, and non-functional sequences are readily lost \cite{van_rossum_diversity_2020}. 
-These processes generate single-nucleotide variants (SNVs), the primary signal exploited by most reference-based strain-level tools.
+These processes generate single-nucleotide variants (SNVs), the primary signal exploited by most reference-based strain-level tools \rev{\cite{hu_strainpanda_2022}}.
 
 HGT, operating via transformation, transduction, or conjugation, represents a second and mechanistically distinct source of variation \cite{van_rossum_diversity_2020,anderson_challenges_2023}. 
 Its consequences at the strain level are profound: it can both diversify populations when novel material is transferred from distant donors, and homogenize them when the same genetic material spreads across a population via selective sweep \cite{van_rossum_diversity_2020}. 
 Gene gain and loss events have been estimated to occur at rates up to 4.4-fold higher than \textit{de novo} point mutations \cite{anderson_challenges_2023}. 
-\rev{SNV-based approaches see the gene gains and losses caused by HGT only indirectly, through their association with core-genome SNVs, and for many species SNV haplotypes do not reflect this diversification \cite{hu_strainpanda_2022}. 
+\rev{SNV-based approaches see the gene gains and losses caused by HGT only indirectly, through their association with SNV haplotypes, and for many species these haplotypes do not reflect this diversification \cite{hu_strainpanda_2022}. 
 Gene content is therefore a complementary dimension of strain diversity, which tools such as StrainPanDA \cite{hu_strainpanda_2022} and StrainPGC \cite{smith_accurate_2025} estimate directly from metagenomes.}
 
 The pangenome concept captures this duality. 
 The pangenome of a species consists of the core genome (genes present in virtually all members) and the accessory genome, variably present and largely shaped by HGT \cite{anderson_challenges_2023}. 
-Pangenome size varies enormously: \textit{E.~coli} has a core genome of roughly 2{,}000 genes but a total pangenome potentially exceeding 75{,}000 genes, while the more clonal \textit{Bacillus anthracis} population has a much smaller pangenome, of only $\sim$6{,}000 genes \cite{anderson_challenges_2023}. 
+Pangenome size varies enormously: \textit{E.~coli} has a core genome of roughly 2{,}000 genes but a total pangenome \rev{of up to} 75{,}000 genes, while \textit{Bacillus anthracis} has a much smaller pangenome, of only $\sim$6{,}000 genes \cite{anderson_challenges_2023}. 
 Importantly, a species' pangenome grows near-linearly with the number of sequenced genomes, a pattern now increasingly documented through metagenome-assembled genome (MAG)-based analyses \cite{anderson_challenges_2023}. 
-These differences in pangenome openness have direct consequences for strain-level analysis: species with large, open pangenomes are harder to fully resolve by SNV profiling alone \cite{van_rossum_diversity_2020,hu_strainpanda_2022}.
+These differences in pangenome openness have direct consequences for strain-level analysis: species with large, open pangenomes are harder to fully resolve by SNV profiling alone \rev{\cite{van_rossum_diversity_2020,hu_strainpanda_2022,nori_strain-level_2025}}.
 
-Beyond point mutations and gene content, structural variation, including insertions, deletions, inversions, and recombination events, constitutes a third layer of intraspecific diversity. 
+Beyond point mutations and gene content, structural variation, including insertions, deletions, inversions, and recombination events, constitutes a third layer of intraspecific diversity \rev{\cite{Pinto2024}}. 
 Recent work with SynTracker \cite{enav_strain_2024} has demonstrated that species differ markedly in their dominant mode of genomic evolution: strains of \textit{Bacteroides fragilis} diversify mainly through point mutations, while \textit{Helicobacter pylori} accumulates diversity through both recombination and point mutations.
 In human gut metagenomes, \textit{E.~coli} was found to diversify preferentially through recombination rather than point mutations \cite{enav_strain_2024}. 
 This heterogeneity suggests that no single analytical approach will capture all modes of strain diversification, motivating complementary use of SNV-based and synteny-based methods.
