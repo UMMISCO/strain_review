@@ -11,7 +11,9 @@ This repository contains both the **manuscript** and the **review pipeline**.
 
 | Path | Contents |
 |---|---|
-| `draft/` | LaTeX manuscript (`draft.tex`), supplementary material (`supplementary.tex`), `sections/`, `Makefile` |
+| `draft/sections/` | Section `.tex` files, shared by both builds |
+| `draft/cbm/`, `draft/mdpi/` | Elsevier and MDPI builds, each with its own `Makefile` |
+| `MDPI_microorganisms_template/` | MDPI class files and logos |
 | `draft/figures/` | One indexed subfolder per figure, each with its generator script and output (`.pdf`/`.png`); `review_data.py` holds shared data/mappings |
 | `systematic_review/` | Search and screening scripts, table/figure generators, and `results/` (screening decisions, extracted data, bibliometrics) |
 | `biblio.bib` | Bibliography |
@@ -45,12 +47,12 @@ recorded as a duplicate). For each included tool, characteristics
 
 ## Build the manuscript
 
-Requires a LaTeX distribution.
+Requires LaTeX, plus `epstopdf`.
 
 ```bash
-cd draft
-make            # builds draft.pdf and supplementary.pdf
-make clean      # remove build artifacts
+cd draft/cbm  && make   # draft_cbm.pdf, supplementary_cbm.pdf  (Elsevier)
+cd draft/mdpi && make   # draft.pdf, supplementary.pdf          (MDPI)
+make clean              # in either directory
 ```
 
 ## Reproduce figures, tables, and the flow diagram
