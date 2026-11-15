@@ -1,4 +1,4 @@
-# Strain-Level Analysis in Metagenomics: Methods, Challenges, and Perspectives
+# Strain-Level Analysis in Metagenomics: A Systematic Review of Methods, Challenges, and Perspectives
 
 A systematic review (PRISMA 2020) of computational tools for **strain-level analysis in
 metagenomics**. Combined searches of OpenAlex and PubMed, plus an expert corpus, were screened
