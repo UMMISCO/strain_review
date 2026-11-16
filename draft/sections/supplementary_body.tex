@@ -108,11 +108,11 @@ Title/abstract screening was performed by a large-language-model agent (Claude S
 Inclusion criteria applied at this stage:
 \begin{enumerate}
   \item The study involved metagenomic or shotgun sequencing data.
-  \item The study addressed strain-level, intraspecific, or fine-scale microbial variation (SNVs/SNPs, haplotypes, microdiversity, or accessory gene content differences).
+  \item The study addressed strain-level, intraspecific, or fine-scale microbial variation (\rev{SNVs/SNPs, haplotypes, or microdiversity}).
   \item The study introduced, developed, or substantially modified a computational method, tool, algorithm, or pipeline.
 \end{enumerate}
 
-The following borderline rules were applied: include if the method is general but clearly applicable to metagenomic strain-level analysis; include if strain-level resolution is implicit (e.g., SNP- or haplotype-based methods); and exclude only if eligibility was unclear \emph{and} there was no strong evidence of method development. The agent was further instructed to be conservative (preferring \textit{unsure} over an incorrect exclusion), to base its decision solely on the title and abstract, not to infer missing information, and to remain consistent across records. Records marked \textit{include} or \textit{unsure} were subsequently reviewed by a human (Section~\ref{sec:methods}).
+The following borderline rules were applied: include if the method is general but clearly applicable to metagenomic strain-level analysis; include if strain-level resolution is implicit (e.g., SNP- or haplotype-based methods); and \rev{exclude if} eligibility was unclear \emph{and} there was no strong evidence of method development. The agent was further instructed to be conservative (preferring \textit{unsure} over an incorrect exclusion), to base its decision solely on the title and abstract, not to infer missing information, and to remain consistent across records. Records marked \textit{include} or \textit{unsure} were subsequently reviewed by a human (Section~\ref{sec:methods}).
 
 The complete, unmodified screening prompt is available in the project repository (\texttt{systematic\_review/prompt\_screening.md}).
 
@@ -179,7 +179,7 @@ The following records advanced to full-text eligibility assessment but were excl
 \begin{figure}[H]
   \centering
   \includegraphics[width=\linewidth]{figures/07_fwci_year/fwci_year.pdf}
-  \caption{Field-Weighted Citation Impact (FWCI) of the \rev{99} included studies by publication year, as computed by OpenAlex \cite{priem_openalex_2022}. FWCI scores were retrieved on \rev{29 October 2026, after checking that the OpenAlex record of each study matched its DOI and title.} Each point represents one included tool; point color indicates method category and point shape indicates the OpenAlex primary subfield. The dashed horizontal line marks FWCI$\,=\,1$ (field average). Papers with FWCI$\,=\,0$ (no citations recorded) are plotted at a floor value of 0.05 with a dark outline. Papers lacking an FWCI score in OpenAlex (typically very recent publications) are not shown.}
+  \caption{Field-Weighted Citation Impact (FWCI) of the \rev{99} included studies by publication year, as computed by OpenAlex \cite{priem_openalex_2022}. FWCI scores were retrieved on \rev{29 October 2026, after checking that the OpenAlex record of each study matched its DOI and title.} Each point represents one included tool; point color indicates method category and point shape indicates the OpenAlex primary subfield. The dashed horizontal line marks FWCI$\,=\,1$ (field average). Papers with FWCI$\,=\,0$ (no citations recorded) are plotted at a floor value of 0.05 with a dark outline. Papers lacking an FWCI score in OpenAlex (\rev{seven works that OpenAlex classifies as preprints or conference abstracts; see Section~\ref{sec:methods}}) are not shown.}
   \label{fig:fwci_year}
 \end{figure}
 

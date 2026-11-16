@@ -290,7 +290,7 @@
         "long_reads"
       ],
       "primary_output": [
-        "strain_tracking"
+        "strain_proportions"
       ],
       "multi_sample": "no",
       "language": null,
@@ -1077,7 +1077,7 @@
         "short_reads"
       ],
       "primary_output": [
-        "strain_proportions"
+        "other"
       ],
       "multi_sample": "no",
       "language": null,
@@ -1347,8 +1347,7 @@
         "short_reads"
       ],
       "primary_output": [
-        "strain_proportions",
-        "strain_tracking"
+        "strain_proportions"
       ],
       "multi_sample": "no",
       "language": "other",
