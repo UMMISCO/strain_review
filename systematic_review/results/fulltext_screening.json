@@ -652,7 +652,6 @@
         "short_reads"
       ],
       "primary_output": [
-        "snvs",
         "gene_content"
       ],
       "multi_sample": "required",
@@ -764,7 +763,7 @@
       ],
       "primary_output": [
         "snvs",
-        "assembled_genomes"
+        "strain_proportions"
       ],
       "multi_sample": "required",
       "language": null,
@@ -1018,8 +1017,7 @@
         "short_reads"
       ],
       "primary_output": [
-        "strain_proportions",
-        "strain_tracking"
+        "strain_proportions"
       ],
       "multi_sample": "no",
       "language": "Python",
@@ -1489,7 +1487,7 @@
         "long_reads"
       ],
       "primary_output": [
-        "assembled_genomes"
+        "other"
       ],
       "multi_sample": "no",
       "language": "Python",
@@ -1592,8 +1590,8 @@
         "short_reads"
       ],
       "primary_output": [
-        "snvs",
-        "assembled_genomes"
+        "assembled_genomes",
+        "other"
       ],
       "multi_sample": "no",
       "language": "Python",

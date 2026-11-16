@@ -143,7 +143,7 @@ The following records advanced to full-text eligibility assessment but were excl
 
 \input{sections/prisma_checklist}
 
-\noindent\textsuperscript{a} Items 11--12, 13b, 13d--13f, 14--15, 18--19, 20b--20d, 21--22 relate to risk-of-bias assessment, certainty grading, and quantitative effect synthesis (meta-analysis, heterogeneity, and sensitivity analyses), none of which apply to this systematic review of computational methods: the included studies report no comparable effect measures and no statistical synthesis or meta-analysis was performed. Item 24c is not applicable as the review was not registered and no protocol was prepared (see item 24a--24b).
+\noindent\textsuperscript{a} Items 11--12, 13b, \rev{13e--13f}, 14--15, 18--19, 20b--20d, 21--22 relate to risk-of-bias assessment, certainty grading, and quantitative effect synthesis (meta-analysis, heterogeneity, and sensitivity analyses), none of which apply to this systematic review of computational methods: the included studies report no comparable effect measures and no statistical synthesis or meta-analysis was performed. Item 24c is not applicable as the review was not registered and no protocol was prepared (see item 24a--24b).
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection*{Supplementary Figures}
@@ -158,7 +158,7 @@ The following records advanced to full-text eligibility assessment but were excl
 \begin{figure}[H]
   \centering
   \includegraphics[width=\linewidth]{figures/01_query_heatmap/query_heatmap_all.pdf}
-  \caption{OpenAlex Boolean query annotated by term frequency in \textbf{all 924 records retrieved from OpenAlex}. Each keyword token is highlighted with a color proportional to the number of retrieved records whose title or abstract contains that term (color scale shown below the query). Logical operators (\texttt{AND}, \texttt{NOT}), \texttt{OR} connectors, and parentheses are rendered in gray. Terms absent from any retrieved record appear uncolored. The equivalent figure restricted to the final included corpus ($n = \rev{99}$ studies) is shown as Figure~\ref{fig:query_heatmap} in the main text.}
+  \caption{OpenAlex Boolean query annotated by term frequency in \textbf{all 924 records retrieved from OpenAlex}. Each keyword token is highlighted with a color proportional to the number of retrieved records whose title or abstract contains that term (color scale shown below the query). Logical operators (\texttt{AND}, \texttt{NOT}), \texttt{OR} connectors, and parentheses are rendered in gray. Terms absent from any retrieved record appear \rev{in light gray}. The equivalent figure restricted to the final included corpus ($n = \rev{99}$ studies) is shown as Figure~\ref{fig:query_heatmap} in the main text.}
   \label{fig:query_heatmap_all}
 \end{figure}
 
@@ -186,6 +186,6 @@ The following records advanced to full-text eligibility assessment but were excl
 \begin{figure}[H]
   \centering
   \includegraphics[width=\linewidth]{figures/08_citations_year/citations_year.pdf}
-  \caption{Raw citation counts of the \rev{99} included studies by publication year, as recorded by OpenAlex \cite{priem_openalex_2022} on \rev{29 October 2026}. Each point represents one included tool; point color indicates method category and point shape indicates the OpenAlex primary subfield. The y-axis is on a logarithmic scale. Unlike the FWCI (Supplementary Figure~\ref{fig:fwci_year}), raw citation counts are not normalized for field, year, or document type and therefore decrease monotonically with recency.}
+  \caption{Raw citation counts of the \rev{99} included studies by publication year, as recorded by OpenAlex \cite{priem_openalex_2022} on \rev{29 October 2026}. Each point represents one included tool; point color indicates method category and point shape indicates the OpenAlex primary subfield. The y-axis is on a logarithmic scale. Unlike the FWCI (Supplementary Figure~\ref{fig:fwci_year}), raw citation counts are not normalized for field, year, or document type and therefore \rev{tend to decrease} with recency.}
   \label{fig:citations_year}
 \end{figure}
