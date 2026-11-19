@@ -53,6 +53,7 @@ Requires LaTeX, plus `epstopdf`.
 cd draft/cbm  && make   # draft_cbm.pdf, supplementary_cbm.pdf  (Elsevier)
 cd draft/mdpi && make   # draft.pdf, supplementary.pdf          (MDPI)
 make clean              # in either directory
+cd submission/cbm && make   # submission files (needs pandoc)
 ```
 
 ## Reproduce figures, tables, and the flow diagram
