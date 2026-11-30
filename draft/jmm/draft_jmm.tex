@@ -1,0 +1,145 @@
+%=================================================================
+% Computers in Biology and Medicine — Elsevier (elsarticle)
+% Le fichier MDPI (draft.tex) reste la version de référence ;
+% celui-ci partage les mêmes sections/ et figures/.
+%=================================================================
+\documentclass[preprint,12pt]{elsarticle}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\graphicspath{{../}}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{pdflscape}
+\usepackage{float}
+\usepackage{multirow}
+\usepackage{etoolbox}
+% elsarticle is 12pt where mdpi.cls is ~9pt, so the shared tables —
+% whose column widths are tuned for MDPI — overflow. Shrink them here
+% rather than editing the shared section files.
+\AtBeginEnvironment{longtable}{\scriptsize}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{xr}
+\externaldocument{supplementary_jmm}
+\setlength{\emergencystretch}{3em}
+\sloppy
+\usepackage[hyphens]{url}
+\usepackage{hyperref}
+% JMM submission checklist: continuous line numbering in the manuscript file
+\usepackage{lineno}
+\linenumbers
+\hypersetup{colorlinks=true,citecolor=blue,urlcolor=blue,linkcolor=blue}
+
+% --- Revision marking ---------------------------------------------------
+% \rev{...} shows revised text in red. For a clean final version, replace
+% the definition below with: \newcommand{\rev}[1]{#1}
+%\newcommand{\rev}[1]{\textcolor{red}{#1}}  % decommenter pour reafficher les revisions en rouge
+\newcommand{\rev}[1]{#1}
+
+% --- Compatibility with the shared sections -----------------------------
+% sections/computational_methods.tex calls \fancyheadoffset, which exists
+% in mdpi.cls (fancyhdr) but not here; make it a no-op.
+\providecommand{\fancyheadoffset}[2][]{}
+
+\makeatletter
+% Read the same abstract file as the MDPI build, neutralising its
+% \abstract{...} wrapper, so the text has a single source.
+\newcommand{\UseAbstractBody}{\begingroup\let\abstract\@firstofone\input{../sections/abstract}\endgroup}
+\makeatother
+
+\journal{Journal of Microbiological Methods}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{Strain-Level Analysis in Metagenomics:\\ A Systematic Review of Methods, Challenges, and Perspectives}
+
+\author[umm,gmt]{Baptiste Hennecart}
+\author[umm,nutri]{Eugeni Belda}
+\author[gmt]{Raynald de Lahond\`es}
+\author[umm,nutri]{Jean-Daniel Zucker}
+\author[umm,nutri]{Edi Prifti\corref{cor}}
+\cortext[cor]{Corresponding author.}
+\ead{edi.prifti@ird.fr}
+
+\affiliation[umm]{organization={UMMISCO, IRD, Sorbonne Universit\'e},
+                  city={Paris}, country={France}}
+\affiliation[nutri]{organization={Sorbonne Universit\'e, INSERM, NutriOmics},
+                  city={Paris}, country={France}}
+\affiliation[gmt]{organization={GMT Science}, city={Paris}, country={France}}
+
+\begin{abstract}
+\UseAbstractBody
+\end{abstract}
+
+\begin{keyword}
+metagenomics \sep strain-level analysis \sep intraspecific diversity \sep
+single-nucleotide variants \sep pangenome \sep horizontal gene transfer \sep
+microbial ecology
+\end{keyword}
+
+\end{frontmatter}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\input{../sections/introduction}
+\input{../sections/methods}
+\input{../sections/defining_strain_in_a_metagenomic_context}
+\input{../sections/computational_methods}
+\input{../sections/table_computational_tools}
+\input{../sections/limitations_outlook_and_future_directions}
+\input{../sections/conclusion}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{CRediT authorship contribution statement}
+\textbf{Baptiste Hennecart:} Software, Formal analysis, Investigation, Data curation,
+Visualization, Writing -- original draft, Methodology, Validation.
+\textbf{Eugeni Belda:} Conceptualization, Methodology, Validation, Supervision,
+Writing -- review \& editing.
+\textbf{Raynald de Lahond\`es:} Conceptualization, Validation, Funding acquisition,
+Writing -- review \& editing.
+\textbf{Jean-Daniel Zucker:} Conceptualization, Methodology, Resources, Supervision,
+Writing -- review \& editing.
+\textbf{Edi Prifti:} Conceptualization, Methodology, Resources, Supervision,
+Project administration, Funding acquisition, Writing -- review \& editing.
+
+\section*{Funding}
+This work was supported by the Paris \^Ile-de-France Region in the framework of
+DIM AI4IDF. The funder had no involvement in the study design, in the collection,
+analysis and interpretation of data, in the writing of the report, or in the decision
+to submit the article for publication.
+
+\section*{Declaration of competing interest}
+The authors declare that they have no known competing financial interests or personal
+relationships that could have appeared to influence the work reported in this paper.
+
+\section*{Declaration of generative AI and AI-assisted technologies in the
+manuscript preparation process}
+During the preparation of this work the authors used Claude (Anthropic) to assist with
+writing and language editing, and to help develop the analysis code. After using this tool, the authors reviewed and
+edited the content as needed and take full responsibility for the content of the
+published article. The use of a large language model as a title and abstract screening
+agent is part of the review methodology and is described in Section~\ref{sec:methods}.
+
+\section*{Ethics statement}
+This article is a systematic review of previously published literature on
+computational methods. It did not involve human participants, human data or
+biological material, or animals, and no new data were collected. Ethical
+approval and informed consent were therefore not required.
+
+\section*{Data availability}
+All data and code supporting this review are openly available at
+\url{https://github.com/UMMISCO/strain_review}. This includes the full search queries,
+the deduplicated record corpus with retrieved abstracts, the title/abstract and full-text
+screening decisions with reasons for exclusion, the structured tool-characteristic data,
+and the analysis scripts used to generate the PRISMA flow diagram, the figures and the
+tables. No new biological data were generated by this review.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\bibliographystyle{elsarticle-num-names}
+\bibliography{../../biblio}
+
+\end{document}

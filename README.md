@@ -12,7 +12,7 @@ This repository contains both the **manuscript** and the **review pipeline**.
 | Path | Contents |
 |---|---|
 | `draft/sections/` | Section `.tex` files, shared by both builds |
-| `draft/cbm/`, `draft/mdpi/` | Elsevier and MDPI builds, each with its own `Makefile` |
+| `draft/jmm/`, `draft/cbm/`, `draft/mdpi/` | Elsevier (Journal of Microbiological Methods; earlier Computers in Biology and Medicine) and MDPI builds, each with its own `Makefile` |
 | `MDPI_microorganisms_template/` | MDPI class files and logos |
 | `draft/figures/` | One indexed subfolder per figure, each with its generator script and output (`.pdf`/`.png`); `review_data.py` holds shared data/mappings |
 | `systematic_review/` | Search and screening scripts, table/figure generators, and `results/` (screening decisions, extracted data, bibliometrics) |
@@ -50,7 +50,9 @@ recorded as a duplicate). For each included tool, characteristics
 Requires LaTeX, plus `epstopdf`.
 
 ```bash
-cd draft/cbm  && make   # draft_cbm.pdf, supplementary_cbm.pdf  (Elsevier)
+cd draft/jmm  && make   # draft_jmm.pdf, supplementary_jmm.pdf  (Elsevier, JMM)
+cd draft/jmm  && make package   # flat .tex + Figure_N files in submission/jmm/source/
+cd draft/cbm  && make   # draft_cbm.pdf, supplementary_cbm.pdf  (Elsevier, CBM)
 cd draft/mdpi && make   # draft.pdf, supplementary.pdf          (MDPI)
 make clean              # in either directory
 cd submission/cbm && make   # submission files (needs pandoc)
