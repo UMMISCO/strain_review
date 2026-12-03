@@ -12,7 +12,7 @@
 % \draftmodetrue: "DRAFT" watermark + text changed since the CBM letter in red.
 % For the version to upload: \draftmodefalse
 \newif\ifdraftmode
-\draftmodetrue
+\draftmodefalse
 \usepackage{xcolor}
 \ifdraftmode
   \usepackage[text=DRAFT,scale=6,color=black!8]{draftwatermark}
@@ -31,55 +31,42 @@ Sorbonne Universit\'e, INSERM, NutriOmics, Paris, France \\
 
 \vspace{1em}
 \noindent The Editors \\
-\rev{\textit{Journal of Microbiological Methods}} \\
+\textit{Journal of Microbiological Methods} \\
 Elsevier
 
 \vspace{1em}
 \noindent Dear Editors,
 
-We are pleased to submit our manuscript \textbf{``Strain-Level Analysis in Metagenomics: A Systematic
-Review of Methods, Challenges, and Perspectives''} for consideration as a \rev{Review Article in the
-\textit{Journal of Microbiological Methods}}.
+Please consider our manuscript \textbf{``Strain-Level Analysis in Metagenomics: A Systematic Review
+of Methods, Challenges, and Perspectives''} as a Review Article in the \textit{Journal of
+Microbiological Methods}.
 
-\rev{Metagenomic methods are now expected to resolve strains without isolation, from fecal microbiota
-transplantation to clinical pathogen tracking and food-borne outbreaks. Yet the answer a sample
-yields depends on the method:} on whether it reads single-nucleotide variants, accessory gene content, synteny or
-$k$-mer composition, and on the threshold it applies to call two sequences the same strain. These
-choices are rarely explicit, and they propagate into every downstream inference.
+Strain-level metagenomics has moved from methods papers into practice. It is used to follow donor
+strains after fecal microbiota transplantation, to track pathogens between patients and to trace
+food-borne outbreaks. A microbiologist who wants to do this today has close to a hundred tools to
+choose from and little to guide the choice. The tools differ in what they read in the data and in
+where they draw the line between two strains, and they do not always agree.
 
-The methods addressing this problem have proliferated, and the existing reviews of the area are
-narrative: none reports how its tools were selected, so their coverage cannot be assessed. We
-therefore conducted a systematic review under PRISMA 2020. Searches of OpenAlex and PubMed,
-supplemented by a curated expert corpus, yielded 1{,}199 unique records. \rev{A large-language-model
-agent tuned for sensitivity pre-screened them against explicit eligibility criteria, a human
-reviewer assessed the 203 it retained, and its misses were checked against the expert corpus;
-99 studies were included}, and we extracted the same characteristics from each.
+This review is meant to help with that choice. We screened 1{,}199 records under PRISMA 2020, with a
+language model pre-screening for sensitivity and a human reviewer checking what it kept, and
+included 99 studies, from which we extracted the same information. We are not aware of an earlier
+systematic review of the field. Every screening decision, with its reason, is public at
+\url{https://github.com/UMMISCO/strain_review}, together with the extracted data and the code.
 
-Three findings have practical consequences for anyone selecting a method. First, 75 of the 99
-tools are reference-based, and most read single-nucleotide variants or marker and $k$-mer
-signatures against catalogued genomes, so strains absent from the references and gene content
-acquired by horizontal gene transfer largely escape them. Second, no agreed threshold for strain delineation
-exists, so the operative definition is set by the tool rather than by the biology; methods
-benchmarked against a common ground truth may therefore be estimating different quantities.
-Third, while CAMI has established community benchmarks for assembly, binning and taxonomic
-profiling, no comparable evaluation covers the strain trackers, deconvolution algorithms and
-haplotype phasers in everyday use.
+Three findings matter when choosing a method. First, 75 of the 99 tools depend on
+reference genomes, so they tend to miss strains absent from genome catalogues and genes gained by
+horizontal transfer. Second, each tool sets its own threshold for what counts as a strain, so two tools can
+disagree without either being wrong. Third, while CAMI benchmarks assembly, binning and taxonomic
+profiling, strain-level tools still lack a common evaluation.
 
-\rev{The review falls within the journal's scope in metagenomics and bioinformatics: it critically
-analyses a family of methods, their signals, assumptions and comparability, so that microbiologists can match a method to their
-data and question, and interpret what a given tool actually measures.}
+For each family of methods, the review explains what is measured, what is assumed, and when it
+fits. It is written for microbiologists who use these tools rather than build them, and we hope it
+will be useful to the readers of the \textit{Journal of Microbiological Methods}.
 
-The completed PRISMA 2020 checklist and flow diagram are provided as supplementary material. The
-full evidence base is open: the search queries, the record corpus, every screening decision with
-its reason, the extracted data and the analysis code are available at
-\url{https://github.com/UMMISCO/strain_review}, so any reader can verify or extend our
-conclusions.
-
-The manuscript is about 10{,}000 words of main text (excluding tables and references), with four
-figures, three comparative tables and \rev{178} references. Its scope is restricted to bacterial communities.
-
-The manuscript is not under consideration elsewhere, all authors have approved the submission,
-and we declare no competing interests.
+The manuscript is about 10{,}000 words, with four figures, three comparative tables and 178
+references; the PRISMA checklist and flow diagram are in the supplementary material. It is not
+under consideration elsewhere, all authors approved the submission, and we declare no competing
+interests.
 
 \vspace{0.6em}
 \noindent Yours sincerely,
