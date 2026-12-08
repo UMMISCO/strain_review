@@ -1,7 +1,6 @@
 %=================================================================
-% Computers in Biology and Medicine — Elsevier (elsarticle)
-% Le fichier MDPI (draft.tex) reste la version de référence ;
-% celui-ci partage les mêmes sections/ et figures/.
+% Journal of Microbiological Methods — Elsevier (elsarticle)
+% Main text; shares ../sections/ and ../figures/ with the supplementary.
 %=================================================================
 \documentclass[preprint,12pt]{elsarticle}
 
@@ -16,8 +15,7 @@
 \usepackage{float}
 \usepackage{multirow}
 \usepackage{etoolbox}
-% elsarticle is 12pt where mdpi.cls is ~9pt, so the shared tables —
-% whose column widths are tuned for MDPI — overflow. Shrink them here
+% The shared tables overflow at elsarticle's 12pt; shrink them here
 % rather than editing the shared section files.
 \AtBeginEnvironment{longtable}{\scriptsize}
 \usepackage{xcolor}
@@ -40,12 +38,12 @@
 \newcommand{\rev}[1]{#1}
 
 % --- Compatibility with the shared sections -----------------------------
-% sections/computational_methods.tex calls \fancyheadoffset, which exists
-% in mdpi.cls (fancyhdr) but not here; make it a no-op.
+% sections/computational_methods.tex calls \fancyheadoffset (fancyhdr),
+% which elsarticle does not load; make it a no-op.
 \providecommand{\fancyheadoffset}[2][]{}
 
 \makeatletter
-% Read the same abstract file as the MDPI build, neutralising its
+% Read the shared abstract file, neutralising its
 % \abstract{...} wrapper, so the text has a single source.
 \newcommand{\UseAbstractBody}{\begingroup\let\abstract\@firstofone\input{../sections/abstract}\endgroup}
 \makeatother

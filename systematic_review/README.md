@@ -27,7 +27,13 @@ python generate_table_s2.py        #    (written to draft/sections/)
 python generate_table_biblio.py
 ```
 
-`secret.txt` holds the OpenAlex API key (`OPENALEX_API=...`) and is not tracked.
+Step 4 has no script: the screening agent (Claude Sonnet 4.6) was run in Claude Code, with
+`prompt_screening.md` as its instructions. The prompt itself tells the agent which files to read
+(`results/abstracts_by_year/`) and where to write its decisions (`results/prescreen_auto.json`),
+and it resumes from that file across sessions, so no record is screened twice.
+
+`secret.txt` holds the OpenAlex API key (`OPENALEX_API=...`) and the contact email sent to NCBI
+E-utilities (`EMAIL=...`, read by `fetch_abstracts.py` and `review_no_doi.py`), and is not tracked.
 
 ## `results/fulltext_screening.json`
 

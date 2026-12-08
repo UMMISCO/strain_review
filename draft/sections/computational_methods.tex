@@ -6,9 +6,9 @@
 % Three things below are load-bearing:
 %   \clearpage           ships the preceding page before the margins change;
 %                        otherwise its body is shifted 4.6 cm into the margin.
-%   \fancyheadoffset[L]  mdpi.cls sets this to \extralength; with the widened
-%                        \textwidth the running head then overruns the rotated
-%                        page and is clipped mid-word.
+%   \fancyheadoffset[L]  with the widened \textwidth, a nonzero offset makes the
+%                        running head overrun the rotated page (no-op in
+%                        elsarticle, which has no fancyhdr header).
 %   [H]                  keeps the float on the landscape page; if it migrates
 %                        past \end{landscape} it is dropped from the PDF.
 \clearpage

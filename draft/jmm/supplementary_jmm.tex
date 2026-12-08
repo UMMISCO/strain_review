@@ -1,5 +1,5 @@
 %=================================================================
-% Supplementary material — Computers in Biology and Medicine (elsarticle)
+% Supplementary material — Journal of Microbiological Methods (elsarticle)
 %=================================================================
 \documentclass[preprint,12pt]{elsarticle}
 
@@ -13,8 +13,7 @@
 \usepackage{float}
 \usepackage{multirow}
 \usepackage{etoolbox}
-% elsarticle is 12pt where mdpi.cls is ~9pt, so the shared tables —
-% whose column widths are tuned for MDPI — overflow. Shrink them here
+% The shared tables overflow at elsarticle's 12pt; shrink them here
 % rather than editing the shared section files.
 \AtBeginEnvironment{longtable}{\scriptsize}
 % the Boolean query blocks overflow at elsarticle's 12pt
